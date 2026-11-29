@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-11-29T02:05:47.000Z",
+  "lastModifiedDate": "2026-11-29T05:36:56.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -345,7 +345,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-11-29T02:05:47.000Z",
+    "lastModifiedDate": "2026-11-29T05:36:56.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -587,6 +587,15 @@
         "linkDettagliEvento": "https://www.tenutamonacelle.com/it/eventi-aperti-al-pubblico"
       },
       {
+        "title": "Presepe di Luce",
+        "subtitle": "Domenica 29 novembre • Ore 16:00",
+        "dateTime": "2026-11-29T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, accesso da Via Monte Pertica • VI edizione, luminarie artigianali e audioguide; ingresso gratuito",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261129T160000%2F20261129T233000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
+      },
+      {
         "title": "Bach a Köthen – Accademia Hermans",
         "subtitle": "Domenica 29 novembre • 18:00",
         "dateTime": "2026-11-29T18:00",
@@ -659,6 +668,15 @@
         "linkDettagliEvento": "https://20m2official.it/cisternino"
       },
       {
+        "title": "Presepe di Luce",
+        "subtitle": "Lunedì 30 novembre • Ore 16:00",
+        "dateTime": "2026-11-30T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, accesso da Via Monte Pertica • VI edizione, luminarie artigianali e audioguide; ingresso gratuito",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261130T160000%2F20261130T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
+      },
+      {
         "title": "Suah Ye – Festival Pianistico del Mediterraneo",
         "subtitle": "Lunedì 30 novembre • 20:00",
         "dateTime": "2026-11-30T20:00",
@@ -677,6 +695,15 @@
         "linkDettagliEvento": "https://www.bariexperience.com/news-eventi/villaggio-del-gusto-2026-christmas-edition-bari-natale-piazza-umberto-mercatini-luminarie-streetfood/"
       },
       {
+        "title": "Presepe di Luce",
+        "subtitle": "Martedì 1 dicembre • Ore 16:00",
+        "dateTime": "2026-12-01T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, accesso da Via Monte Pertica • VI edizione, luminarie artigianali e audioguide; ingresso gratuito",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261201T160000%2F20261201T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
+      },
+      {
         "title": "Villaggio del Gusto – Christmas Edition",
         "subtitle": "Mercoledì 2 dicembre",
         "dateTime": "2026-12-02T00:00",
@@ -684,6 +711,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto%20%E2%80%93%20Christmas%20Edition&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Mercatini%20artigianali%2C%20prodotti%20tipici%20pugliesi%20e%20street%20food&location=Piazza%20Umberto%20I%2C%20Bari&dates=20261202%2F20261203&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.bariexperience.com/news-eventi/villaggio-del-gusto-2026-christmas-edition-bari-natale-piazza-umberto-mercatini-luminarie-streetfood/"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Mercoledì 2 dicembre • Ore 16:00",
+        "dateTime": "2026-12-02T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, accesso da Via Monte Pertica • VI edizione, luminarie artigianali e audioguide; ingresso gratuito",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261202T160000%2F20261202T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "Quartetto d’archi Sud Est Donne",
@@ -729,6 +765,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto%20%E2%80%93%20Christmas%20Edition&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Mercatini%20artigianali%2C%20prodotti%20tipici%20pugliesi%20e%20street%20food&location=Piazza%20Umberto%20I%2C%20Bari&dates=20261203%2F20261204&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.bariexperience.com/news-eventi/villaggio-del-gusto-2026-christmas-edition-bari-natale-piazza-umberto-mercatini-luminarie-streetfood/"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Giovedì 3 dicembre • Ore 16:00",
+        "dateTime": "2026-12-03T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, accesso da Via Monte Pertica • VI edizione, luminarie artigianali e audioguide; ingresso gratuito",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261203T160000%2F20261203T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "Silvia Mezzanotte – InCanto Italiano",
