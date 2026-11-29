@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-11-29T01:25:44.664Z",
+  "lastModifiedDate": "2026-11-29T02:05:47.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -345,7 +345,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-11-29T00:41:41Z",
+    "lastModifiedDate": "2026-11-29T02:05:47.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -451,114 +451,6 @@
       "watchlistHash": "e78da8d7"
     },
     "items": [
-      {
-        "title": "Ramen Live Band",
-        "subtitle": "Sabato 28 novembre 2026",
-        "dateTime": "2026-11-28T00:00",
-        "text": "live • Matera • Midnight Pub Live • Cover band italiana dal vivo",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ramen%20Live%20Band&dates=20261128%2F20261129&details=Cover%20band%20italiana%20dal%20vivo.%20https%3A%2F%2Fwww.midnightpublive.com%2Fevent%2Framen-live-band-italial-cover-band%2F&location=Midnight%20Pub%20Live%2C%20Via%20dell'Agricoltura%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.midnightpublive.com/event/ramen-live-band-italial-cover-band/"
-      },
-      {
-        "title": "wrongonyou",
-        "subtitle": "Sabato 28 novembre",
-        "dateTime": "2026-11-28T00:00",
-        "text": "live • Putignano • Coopera, Corso Garibaldi 42 • Concerto dal vivo; apertura porte 21:30, inizio non confermato",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=wrongonyou&dates=20261128&ctz=Europe%2FRome&details=Concerto%20dal%20vivo%20di%20wrongonyou%3B%20apertura%20porte%2021%3A30%20(orario%20inizio%20non%20confermato)&location=Coopera%2C%20Corso%20Garibaldi%2042%2C%20Putignano",
-        "linkDettagliEvento": "https://www.songkick.com/fr/concerts/43516443-wrongonyou-at-coopera"
-      },
-      {
-        "title": "Diavoli e chitarre",
-        "subtitle": "Sabato 28 novembre • 19:30",
-        "dateTime": "2026-11-28T19:30",
-        "text": "live • Bari • Prinz Zaum, Via Cardassi 93 • Racconti rock e blues con musica dal vivo di Joe Valeriano",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Diavoli%20e%20chitarre&dates=20261128T193000%2F20261128T193000&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Prinz%20Zaum%2C%20Via%20Cardassi%2093%20%E2%80%A2%20Racconti%20rock%20e%20blues%20con%20musica%20dal%20vivo%20di%20Joe%20Valeriano&location=Prinz%20Zaum%2C%20Via%20Cardassi%2093%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://buzzeventmap.com/event/4cd78bbf-df47-4eec-9f99-5d27b89b3222"
-      },
-      {
-        "title": "Sergei Babayan, Benjamin Baker e Sujari Britt",
-        "subtitle": "Sabato 28 novembre • 20:00",
-        "dateTime": "2026-11-28T20:00",
-        "text": "live • Bari • Teatro Kursaal Santalucia • Musica da camera con Beethoven e Mendelssohn; ingresso a pagamento",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sergei%20Babayan%2C%20Benjamin%20Baker%20e%20Sujari%20Britt&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Teatro%20Kursaal%20Santalucia%20%E2%80%A2%20Musica%20da%20camera%20con%20Beethoven%20e%20Mendelssohn%3B%20ingresso%20a%20pagamento&location=Teatro%20Kursaal%20Santalucia%2C%20Bari&dates=20261128T200000%2F20261128T210000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/333914.html"
-      },
-      {
-        "title": "SUR – Bolero, flamenco e canción latinoamericana",
-        "subtitle": "Sabato 28 novembre • 20:30",
-        "dateTime": "2026-11-28T20:30",
-        "text": "live • Bisceglie • Palazzo Vives Frisari • Anèt voce e Miguel Zepe Días chitarra • Ingresso 15 €",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=SUR%20%E2%80%93%20Bolero%2C%20flamenco%20e%20canci%C3%B3n%20latinoamericana&details=live%20%E2%80%A2%20Bisceglie%20%E2%80%A2%20Palazzo%20Vives%20Frisari%20%E2%80%A2%20An%C3%A8t%20voce%20e%20Miguel%20Zepe%20D%C3%ADas%20chitarra%20%E2%80%A2%20Ingresso%2015%20%E2%82%AC&location=Palazzo%20Vives%20Frisari%2C%20Bisceglie&dates=20261128T203000%2F20261128T213000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/326867.html"
-      },
-      {
-        "title": "Metti una sera a Napoli",
-        "subtitle": "Sabato 28 novembre • Ore 20:30",
-        "dateTime": "2026-11-28T20:30",
-        "text": "live • Bari • AncheCinema, Corso Italia 112 • Omaggio alla musica napoletana con orchestra da camera e coro Tebaide",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Metti%20una%20sera%20a%20Napoli&dates=20261128T203000%2F20261128T203000&details=Omaggio%20alla%20musica%20napoletana%20con%20orchestra%20da%20camera%20e%20coro%20Tebaide&location=AncheCinema%2C%20Corso%20Italia%20112%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/337045.html"
-      },
-      {
-        "title": "I Vaskomodi – Vasco Rossi Tribute",
-        "subtitle": "Sabato 28 novembre • 21:00",
-        "dateTime": "2026-11-28T21:00",
-        "text": "live • Bari (Torre a Mare) • MoMon Kitchen & Drink • Tribute band di Vasco Rossi",
-        "logo": "VASCO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Vaskomodi%20%E2%80%93%20Vasco%20Rossi%20Tribute&dates=20261128T210000%2F20261128T210000&ctz=Europe%2FRome&details=live%20%E2%80%A2%20Bari%20(Torre%20a%20Mare)%20%E2%80%A2%20MoMon%20Kitchen%20%26%20Drink%20%E2%80%A2%20Tribute%20band%20di%20Vasco%20Rossi&location=MoMon%20Kitchen%20%26%20Drink%2C%20Via%20Duca%20degli%20Abruzzi%203%2C%20Torre%20a%20Mare%2C%20Bari",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/333812.html"
-      },
-      {
-        "title": "The Red – Back to the 70's",
-        "subtitle": "Sabato 28 novembre, ore 21:00",
-        "dateTime": "2026-11-28T21:00",
-        "text": "live • Bari • Tensostruttura Parrocchia Annunciazione, Via Lucarelli 130 • Disco & funk dal vivo; ingresso riservato a soci e ospiti, con prenotazione",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20Red%20%E2%80%93%20Back%20to%20the%2070's&dates=20261128T210000%2F20261128T210000&ctz=Europe%2FRome&details=Live%20disco%20%26%20funk.%20https%3A%2F%2Filtaccodibacco.it%2Fpuglia%2Feventi%2F335225.html&location=Tensostruttura%20Parrocchia%20Annunciazione%2C%20Via%20Lucarelli%20130%2C%20Bari",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/335225.html"
-      },
-      {
-        "title": "SineSpazio + Agenda dei buoni propositi",
-        "subtitle": "sabato 28 novembre 2026 • ore 21:00",
-        "dateTime": "2026-11-28T21:00",
-        "text": "live • Conversano • Casa delle Arti • Studio di cadenza n. 1, musica dal vivo e danza",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=SineSpazio%20%2B%20Agenda%20dei%20buoni%20propositi&dates=20261128T210000%2F20261128T230000&ctz=Europe%2FRome&details=Studio%20di%20cadenza%20n.%201%3A%20performance%20con%20musica%20dal%20vivo%20e%20danza&location=Casa%20delle%20Arti%2C%20Conversano",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/336731.html"
-      },
-      {
-        "title": "Breakfast Supertramp – Musica e racconti",
-        "subtitle": "sabato 28 novembre 2026 • ore 21:00",
-        "dateTime": "2026-11-28T21:00",
-        "text": "live • Bisceglie • Teatro Politeama Italia, via Montello 2 • Tribute band Supertramp con musica dal vivo e videoproiezioni; ingresso a pagamento",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Breakfast%20Supertramp%20%E2%80%93%20Musica%20e%20racconti&dates=20261128T210000%2F20261128T230000&details=live%20%E2%80%A2%20Bisceglie%20%E2%80%A2%20Teatro%20Politeama%20Italia%2C%20via%20Montello%202%20%E2%80%A2%20Tribute%20band%20Supertramp%20con%20musica%20dal%20vivo%20e%20videoproiezioni%3B%20ingresso%20a%20pagamento%20https%3A%2F%2Filtaccodibacco.it%2Fpuglia%2Feventi%2F330801.html&location=Teatro%20Politeama%20Italia%2C%20via%20Montello%202%2C%20Bisceglie&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/330801.html"
-      },
-      {
-        "title": "Barisound & Parentesi Night – Night & Dance",
-        "subtitle": "Sabato 28 novembre, ore 21:00",
-        "dateTime": "2026-11-28T21:00",
-        "text": "live • Bari • Black Horses Pub, Via Principe Amedeo 162 • Barisound dal vivo e Parentesi Night; ingresso libero con consumazione obbligatoria",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Barisound%20%26%20Parentesi%20Night%20%E2%80%93%20Night%20%26%20Dance&dates=20261128T210000%2F20261128T220000&ctz=Europe%2FRome&details=Barisound%20dal%20vivo%20e%20Parentesi%20Night.%20Ingresso%20libero%20con%20consumazione%20obbligatoria.%20https%3A%2F%2Filtaccodibacco.it%2Fpuglia%2Feventi%2F337419.html&location=Black%20Horses%20Pub%2C%20Via%20Principe%20Amedeo%20162%2C%20Bari",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/337419.html"
-      },
-      {
-        "title": "CTRL+Z in concerto",
-        "subtitle": "Sabato 28 novembre, ore 21:30",
-        "dateTime": "2026-11-28T21:30",
-        "text": "live • Barletta • Caffè Letterario, Via Geremia Di Scanno 94/96, Barletta • Band alternative rock dal vivo; ingresso libero",
-        "logo": "LIVE",
-        "link": "https://www.google.com/calendar/render?action=TEMPLATE&text=CTRL%2BZ%20in%20concerto&dates=20261128T213000%2F20261128T213000&ctz=Europe%2FRome&details=Band%20alternative%20rock%20dal%20vivo%3B%20ingresso%20libero%20https%3A%2F%2Filtaccodibacco.it%2Fpuglia%2Feventi%2F338121.html&location=Caff%C3%A8%20Letterario%2C%20Via%20Geremia%20Di%20Scanno%2094%2F96%2C%20Barletta",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338121.html"
-      },
       {
         "title": "Sagra del Fungo Cardoncello e della Carne di Cinghiale Selvatico",
         "subtitle": "Domenica 29 novembre",
