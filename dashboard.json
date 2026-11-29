@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-11-29T05:36:56.000Z",
+  "lastModifiedDate": "2026-11-29T22:38:01Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -345,7 +345,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-11-29T05:36:56.000Z",
+    "lastModifiedDate": "2026-11-29T22:38:01Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -497,15 +497,6 @@
         "logo": "TRADIZIONE"
       },
       {
-        "title": "Barletta Città di Luce – Accensione dell’albero",
-        "subtitle": "Domenica 29 novembre",
-        "dateTime": "2026-11-29T00:00",
-        "text": "evento tradizionale • Barletta • Piazza Aldo Moro • Inaugurazione delle festività e accensione delle luminarie artistiche",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Barletta%20Citt%C3%A0%20di%20Luce%20%E2%80%93%20Accensione%20dell%E2%80%99albero&dates=20261129%2F20261130&details=evento%20tradizionale%20%E2%80%A2%20Barletta%20%E2%80%A2%20Piazza%20Aldo%20Moro%20%E2%80%A2%20Inaugurazione%20delle%20festivit%C3%A0%20e%20accensione%20delle%20luminarie%20artistiche&location=Piazza%20Aldo%20Moro%2C%20Barletta&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://barlettaviva.it/notizie/barletta-citta-di-luce-la-magia-del-natale-accende-la-citta/"
-      },
-      {
         "title": "La Piazzolla",
         "subtitle": "Domenica 29 novembre • ore 07:00",
         "dateTime": "2026-11-29T07:00",
@@ -596,6 +587,15 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
+        "title": "Barletta Città di Luce – Accensione dell’albero",
+        "subtitle": "Domenica 29 novembre • 18:00",
+        "dateTime": "2026-11-29T18:00",
+        "text": "evento tradizionale • Barletta • Piazza Aldo Moro • Accensione dell’albero e delle luminarie con Annalisa Minetti",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Barletta%20Citt%C3%A0%20di%20Luce%20%E2%80%93%20Accensione%20dell%E2%80%99albero&dates=20261129T180000%2F20261129T180000&details=evento%20tradizionale%20%E2%80%A2%20Barletta%20%E2%80%A2%20Piazza%20Aldo%20Moro%20%E2%80%A2%20Accensione%20dell%E2%80%99albero%20e%20delle%20luminarie%20con%20Annalisa%20Minetti&location=Piazza%20Aldo%20Moro%2C%20Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.batmagazine.it/notizie/2026/11/27/natale-in-grande-stile-nella-bat-andria-accende-lalbero-con-al-bano-barletta-con-annalisa-minetti/"
+      },
+      {
         "title": "Bach a Köthen – Accademia Hermans",
         "subtitle": "Domenica 29 novembre • 18:00",
         "dateTime": "2026-11-29T18:00",
@@ -639,6 +639,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Jessica%20Yuma%20%E2%80%93%20Recital%20pianistico&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Teatro%20Kursaal%20Santalucia%20%E2%80%A2%20Recital%20con%20musiche%20di%20Chopin%2C%20Busoni%20e%20Brahms%20%E2%80%A2%20Ingresso%20a%20pagamento&location=Teatro%20Kursaal%20Santalucia%2C%20Largo%20Adua%205%2F9%2C%20Bari&dates=20261129T190000Z%2F20261129T200000Z&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/323114.html"
+      },
+      {
+        "title": "Accensione dell’albero di Natale",
+        "subtitle": "Domenica 29 novembre • 20:00",
+        "dateTime": "2026-11-29T20:00",
+        "text": "evento tradizionale • Andria • Piazza Catuma • Accensione dell’albero con il coro Black & Blues e Al Bano",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Accensione%20dell%E2%80%99albero%20di%20Natale&dates=20261129T200000%2F20261129T200000&details=evento%20tradizionale%20%E2%80%A2%20Andria%20%E2%80%A2%20Piazza%20Catuma%20%E2%80%A2%20Accensione%20dell%E2%80%99albero%20con%20il%20coro%20Black%20%26%20Blues%20e%20Al%20Bano&location=Piazza%20Catuma%2C%20Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.andria.bt.it/it/news/accendiamo-lalbero-accendiamo-la-speranza-un-momento-di-comunita-memoria-e-condivisione"
       },
       {
         "title": "Semplicemente Mimì",
