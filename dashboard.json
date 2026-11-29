@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-11-29T00:41:41Z",
+  "lastModifiedDate": "2026-11-29T01:25:44.664Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -259,26 +259,8 @@
     ]
   },
   "sport": {
-    "lastModifiedDate": "2026-11-28T01:38:24.567Z",
+    "lastModifiedDate": "2026-11-29T01:25:44.664Z",
     "items": [
-      {
-        "title": "F1 Qatar – FP3",
-        "subtitle": "Sabato 28 novembre • 15:30",
-        "dateTime": "2026-11-28T15:30",
-        "text": "Formula 1 • GP Qatar • FP3",
-        "logo": "F1",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=F1%20Qatar%20%E2%80%93%20FP3&dates=20261128T143000Z%2F20261128T153000Z&details=Formula%201%20%E2%80%A2%20GP%20Qatar%20%E2%80%A2%20FP3&location=Lusail%20International%20Circuit%2C%20Lusail%2C%20Qatar&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.formula1.com/en/racing/2026/qatar"
-      },
-      {
-        "title": "F1 Qatar – Qualifiche",
-        "subtitle": "Sabato 28 novembre • 19:00",
-        "dateTime": "2026-11-28T19:00",
-        "text": "Formula 1 • GP Qatar • Qualifiche",
-        "logo": "F1",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=F1%20Qatar%20%E2%80%93%20Qualifiche&dates=20261128T180000Z%2F20261128T190000Z&details=Formula%201%20%E2%80%A2%20GP%20Qatar%20%E2%80%A2%20Qualifiche&location=Lusail%20International%20Circuit%2C%20Lusail%2C%20Qatar&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.formula1.com/en/racing/2026/qatar"
-      },
       {
         "title": "F1 Qatar – Gara",
         "subtitle": "Domenica 29 novembre • 17:00",
@@ -294,7 +276,8 @@
         "dateTime": "2026-11-29T17:30",
         "text": "Serie C Girone C • Partita",
         "logo": "BA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bari%E2%80%93Savoia&dates=20261129T163000Z%2F20261129T183000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=Stadio%20San%20Nicola%2C%20Bari&ctz=Europe%2FRome"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bari%E2%80%93Savoia&dates=20261129T163000Z%2F20261129T183000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=Stadio%20San%20Nicola%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.repubblica.it/sport/dirette/calcio/serie-c-2026/calendario/bari-e2hi197ydanctu9i74tonpt4r/"
       },
       {
         "title": "F1 Abu Dhabi – FP1",
@@ -329,7 +312,8 @@
         "dateTime": "2026-12-05T14:30",
         "text": "Serie C Girone C • Partita",
         "logo": "BA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Inter%20U23%E2%80%93Bari&dates=20261205T133000Z%2F20261205T153000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=&ctz=Europe%2FRome"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Inter%20U23%E2%80%93Bari&dates=20261205T133000Z%2F20261205T153000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.repubblica.it/sport/dirette/calcio/serie-c-2026/calendario/bari-e2hi197ydanctu9i74tonpt4r/"
       },
       {
         "title": "F1 Abu Dhabi – Qualifiche",
@@ -348,6 +332,15 @@
         "logo": "F1",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=F1%20Abu%20Dhabi%20%E2%80%93%20Gara&dates=20261206T130000Z%2F20261206T150000Z&details=Formula%201%20%E2%80%A2%20GP%20Abu%20Dhabi%20%E2%80%A2%20Gara&location=Yas%20Marina%20Circuit%2C%20Abu%20Dhabi&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
+      },
+      {
+        "title": "Bari–Monopoli",
+        "subtitle": "Domenica 13 dicembre • 17:30",
+        "dateTime": "2026-12-13T17:30",
+        "text": "Serie C Girone C • Partita",
+        "logo": "BA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bari%E2%80%93Monopoli&dates=20261213T163000Z%2F20261213T183000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=Stadio%20San%20Nicola%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.repubblica.it/sport/dirette/calcio/serie-c-2026/calendario/bari-e2hi197ydanctu9i74tonpt4r/"
       }
     ]
   },
