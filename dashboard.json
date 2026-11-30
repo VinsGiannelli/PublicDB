@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-11-30T00:12:08.000Z",
+  "lastModifiedDate": "2026-11-30T01:49:16.388Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -259,26 +259,8 @@
     ]
   },
   "sport": {
-    "lastModifiedDate": "2026-11-29T01:25:44.664Z",
+    "lastModifiedDate": "2026-11-30T01:49:16.388Z",
     "items": [
-      {
-        "title": "F1 Qatar – Gara",
-        "subtitle": "Domenica 29 novembre • 17:00",
-        "dateTime": "2026-11-29T17:00",
-        "text": "Formula 1 • GP Qatar • Gara",
-        "logo": "F1",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=F1%20Qatar%20%E2%80%93%20Gara&dates=20261129T160000Z%2F20261129T180000Z&details=Formula%201%20%E2%80%A2%20GP%20Qatar%20%E2%80%A2%20Gara&location=Lusail%20International%20Circuit%2C%20Lusail%2C%20Qatar&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.formula1.com/en/racing/2026/qatar"
-      },
-      {
-        "title": "Bari–Savoia",
-        "subtitle": "Domenica 29 novembre • 17:30",
-        "dateTime": "2026-11-29T17:30",
-        "text": "Serie C Girone C • Partita",
-        "logo": "BA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bari%E2%80%93Savoia&dates=20261129T163000Z%2F20261129T183000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=Stadio%20San%20Nicola%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.repubblica.it/sport/dirette/calcio/serie-c-2026/calendario/bari-e2hi197ydanctu9i74tonpt4r/"
-      },
       {
         "title": "F1 Abu Dhabi – FP1",
         "subtitle": "Venerdì 4 dicembre • 10:30",
@@ -313,7 +295,7 @@
         "text": "Serie C Girone C • Partita",
         "logo": "BA",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Inter%20U23%E2%80%93Bari&dates=20261205T133000Z%2F20261205T153000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.repubblica.it/sport/dirette/calcio/serie-c-2026/calendario/bari-e2hi197ydanctu9i74tonpt4r/"
+        "linkDettagliEvento": "https://www.laprovinciaunicatv.it/live/sport/team/detail/bari/"
       },
       {
         "title": "F1 Abu Dhabi – Qualifiche",
@@ -340,7 +322,7 @@
         "text": "Serie C Girone C • Partita",
         "logo": "BA",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bari%E2%80%93Monopoli&dates=20261213T163000Z%2F20261213T183000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=Stadio%20San%20Nicola%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.repubblica.it/sport/dirette/calcio/serie-c-2026/calendario/bari-e2hi197ydanctu9i74tonpt4r/"
+        "linkDettagliEvento": "https://www.laprovinciaunicatv.it/live/sport/team/detail/bari/"
       }
     ]
   },
