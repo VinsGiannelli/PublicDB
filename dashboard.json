@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-11-30T01:49:16.388Z",
+  "lastModifiedDate": "2026-11-30T15:44:44.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-11-30T00:12:08.000Z",
+    "lastModifiedDate": "2026-11-30T15:44:44.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -436,168 +436,6 @@
     },
     "items": [
       {
-        "title": "Sagra del Fungo Cardoncello e della Carne di Cinghiale Selvatico",
-        "subtitle": "Domenica 29 novembre",
-        "dateTime": "2026-11-29T00:00",
-        "text": "sagra • Cassano delle Murge • Via Capitano Galietti e Piazza Martiri delle Foibe • XIII edizione, stand gastronomici con cardoncello e carne di cinghiale",
-        "logo": "SAGRA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sagra%20del%20Fungo%20Cardoncello%20e%20della%20Carne%20di%20Cinghiale%20Selvatico&details=sagra%20%E2%80%A2%20Cassano%20delle%20Murge%20%E2%80%A2%20Via%20Capitano%20Galietti%20e%20Piazza%20Martiri%20delle%20Foibe%20%E2%80%A2%20XIII%20edizione%2C%20stand%20gastronomici%20con%20cardoncello%20e%20carne%20di%20cinghiale&location=Via%20Capitano%20Galietti%20e%20Piazza%20Martiri%20delle%20Foibe%2C%20Cassano%20delle%20Murge&dates=20261129%2F20261130&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/cassano-delle-murge/xiii-edizione-della-sagra-del-fungo-cardoncello-e-della-carne-di-cinghiale-selvatico-140921"
-      },
-      {
-        "title": "Tesori dalla Terra – Tartufo Bianco Pregiato",
-        "subtitle": "Domenica 29 novembre",
-        "dateTime": "2026-11-29T00:00",
-        "text": "sagra • Matera • Palazzo Malvinni Malvezzi e Piazza San Francesco • Rassegna gastronomica dedicata al tartufo bianco lucano, degustazioni e incontri",
-        "logo": "SAGRA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tesori%20dalla%20Terra%20%E2%80%93%20Tartufo%20Bianco%20Pregiato&details=sagra%20%E2%80%A2%20Matera%20%E2%80%A2%20Palazzo%20Malvinni%20Malvezzi%20e%20Piazza%20San%20Francesco%20%E2%80%A2%20Rassegna%20gastronomica%20dedicata%20al%20tartufo%20bianco%20lucano%2C%20degustazioni%20e%20incontri&location=Palazzo%20Malvinni%20Malvezzi%20e%20Piazza%20San%20Francesco%2C%20Matera&dates=20261129%2F20261130&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.chesagra.it/basilicata/mt/matera"
-      },
-      {
-        "title": "Sagra du Chiacone",
-        "subtitle": "Domenica 29 novembre",
-        "dateTime": "2026-11-29T00:00",
-        "text": "sagra • Bari (Palese) • Piazza Bellini • V edizione, fico secco ripieno di mandorla, degustazioni, street food e stand artigianali; giornata no stop da mattina a sera",
-        "logo": "SAGRA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sagra%20du%20Chiacone&dates=20261129%2F20261130&ctz=Europe%2FRome&details=Sagra%20del%20fico%20secco%20ripieno%20di%20mandorla%2C%20Piazza%20Bellini&location=Piazza%20Bellini%2C%20Bari%20Palese",
-        "linkDettagliEvento": "https://www.caminvattin.it/tag/street-food/"
-      },
-      {
-        "title": "Natale in piazzetta",
-        "subtitle": "domenica 29 novembre 2026",
-        "dateTime": "2026-11-29T00:00",
-        "text": "evento tradizionale • Sannicandro di Bari • Piazza Cesare Battisti • Manifestazione natalizia di aggregazione e valorizzazione del centro cittadino",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Natale%20in%20piazzetta&dates=20261129%2F20261130&details=Manifestazione%20natalizia%20nel%20centro%20cittadino.%20https%3A%2F%2Fpuglia.piazzainfesta.it%2Fsannicandro-di-bari%2Fnatale-in-piazzetta-136105&location=Piazza%20Cesare%20Battisti%2C%20Sannicandro%20di%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/sannicandro-di-bari/natale-in-piazzetta-136105"
-      },
-      {
-        "title": "Altamura d'Autunno 2026",
-        "subtitle": "Domenica 29 novembre",
-        "dateTime": "2026-11-29T00:00",
-        "text": "evento tradizionale • Altamura • centro storico e Piazza della Repubblica • Animazione per famiglie, sbandieratori, musica e laboratorio Piccoli chef d'Autunno",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/altamura/altamura-d-autunno-2026-138672",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Altamura%20d'Autunno%202026&details=evento%20tradizionale%20%E2%80%A2%20Altamura%20%E2%80%A2%20centro%20storico%20e%20Piazza%20della%20Repubblica%20%E2%80%A2%20Animazione%20per%20famiglie%2C%20sbandieratori%2C%20musica%20e%20laboratorio%20Piccoli%20chef%20d'Autunno&location=Centro%20storico%2C%20Piazza%20della%20Repubblica%2C%20Altamura&dates=20261129%2F20261130&ctz=Europe%2FRome",
-        "logo": "TRADIZIONE"
-      },
-      {
-        "title": "La Piazzolla",
-        "subtitle": "Domenica 29 novembre • ore 07:00",
-        "dateTime": "2026-11-29T07:00",
-        "text": "mercatino • Santeramo in Colle • Piazza Garibaldi • Antiquariato, modernariato e collezionismo; dalle 07:00 alle 18:00",
-        "linkDettagliEvento": "https://vintagery.it/mercatini/provincia/bari",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La%20Piazzolla&details=mercatino%20%E2%80%A2%20Santeramo%20in%20Colle%20%E2%80%A2%20Piazza%20Garibaldi%20%E2%80%A2%20Antiquariato%2C%20modernariato%20e%20collezionismo%3B%20dalle%2007%3A00%20alle%2018%3A00&location=Piazza%20Garibaldi%2C%20Santeramo%20in%20Colle&dates=20261129T070000%2F20261129T180000&ctz=Europe%2FRome",
-        "logo": "MERCATINO"
-      },
-      {
-        "title": "Forni e Frantoi 2026",
-        "subtitle": "Domenica 29 novembre 2026, ore 09:00",
-        "dateTime": "2026-11-29T09:00",
-        "text": "evento tradizionale • Bitonto • Piazza Cavour e forni e frantoi cittadini • Visite, degustazioni e Mercato della Terra e dell'artigianato",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Forni%20e%20Frantoi%202026&dates=20261129T090000/20261129T200000&details=evento%20tradizionale%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Piazza%20Cavour%20e%20forni%20e%20frantoi%20cittadini%20%E2%80%A2%20Visite%2C%20degustazioni%20e%20Mercato%20della%20Terra%20e%20dell'artigianato&location=Bitonto%20(BA)&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://apulica.it/eventi/forni-e-frantoi-bitonto-2026/"
-      },
-      {
-        "title": "Toritto Oil Experience – Note d’Olio",
-        "subtitle": "Domenica 29 novembre • 09:00",
-        "dateTime": "2026-11-29T09:00",
-        "text": "evento tradizionale • Toritto • Piazzale Stazione 1 • Raccolta delle olive, visita in frantoio e degustazione di olio novello; prenotazione obbligatoria",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Toritto%20Oil%20Experience%20%E2%80%93%20Note%20d%E2%80%99Olio&details=evento%20tradizionale%20%E2%80%A2%20Toritto%20%E2%80%A2%20Piazzale%20Stazione%201%20%E2%80%A2%20Raccolta%20delle%20olive%2C%20visita%20in%20frantoio%20e%20degustazione%20di%20olio%20novello%3B%20prenotazione%20obbligatoria&location=Piazzale%20Stazione%201%2C%20Toritto&dates=20261129T090000%2F20261129T130000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/335866.html"
-      },
-      {
-        "title": "Vintage Market Bari",
-        "subtitle": "Domenica 29 novembre • ore 10:00",
-        "dateTime": "2026-11-29T10:00",
-        "text": "mercatino • Bari • Nuova Fiera del Levante, padiglioni 19–20 • 14ª edizione, vintage, artigianato e collezionismo; dalle 10:00 alle 21:00",
-        "linkDettagliEvento": "https://www.vintagemarketbari.it/",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Vintage%20Market%20Bari&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Nuova%20Fiera%20del%20Levante%2C%20padiglioni%2019%E2%80%9320%20%E2%80%A2%2014%C2%AA%20edizione%2C%20vintage%2C%20artigianato%20e%20collezionismo%3B%20dalle%2010%3A00%20alle%2021%3A00&location=Nuova%20Fiera%20del%20Levante%2C%20padiglioni%2019%E2%80%9320%2C%20Bari&dates=20261129T100000%2F20261129T210000&ctz=Europe%2FRome",
-        "logo": "MERCATINO"
-      },
-      {
-        "title": "Christmas Tree Market – Mercato degli Abeti di Natale",
-        "subtitle": "Domenica 29 novembre 2026, ore 10:00–18:00",
-        "dateTime": "2026-11-29T10:00",
-        "text": "mercatino • Bari • FlorPark Bari, Strada Torremassimo Chiurla snc • Mercato natalizio degli abeti con Babbo Natale e iniziative per famiglie; ingresso libero",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas%20Tree%20Market%20%E2%80%93%20Mercato%20degli%20Abeti%20di%20Natale&dates=20261129T100000%2F20261129T180000&details=Mercato%20degli%20abeti%20di%20Natale%20con%20Babbo%20Natale%20e%20iniziative%20per%20famiglie.%20Ingresso%20libero.&location=FlorPark%20Bari%2C%20Strada%20Torremassimo%20Chiurla%20snc%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/bari/christmas-tree-market-il-mercato-degli-abeti-di-natale-149436"
-      },
-      {
-        "title": "Slow Grains 2026",
-        "subtitle": "Domenica 29 novembre • ore 10:00",
-        "dateTime": "2026-11-29T10:00",
-        "text": "evento tradizionale • Matera • Palazzo Lanfranchi, Piazza Giovanni Pascoli 1 • Mercato dei produttori dalle 10:00 alle 20:00, incontri sul grano e laboratorio del gusto",
-        "linkDettagliEvento": "https://www.materacitypass.com/it/events/slow-grains-2026-mercato-e-giornata-di-chiusura",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Slow%20Grains%202026&details=evento%20tradizionale%20%E2%80%A2%20Matera%20%E2%80%A2%20Palazzo%20Lanfranchi%2C%20Piazza%20Giovanni%20Pascoli%201%20%E2%80%A2%20Mercato%20dei%20produttori%20dalle%2010%3A00%20alle%2020%3A00%2C%20incontri%20sul%20grano%20e%20laboratorio%20del%20gusto&location=Palazzo%20Lanfranchi%2C%20Piazza%20Giovanni%20Pascoli%201%2C%20Matera&dates=20261129T100000%2F20261129T200000&ctz=Europe%2FRome",
-        "logo": "TRADIZIONE"
-      },
-      {
-        "title": "La Magia dei Presepi al Municipio 3",
-        "subtitle": "Domenica 29 novembre • 10:00",
-        "dateTime": "2026-11-29T10:00",
-        "text": "mercatino • Bari • Municipio 3, via Ricchioni 1 • Presepi artistici e mercatino di artigianato e vintage, ingresso gratuito dalle 10:00 alle 18:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La%20Magia%20dei%20Presepi%20al%20Municipio%203&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Municipio%203%2C%20via%20Ricchioni%201%20%E2%80%A2%20Presepi%20artistici%20e%20mercatino%20di%20artigianato%20e%20vintage%2C%20ingresso%20gratuito%20dalle%2010%3A00%20alle%2018%3A00&location=Municipio%203%2C%20via%20Ricchioni%201%2C%20Bari&dates=20261129T100000%2F20261129T180000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.telebari.it/spettacoli/272399-bari-magia-dei-presepi-e-mercatino-di-artigianato-e-vintage-il-28-e-29-novembre-nella-sede-del-municipio-3.html"
-      },
-      {
-        "title": "Mercatini di Natale – Le Avventure di Pinocchio",
-        "subtitle": "Domenica 29 novembre • ore 10:00",
-        "dateTime": "2026-11-29T10:00",
-        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Bancarelle artigianali e percorso natalizio dedicato a Pinocchio",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Bancarelle%20artigianali%20e%20percorso%20natalizio%20dedicato%20a%20Pinocchio&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&dates=20261129T100000%2F20261129T220000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://giraitalia.com/weekend/puglia"
-      },
-      {
-        "title": "Sapori d’Autunno – La Grande Tavola d’Autunno",
-        "subtitle": "domenica 29 novembre 2026, ore 13:00",
-        "dateTime": "2026-11-29T13:00",
-        "text": "sagra • Monopoli • Tenuta Monacelle, Strada Monacelle • Percorso dei Sapori tra i trulli, degustazioni e Bottega d’Autunno; quota 45 €, prenotazione richiesta",
-        "logo": "SAGRA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sapori%20d%E2%80%99Autunno%20%E2%80%93%20La%20Grande%20Tavola%20d%E2%80%99Autunno&dates=20261129T130000%2F20261129T150000&details=Percorso%20dei%20Sapori%20tra%20i%20trulli%2C%20degustazioni%20e%20Bottega%20d%E2%80%99Autunno%3B%20quota%2045%20%E2%82%AC%2C%20prenotazione%20richiesta&location=Tenuta%20Monacelle%2C%20Strada%20Monacelle%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.tenutamonacelle.com/it/eventi-aperti-al-pubblico"
-      },
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "Domenica 29 novembre • Ore 16:00",
-        "dateTime": "2026-11-29T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, accesso da Via Monte Pertica • VI edizione, luminarie artigianali e audioguide; ingresso gratuito",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261129T160000%2F20261129T233000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
-        "title": "Barletta Città di Luce – Accensione dell’albero",
-        "subtitle": "Domenica 29 novembre • 18:00",
-        "dateTime": "2026-11-29T18:00",
-        "text": "evento tradizionale • Barletta • Piazza Aldo Moro • Accensione dell’albero e delle luminarie con Annalisa Minetti",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Barletta%20Citt%C3%A0%20di%20Luce%20%E2%80%93%20Accensione%20dell%E2%80%99albero&dates=20261129T180000%2F20261129T180000&details=evento%20tradizionale%20%E2%80%A2%20Barletta%20%E2%80%A2%20Piazza%20Aldo%20Moro%20%E2%80%A2%20Accensione%20dell%E2%80%99albero%20e%20delle%20luminarie%20con%20Annalisa%20Minetti&location=Piazza%20Aldo%20Moro%2C%20Barletta&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.batmagazine.it/notizie/2026/11/27/natale-in-grande-stile-nella-bat-andria-accende-lalbero-con-al-bano-barletta-con-annalisa-minetti/"
-      },
-      {
-        "title": "Pettolata nel chiostro",
-        "subtitle": "Domenica 29 novembre • 19:00",
-        "dateTime": "2026-11-29T19:00",
-        "text": "evento tradizionale • Martina Franca • Chiesa e Chiostro di San Domenico, Via Principe Umberto • Pettolata organizzata dalla parrocchia di San Domenico; ingresso libero",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pettolata%20nel%20chiostro&dates=20261129T190000%2F20261129T190000&details=Pettolata%20organizzata%20dalla%20parrocchia%20di%20San%20Domenico%3B%20ingresso%20libero&location=Chiesa%20e%20Chiostro%20di%20San%20Domenico%2C%20Via%20Principe%20Umberto%2C%20Martina%20Franca&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/337372.html"
-      },
-      {
-        "title": "Accensione dell’albero di Natale",
-        "subtitle": "Domenica 29 novembre • 20:00",
-        "dateTime": "2026-11-29T20:00",
-        "text": "evento tradizionale • Andria • Piazza Catuma • Accensione dell’albero con il coro Black & Blues e Al Bano",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Accensione%20dell%E2%80%99albero%20di%20Natale&dates=20261129T200000%2F20261129T200000&details=evento%20tradizionale%20%E2%80%A2%20Andria%20%E2%80%A2%20Piazza%20Catuma%20%E2%80%A2%20Accensione%20dell%E2%80%99albero%20con%20il%20coro%20Black%20%26%20Blues%20e%20Al%20Bano&location=Piazza%20Catuma%2C%20Andria&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.andria.bt.it/it/news/accendiamo-lalbero-accendiamo-la-speranza-un-momento-di-comunita-memoria-e-condivisione"
-      },
-      {
         "title": "Biagio Antonacci – Cover band",
         "subtitle": "lunedì 30 novembre 2026",
         "dateTime": "2026-11-30T00:00",
@@ -614,6 +452,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261130T160000%2F20261130T220000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
+      },
+      {
+        "title": "Luci di Natale – Le Avventure di Pinocchio",
+        "subtitle": "Lunedì 30 novembre • 16:00",
+        "dateTime": "2026-11-30T16:00",
+        "text": "evento tradizionale • Locorotondo • Centro storico • Percorso di installazioni luminose dedicate a Pinocchio, dalle 16:00 alle 23:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=evento%20tradizionale%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Percorso%20di%20installazioni%20luminose%20dedicate%20a%20Pinocchio%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Centro%20storico%2C%20Locorotondo&dates=20261130T160000%2F20261130T230000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
       },
       {
         "title": "Suah Ye – Festival Pianistico del Mediterraneo",
@@ -643,6 +490,15 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
+        "title": "Luci di Natale – Le Avventure di Pinocchio",
+        "subtitle": "Martedì 1 dicembre • 16:00",
+        "dateTime": "2026-12-01T16:00",
+        "text": "evento tradizionale • Locorotondo • Centro storico • Percorso di installazioni luminose dedicate a Pinocchio, dalle 16:00 alle 23:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=evento%20tradizionale%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Percorso%20di%20installazioni%20luminose%20dedicate%20a%20Pinocchio%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Centro%20storico%2C%20Locorotondo&dates=20261201T160000%2F20261201T230000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
+      },
+      {
         "title": "Villaggio del Gusto – Christmas Edition",
         "subtitle": "Mercoledì 2 dicembre",
         "dateTime": "2026-12-02T00:00",
@@ -659,6 +515,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261202T160000%2F20261202T220000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
+      },
+      {
+        "title": "Luci di Natale – Le Avventure di Pinocchio",
+        "subtitle": "Mercoledì 2 dicembre • 16:00",
+        "dateTime": "2026-12-02T16:00",
+        "text": "evento tradizionale • Locorotondo • Centro storico • Percorso di installazioni luminose dedicate a Pinocchio, dalle 16:00 alle 23:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=evento%20tradizionale%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Percorso%20di%20installazioni%20luminose%20dedicate%20a%20Pinocchio%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Centro%20storico%2C%20Locorotondo&dates=20261202T160000%2F20261202T230000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
       },
       {
         "title": "Quartetto d’archi Sud Est Donne",
@@ -713,6 +578,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261203T160000%2F20261203T220000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
+      },
+      {
+        "title": "Luci di Natale – Le Avventure di Pinocchio",
+        "subtitle": "Giovedì 3 dicembre • 16:00",
+        "dateTime": "2026-12-03T16:00",
+        "text": "evento tradizionale • Locorotondo • Centro storico • Percorso di installazioni luminose dedicate a Pinocchio, dalle 16:00 alle 23:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=evento%20tradizionale%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Percorso%20di%20installazioni%20luminose%20dedicate%20a%20Pinocchio%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Centro%20storico%2C%20Locorotondo&dates=20261203T160000%2F20261203T230000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
       },
       {
         "title": "Silvia Mezzanotte – InCanto Italiano",
@@ -776,6 +650,15 @@
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%20(da%20Via%20Genovese)%20%E2%80%A2%20Casette%20con%20artigianato%20e%20prodotti%20agroalimentari%20tipici%2C%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari&dates=20261204T100000%2F20261204T223000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/bari/mercatino-natalizio-2026-127906",
         "logo": "MERCATINO"
+      },
+      {
+        "title": "Luci di Natale – Le Avventure di Pinocchio",
+        "subtitle": "Venerdì 4 dicembre • 16:00",
+        "dateTime": "2026-12-04T16:00",
+        "text": "evento tradizionale • Locorotondo • Centro storico • Percorso di installazioni luminose dedicate a Pinocchio, dalle 16:00 alle 23:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=evento%20tradizionale%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Percorso%20di%20installazioni%20luminose%20dedicate%20a%20Pinocchio%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Centro%20storico%2C%20Locorotondo&dates=20261204T160000%2F20261204T230000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
       },
       {
         "title": "Gli zingari felici – 50 anni dopo",
