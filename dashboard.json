@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-11-29T22:38:01Z",
+  "lastModifiedDate": "2026-11-30T00:12:08.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -345,7 +345,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-11-29T22:38:01Z",
+    "lastModifiedDate": "2026-11-30T00:12:08.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -596,24 +596,6 @@
         "linkDettagliEvento": "https://www.batmagazine.it/notizie/2026/11/27/natale-in-grande-stile-nella-bat-andria-accende-lalbero-con-al-bano-barletta-con-annalisa-minetti/"
       },
       {
-        "title": "Bach a Köthen – Accademia Hermans",
-        "subtitle": "Domenica 29 novembre • 18:00",
-        "dateTime": "2026-11-29T18:00",
-        "text": "live • Monopoli • Chiesa San Domenico • Accademia Hermans, musiche di J. S. Bach • Ingresso 5 € online, 7 € in loco",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bach%20a%20K%C3%B6then%20%E2%80%93%20Accademia%20Hermans&details=live%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Chiesa%20San%20Domenico%20%E2%80%A2%20Accademia%20Hermans%2C%20musiche%20di%20J.%20S.%20Bach%20%E2%80%A2%20Ingresso%205%20%E2%82%AC%20online%2C%207%20%E2%82%AC%20in%20loco&location=Chiesa%20San%20Domenico%2C%20via%20San%20Domenico%2C%20Monopoli&dates=20261129T170000Z%2F20261129T180000Z&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/333178.html"
-      },
-      {
-        "title": "Pasquale Iannone – Solo recital",
-        "subtitle": "Domenica 29 novembre • 18:00",
-        "dateTime": "2026-11-29T18:00",
-        "text": "live • Rutigliano • Teatro Metamorfosi • Variazioni per pianoforte, Beethoven, Chopin e Rachmaninov • Ingresso 8–15 €",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pasquale%20Iannone%20%E2%80%93%20Solo%20recital&details=live%20%E2%80%A2%20Rutigliano%20%E2%80%A2%20Teatro%20Metamorfosi%20%E2%80%A2%20Variazioni%20per%20pianoforte%2C%20Beethoven%2C%20Chopin%20e%20Rachmaninov%20%E2%80%A2%20Ingresso%208%E2%80%9315%20%E2%82%AC&location=Teatro%20Metamorfosi%2C%20Rutigliano&dates=20261129T180000%2F20261129T200000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/336262.html"
-      },
-      {
         "title": "Pettolata nel chiostro",
         "subtitle": "Domenica 29 novembre • 19:00",
         "dateTime": "2026-11-29T19:00",
@@ -623,24 +605,6 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/337372.html"
       },
       {
-        "title": "Candlelight – Tributo a Ludovico Einaudi",
-        "subtitle": "Domenica 29 novembre • Ore 19:00",
-        "dateTime": "2026-11-29T19:00",
-        "text": "live • Noicattaro • UNAHOTELS Regina Bari, SP57, Noicattaro • Pianoforte solista, Daniele Chiappini",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Candlelight%20%E2%80%93%20Tributo%20a%20Ludovico%20Einaudi&dates=20261129T190000/20261129T200000&ctz=Europe%2FRome&details=live%20%E2%80%A2%20Noicattaro%20%E2%80%A2%20UNAHOTELS%20Regina%20Bari%2C%20SP57%2C%20Noicattaro%20%E2%80%A2%20Pianoforte%20solista%2C%20Daniele%20Chiappini&location=UNAHOTELS%20Regina%20Bari%2C%20SP57%2C%20Noicattaro",
-        "linkDettagliEvento": "https://feverup.com/m/139157/en"
-      },
-      {
-        "title": "Jessica Yuma – Recital pianistico",
-        "subtitle": "Domenica 29 novembre • 20:00",
-        "dateTime": "2026-11-29T20:00",
-        "text": "live • Bari • Teatro Kursaal Santalucia • Recital con musiche di Chopin, Busoni e Brahms • Ingresso a pagamento",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Jessica%20Yuma%20%E2%80%93%20Recital%20pianistico&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Teatro%20Kursaal%20Santalucia%20%E2%80%A2%20Recital%20con%20musiche%20di%20Chopin%2C%20Busoni%20e%20Brahms%20%E2%80%A2%20Ingresso%20a%20pagamento&location=Teatro%20Kursaal%20Santalucia%2C%20Largo%20Adua%205%2F9%2C%20Bari&dates=20261129T190000Z%2F20261129T200000Z&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/323114.html"
-      },
-      {
         "title": "Accensione dell’albero di Natale",
         "subtitle": "Domenica 29 novembre • 20:00",
         "dateTime": "2026-11-29T20:00",
@@ -648,24 +612,6 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Accensione%20dell%E2%80%99albero%20di%20Natale&dates=20261129T200000%2F20261129T200000&details=evento%20tradizionale%20%E2%80%A2%20Andria%20%E2%80%A2%20Piazza%20Catuma%20%E2%80%A2%20Accensione%20dell%E2%80%99albero%20con%20il%20coro%20Black%20%26%20Blues%20e%20Al%20Bano&location=Piazza%20Catuma%2C%20Andria&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.andria.bt.it/it/news/accendiamo-lalbero-accendiamo-la-speranza-un-momento-di-comunita-memoria-e-condivisione"
-      },
-      {
-        "title": "Semplicemente Mimì",
-        "subtitle": "Domenica 29 novembre • 20:30",
-        "dateTime": "2026-11-29T20:30",
-        "text": "live • Molfetta • Auditorium Madonna della Rosa, Viale Papa Giovanni Paolo II • Omaggio a Mia Martini con Annalisa Marella e band; ingresso 7,50–10 €",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Semplicemente%20Mim%C3%AC&dates=20261129T203000/20261129T203000&details=live%20%E2%80%A2%20Molfetta%20%E2%80%A2%20Auditorium%20Madonna%20della%20Rosa%2C%20Viale%20Papa%20Giovanni%20Paolo%20II%20%E2%80%A2%20Omaggio%20a%20Mia%20Martini%20con%20Annalisa%20Marella%20e%20band%3B%20ingresso%207%2C50%E2%80%9310%20%E2%82%AC&location=Auditorium%20Madonna%20della%20Rosa%2C%20Viale%20Papa%20Giovanni%20Paolo%20II%2C%20Molfetta&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://oooh.events/evento/semplicemente-mimi-biglietti/"
-      },
-      {
-        "title": "Candlelight – Tributo a Hans Zimmer",
-        "subtitle": "Domenica 29 novembre • Ore 21:00",
-        "dateTime": "2026-11-29T21:00",
-        "text": "live • Noicattaro • UNAHOTELS Regina Bari, SP57, Noicattaro • Concerto tributo dal vivo, colonne sonore",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Candlelight%20%E2%80%93%20Tributo%20a%20Hans%20Zimmer&dates=20261129T210000/20261129T220000&ctz=Europe%2FRome&details=live%20%E2%80%A2%20Noicattaro%20%E2%80%A2%20UNAHOTELS%20Regina%20Bari%2C%20SP57%2C%20Noicattaro%20%E2%80%A2%20Concerto%20tributo%20dal%20vivo%2C%20colonne%20sonore&location=UNAHOTELS%20Regina%20Bari%2C%20SP57%2C%20Noicattaro",
-        "linkDettagliEvento": "https://feverup.com/m/194401/de"
       },
       {
         "title": "Biagio Antonacci – Cover band",
@@ -792,6 +738,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Silvia%20Mezzanotte%20%E2%80%93%20InCanto%20Italiano&details=live%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Auditorium%20Teatro%20Radar%20%E2%80%A2%20Concerto%20con%20Orchestra%20Suoni%20del%20Sud%20%E2%80%A2%20Ingresso%2015%20%E2%82%AC&location=Auditorium%20Teatro%20Radar%2C%20Via%20Magenta%2071%2C%20Monopoli&dates=20261203T200000Z%2F20261203T210000Z&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/329983.html"
+      },
+      {
+        "title": "Rossorelativo – Tributo a Tiziano Ferro",
+        "subtitle": "Giovedì 3 dicembre • 21:00",
+        "dateTime": "2026-12-03T21:00",
+        "text": "live • Bari • Fix It Culture, Viale Luigi Einaudi 60 • Cena spettacolo con tributo dal vivo a Tiziano Ferro",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rossorelativo%20%E2%80%93%20Tributo%20a%20Tiziano%20Ferro&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Fix%20It%20Culture%2C%20Viale%20Luigi%20Einaudi%2060%20%E2%80%A2%20Cena%20spettacolo%20con%20tributo%20dal%20vivo%20a%20Tiziano%20Ferro&location=Fix%20It%20Culture%2C%20Viale%20Luigi%20Einaudi%2060%2C%20Bari&dates=20261203T210000%2F20261203T210000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/bari/rossorelativo-tributo-a-tiziano-ferro-live-show-dinner-170711"
       },
       {
         "title": "Mercatino di San Nicola",
