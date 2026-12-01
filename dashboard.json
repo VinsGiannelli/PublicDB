@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-11-30T21:14:00.000Z",
+  "lastModifiedDate": "2026-12-01T04:05:23.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-11-30T21:14:00.000Z",
+    "lastModifiedDate": "2026-12-01T04:05:23.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -436,15 +436,6 @@
     },
     "items": [
       {
-        "title": "Biagio Antonacci – Cover band",
-        "subtitle": "lunedì 30 novembre 2026",
-        "dateTime": "2026-11-30T00:00",
-        "text": "live • Cisternino • 20m2, Via Gaetano d’Amico 11 • Serata cover dedicata a Biagio Antonacci; orario non pubblicato",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Biagio%20Antonacci%20%E2%80%93%20Cover%20band&dates=20261130%2F20261201&details=Serata%20cover%20dedicata%20a%20Biagio%20Antonacci&location=20m2%2C%20Via%20Gaetano%20d%E2%80%99Amico%2011%2C%20Cisternino&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://20m2official.it/cisternino"
-      },
-      {
         "title": "Presepe di Luce",
         "subtitle": "Lunedì 30 novembre • Ore 16:00",
         "dateTime": "2026-11-30T16:00",
@@ -461,15 +452,6 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=evento%20tradizionale%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Percorso%20di%20installazioni%20luminose%20dedicate%20a%20Pinocchio%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Centro%20storico%2C%20Locorotondo&dates=20261130T160000%2F20261130T230000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
-      },
-      {
-        "title": "Suah Ye – Festival Pianistico del Mediterraneo",
-        "subtitle": "Lunedì 30 novembre • 20:00",
-        "dateTime": "2026-11-30T20:00",
-        "text": "live • Bari • Teatro Kursaal Santalucia • Con Orchestra Filarmonica del Mediterraneo diretta da Alberto Maniaci, Beethoven e Schumann • Ingresso 7,50–15 €",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Suah%20Ye%20%E2%80%93%20Festival%20Pianistico%20del%20Mediterraneo&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Teatro%20Kursaal%20Santalucia%20%E2%80%A2%20Con%20Orchestra%20Filarmonica%20del%20Mediterraneo%20diretta%20da%20Alberto%20Maniaci%2C%20Beethoven%20e%20Schumann%20%E2%80%A2%20Ingresso%207%2C50%E2%80%9315%20%E2%82%AC&location=Teatro%20Kursaal%20Santalucia%2C%20Bari&dates=20261130T200000%2F20261130T220000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/334937.html"
       },
       {
         "title": "Villaggio del Gusto – Christmas Edition",
@@ -643,6 +625,15 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338648.html"
       },
       {
+        "title": "The Floydians – Tributo ai Pink Floyd",
+        "subtitle": "Venerdì 4 dicembre",
+        "dateTime": "2026-12-04T00:00",
+        "text": "live • Matera • MidNight Pub Live, Via dell’Agricoltura • Tributo dal vivo ai Pink Floyd; ingresso libero; orario discordante",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20Floydians%20%E2%80%93%20Tributo%20ai%20Pink%20Floyd&dates=20261204%2F20261205&details=live%20%E2%80%A2%20Matera%20%E2%80%A2%20MidNight%20Pub%20Live%2C%20Via%20dell%E2%80%99Agricoltura%20%E2%80%A2%20Tributo%20dal%20vivo%20ai%20Pink%20Floyd%3B%20ingresso%20libero%3B%20orario%20discordante&location=MidNight%20Pub%20Live%2C%20Via%20dell%E2%80%99Agricoltura%2C%20Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.evients.com/events/the-floydians-pink-floyd-tribute-band/8cb30e3b1f3d441db5d98d745ab7655a"
+      },
+      {
         "title": "Mercatino Natalizio",
         "subtitle": "Venerdì 4 dicembre, ore 10:00",
         "dateTime": "2026-12-04T10:00",
@@ -749,6 +740,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto%20%E2%80%93%20Christmas%20Edition&details=Mercatini%20artigianali%2C%20prodotti%20tipici%20pugliesi%20e%20street%20food&location=Piazza%20Umberto%20I%2C%20Bari&dates=20261205%2F20261206&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://visitabari.com/natale-a-bari/"
+      },
+      {
+        "title": "Wanted Trio – Rock acustico",
+        "subtitle": "Sabato 5 dicembre",
+        "dateTime": "2026-12-05T00:00",
+        "text": "live • Bari • Black Horses Pub, Via Principe Amedeo 162 • Classici rock in acustico; ingresso libero con consumazione obbligatoria; orario discordante",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wanted%20Trio%20%E2%80%93%20Rock%20acustico&dates=20261205%2F20261206&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Black%20Horses%20Pub%2C%20Via%20Principe%20Amedeo%20162%20%E2%80%A2%20Classici%20rock%20in%20acustico%3B%20ingresso%20libero%20con%20consumazione%20obbligatoria%3B%20orario%20discordante&location=Black%20Horses%20Pub%2C%20Via%20Principe%20Amedeo%20162%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338647.html"
       },
       {
         "title": "Mercatino Natalizio",
