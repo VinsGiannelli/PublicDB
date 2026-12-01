@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-01T04:05:23.000Z",
+  "lastModifiedDate": "2026-12-01T06:40:50.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-01T04:05:23.000Z",
+    "lastModifiedDate": "2026-12-01T06:40:50.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -435,24 +435,6 @@
       "watchlistHash": "e78da8d7"
     },
     "items": [
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "Lunedì 30 novembre • Ore 16:00",
-        "dateTime": "2026-11-30T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, accesso da Via Monte Pertica • VI edizione, luminarie artigianali e audioguide; ingresso gratuito",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261130T160000%2F20261130T220000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
-        "title": "Luci di Natale – Le Avventure di Pinocchio",
-        "subtitle": "Lunedì 30 novembre • 16:00",
-        "dateTime": "2026-11-30T16:00",
-        "text": "evento tradizionale • Locorotondo • Centro storico • Percorso di installazioni luminose dedicate a Pinocchio, dalle 16:00 alle 23:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=evento%20tradizionale%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Percorso%20di%20installazioni%20luminose%20dedicate%20a%20Pinocchio%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Centro%20storico%2C%20Locorotondo&dates=20261130T160000%2F20261130T230000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
-      },
       {
         "title": "Villaggio del Gusto – Christmas Edition",
         "subtitle": "Martedì 1 dicembre",
@@ -751,6 +733,15 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338647.html"
       },
       {
+        "title": "Sagra del Tarallo – Il profumo di Gravina",
+        "subtitle": "Sabato 5 dicembre",
+        "dateTime": "2026-12-05T00:00",
+        "text": "sagra • Gravina in Puglia • Museo Civico • Presentazione della Tombola Gravinese e tombolata",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sagra%20del%20Tarallo%20%E2%80%93%20Il%20profumo%20di%20Gravina&details=sagra%20%E2%80%A2%20Gravina%20in%20Puglia%20%E2%80%A2%20Museo%20Civico%20%E2%80%A2%20Presentazione%20della%20Tombola%20Gravinese%20e%20tombolata&location=Museo%20Civico%2C%20Gravina%20in%20Puglia&dates=20261205%2F20261206&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://trovasagre.com/evento/il-profumo-di-gravina-sagra-del-tarallo-gravina-in-puglia-ba-2026"
+      },
+      {
         "title": "Mercatino Natalizio",
         "subtitle": "Sabato 5 dicembre • ore 10:00",
         "dateTime": "2026-12-05T10:00",
@@ -812,6 +803,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Accensione%20dell'albero%20di%20Natale&details=evento%20tradizionale%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20del%20Ferrarese%20%E2%80%A2%20Cerimonia%20di%20accensione%20dell'albero%20natalizio%20con%20oltre%2050.000%20luci%20LED&location=Piazza%20del%20Ferrarese%2C%20Bari&dates=20261205T200000%2F20261205T210000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.bariviva.it/notizie/in-piazza-del-ferrarese-torna-il-grande-albero-di-natale-con-50mila-luci-colorate/"
+      },
+      {
+        "title": "Illuminandia – Inaugurazione",
+        "subtitle": "Sabato 5 dicembre • Ore 20:00",
+        "dateTime": "2026-12-05T20:00",
+        "text": "evento tradizionale • Monopoli • Piazza Vittorio Emanuele II • Accensione delle luminarie e spettacolo inaugurale; ingresso gratuito",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Inaugurazione&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20%E2%80%A2%20Accensione%20delle%20luminarie%20e%20spettacolo%20inaugurale%3B%20ingresso%20gratuito&location=Piazza%20Vittorio%20Emanuele%20II%2C%20Monopoli&dates=20261205T200000%2F20261205T223000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Il-parco-di-luminarie-pugliesi-gratuito-piu-grande-d-Europa"
       },
       {
         "title": "50 anni di U2 – UnderSkin",
