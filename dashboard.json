@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-01T09:12:57.000Z",
+  "lastModifiedDate": "2026-12-01T16:05:26.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-01T09:12:57.000Z",
+    "lastModifiedDate": "2026-12-01T16:05:26.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -670,6 +670,15 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338617.html"
       },
       {
+        "title": "Duguma Live",
+        "subtitle": "Venerdì 4 dicembre • 21:30",
+        "dateTime": "2026-12-04T21:30",
+        "text": "live • Bari • Buò, Via Mameli 4 • Concerto di world music con Cesare Pastanella, Ana Estrela e Aldo De Palma",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Duguma%20Live&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Bu%C3%B2%2C%20Via%20Mameli%204%20%E2%80%A2%20Concerto%20di%20world%20music%20con%20Cesare%20Pastanella%2C%20Ana%20Estrela%20e%20Aldo%20De%20Palma&location=Bu%C3%B2%2C%20Via%20Mameli%204%2C%20Bari&dates=20261204T213000%2F20261204T213000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/337627.html"
+      },
+      {
         "title": "Surfer Joe Trio",
         "subtitle": "Venerdì 4 dicembre • 22:00",
         "dateTime": "2026-12-04T22:00",
@@ -830,6 +839,24 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Italian%20%26%20International%20Cover%20Band&details=live%20%E2%80%A2%20Matera%20%E2%80%A2%20Midnight%20Pub%20Live%2C%20Via%20dell'Agricoltura%20%E2%80%A2%20Cover%20band%20italiana%20e%20internazionale&location=Midnight%20Pub%20Live%2C%20Via%20dell'Agricoltura%2C%20Matera&dates=20261205T220000%2F20261205T220000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.midnightpublive.com/event/italian-international-cover-band/"
+      },
+      {
+        "title": "Hyenas – Tributo agli Afterhours",
+        "subtitle": "Sabato 5 dicembre • 22:00",
+        "dateTime": "2026-12-05T22:00",
+        "text": "live • Bari • Cabaret Voltaire 1916, Viale Alessandro Volta 35 • Tributo rock dal vivo agli Afterhours",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Hyenas%20%E2%80%93%20Tributo%20agli%20Afterhours&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Cabaret%20Voltaire%201916%2C%20Viale%20Alessandro%20Volta%2035%20%E2%80%A2%20Tributo%20rock%20dal%20vivo%20agli%20Afterhours&location=Cabaret%20Voltaire%201916%2C%20Viale%20Alessandro%20Volta%2035%2C%20Bari&dates=20261205T220000%2F20261205T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/337571.html"
+      },
+      {
+        "title": "Surfer Joe Live",
+        "subtitle": "Sabato 5 dicembre • 22:00",
+        "dateTime": "2026-12-05T22:00",
+        "text": "live • Ruvo di Puglia • Scarlatti Cafè, Via Alessandro Scarlatti 24 • Concerto di surf music; ingresso libero",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Surfer%20Joe%20Live&details=live%20%E2%80%A2%20Ruvo%20di%20Puglia%20%E2%80%A2%20Scarlatti%20Caf%C3%A8%2C%20Via%20Alessandro%20Scarlatti%2024%20%E2%80%A2%20Concerto%20di%20surf%20music%3B%20ingresso%20libero&location=Scarlatti%20Caf%C3%A8%2C%20Via%20Alessandro%20Scarlatti%2024%2C%20Ruvo%20di%20Puglia&dates=20261205T220000%2F20261205T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338856.html"
       },
       {
         "title": "Happy Days Music Band",
