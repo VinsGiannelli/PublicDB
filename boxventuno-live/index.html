@@ -10,11 +10,11 @@
 <main id="startup" hidden><button type="button" class="primary" id="startApp">Avvia app</button></main>
 <main id="live" hidden><header><div class="statuses"><span id="offline" class="status">Offline: verifica…</span><span id="wake" class="status">Schermo: verifica…</span><span id="sync" class="status">Scaletta: caricamento…</span></div><div class="header-actions"><span class="tag">LIVE</span><button id="fullscreen" class="fullscreen-button" type="button" aria-label="Attiva schermo intero" title="Schermo intero" aria-pressed="false"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="fullscreenIcon" d="M8 3H3v5 M16 3h5v5 M21 16v5h-5 M3 16v5h5"/></svg></button></div></header><div id="fullscreenHint" class="fullscreen-hint" role="status" hidden></div>
 <section class="metro"><div id="position" class="sub">SELEZIONA UN BRANO</div><div class="song-title" id="songTitle">Pronto per suonare</div><div class="bpm"><span id="bpm">—</span> <small>BPM</small></div><div class="beats" id="beats" aria-hidden="true"></div><div class="progress" aria-hidden="true"><span id="progress"></span></div><div class="controls"><button id="stop" disabled>■ Stop</button><button class="primary" id="next" disabled>Prossimo ▶</button></div></section>
-<div class="listhead"><span>SCALETTA LIVE</span><span id="count"></span></div><div id="list"></div><p class="foot">Nessun audio</p></main>
+<div class="listhead"><span>SCALETTA LIVE</span><span id="count"></span></div><div id="list"></div><p class="foot" aria-hidden="true">&nbsp;</p></main>
 <script>
 'use strict';
 const $=id=>document.getElementById(id);let songs=[],active=-1,start=0,raf=0,lock=null,installPrompt=null,entered=false,lastBeat=-1,requesting=false;
-const cacheName='boxventuno-live-v12';
+const cacheName='boxventuno-live-v13';
 function status(id,txt,cls=''){const e=$(id);e.textContent=txt;e.className='status '+cls}
 function drawBeats(n){$('beats').replaceChildren();for(let i=0;i<n;i++){const e=document.createElement('span');e.className='beat'+(!i?' first':'');e.textContent=i+1;$('beats').append(e)}lastBeat=-1}
 drawBeats(4);
