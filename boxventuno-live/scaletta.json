@@ -113,23 +113,25 @@
     "order": 11,
     "title": "Ogni mio istante",
     "artist": "Negramaro",
-    "bpm": 80,
-    "beats": 4,
-    "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://getsongbpm.com/album/mentre-tutto-scorre/lxYGr",
-    "meterStatus": "dimostrativa"
+    "bpm": null,
+    "beats": null,
+    "meter": null,
+    "bpmStatus": "non applicabile",
+    "bpmSource": "Utente",
+    "meterStatus": "non applicabile",
+    "noDrums": true
   },
   {
     "order": 12,
     "title": "Solo per te",
     "artist": "Negramaro",
-    "bpm": 84,
-    "beats": 4,
-    "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://getsongbpm.com/album/mentre-tutto-scorre/lxYGr",
-    "meterStatus": "dimostrativa"
+    "bpm": null,
+    "beats": null,
+    "meter": null,
+    "bpmStatus": "non applicabile",
+    "bpmSource": "Utente",
+    "meterStatus": "non applicabile",
+    "noDrums": true
   },
   {
     "order": 13,
