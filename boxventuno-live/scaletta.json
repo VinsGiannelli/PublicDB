@@ -69,11 +69,11 @@
     "order": 7,
     "title": "La Voglia che non vorrei",
     "artist": "Nek",
-    "bpm": 92,
+    "bpm": 90,
     "beats": 4,
     "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://songdata.io/album/2OXv5X4J2y9CQ7eVSNEHad/Greatest-Hits-1992-2010-E-da-qui-by-Nek",
+    "bpmStatus": "confermato",
+    "bpmSource": "Utente",
     "meterStatus": "dimostrativa"
   },
   {
