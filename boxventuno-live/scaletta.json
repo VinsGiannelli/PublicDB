@@ -103,11 +103,11 @@
     "title": "Solo 3 Minuti",
     "artist": "Negramaro",
     "bpm": 140,
-    "beats": 4,
-    "meter": "4/4",
+    "beats": 3,
+    "meter": "3/4",
     "bpmStatus": "provvisorio",
     "bpmSource": "https://tunebat.com/Info/Solo3Min-Negramaro/0X1q9dp4z8MYFYaUDm2unn",
-    "meterStatus": "dimostrativa"
+    "meterStatus": "confermato"
   },
   {
     "order": 11,
