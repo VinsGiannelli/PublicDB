@@ -148,11 +148,11 @@
     "order": 14,
     "title": "Meravigliosa (La luna)",
     "artist": "Renga",
-    "bpm": 129,
+    "bpm": 128,
     "beats": 4,
     "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://getsongbpm.com/song/meravigliosa-la-luna/jrQYY",
+    "bpmStatus": "confermato",
+    "bpmSource": "Utente",
     "meterStatus": "dimostrativa"
   },
   {
