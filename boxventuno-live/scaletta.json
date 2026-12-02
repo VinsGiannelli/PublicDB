@@ -137,11 +137,11 @@
     "order": 13,
     "title": "Estate",
     "artist": "Negramaro",
-    "bpm": 90,
+    "bpm": 87,
     "beats": 4,
     "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://trackify.am/track/1YMZMHHiKqdGOv7SXtmTno/tempo",
+    "bpmStatus": "confermato",
+    "bpmSource": "Utente",
     "meterStatus": "dimostrativa"
   },
   {
