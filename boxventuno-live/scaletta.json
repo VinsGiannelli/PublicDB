@@ -25,11 +25,11 @@
     "order": 3,
     "title": "Nuvole e lenzuola",
     "artist": "Negramaro",
-    "bpm": 135,
+    "bpm": 123,
     "beats": 4,
     "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://songbpm.com/%40negramaro/nuvole-e-lenzuola",
+    "bpmStatus": "confermato",
+    "bpmSource": "Utente",
     "meterStatus": "dimostrativa"
   },
   {
