@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-02T10:37:16.000Z",
+  "lastModifiedDate": "2026-12-02T17:38:11.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-02T10:37:16.000Z",
+    "lastModifiedDate": "2026-12-02T17:38:11.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -742,6 +742,33 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/terlizzi/fiera-di-san-nicola-132110"
       },
       {
+        "title": "Accensione dell’albero di Natale",
+        "subtitle": "Sabato 5 dicembre",
+        "dateTime": "2026-12-05T00:00",
+        "text": "evento tradizionale • Andria • Piazza Vittorio Emanuele II • Cerimonia con Al Bano Carrisi e coro gospel Black & Blues",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Accensione%20dell%E2%80%99albero%20di%20Natale&details=evento%20tradizionale%20%E2%80%A2%20Andria%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20%E2%80%A2%20Cerimonia%20con%20Al%20Bano%20Carrisi%20e%20coro%20gospel%20Black%20%26%20Blues&location=Piazza%20Vittorio%20Emanuele%20II%2C%20Andria&dates=20261205%2F20261206&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.regionepuglia.org/mercatini-natale-bat/"
+      },
+      {
+        "title": "Natale sotto gli archi",
+        "subtitle": "Sabato 5 dicembre",
+        "dateTime": "2026-12-05T00:00",
+        "text": "evento tradizionale • Palo del Colle • Centro storico • Manifestazione natalizia nel centro storico",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Natale%20sotto%20gli%20archi&details=evento%20tradizionale%20%E2%80%A2%20Palo%20del%20Colle%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Manifestazione%20natalizia%20nel%20centro%20storico&location=Centro%20storico%2C%20Palo%20del%20Colle&dates=20261205%2F20261206&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://buzzeventmap.com/eventi/barletta-andria-trani/questo-weekend"
+      },
+      {
+        "title": "Incanto – Natale a Corato",
+        "subtitle": "Sabato 5 dicembre",
+        "dateTime": "2026-12-05T00:00",
+        "text": "evento tradizionale • Corato • Centro storico e borgo antico • Manifestazione natalizia",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Incanto%20%E2%80%93%20Natale%20a%20Corato&details=evento%20tradizionale%20%E2%80%A2%20Corato%20%E2%80%A2%20Centro%20storico%20e%20borgo%20antico%20%E2%80%A2%20Manifestazione%20natalizia&location=Centro%20storico%20e%20borgo%20antico%2C%20Corato&dates=20261205%2F20261206&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://buzzeventmap.com/eventi/barletta-andria-trani/questo-weekend"
+      },
+      {
         "title": "Mercatino Natalizio",
         "subtitle": "Sabato 5 dicembre • ore 10:00",
         "dateTime": "2026-12-05T10:00",
@@ -938,6 +965,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20al%20Parco%20Belvedere&details=mercatino%20%E2%80%A2%20Ruvo%20di%20Puglia%20%E2%80%A2%20Parco%20Belvedere%20%E2%80%A2%20Casette%20natalizie%2C%20laboratori%20e%20intrattenimento%20dalle%2016%20alle%2022%3B%20accensione%20dell%E2%80%99albero%20alle%2018&location=Parco%20Belvedere%2C%20Ruvo%20di%20Puglia&dates=20261206%2F20261207&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.ruvoviva.it/notizie/mercatini-di-natale-al-parco-belvedere-di-ruvo-di-puglia-le-date/"
+      },
+      {
+        "title": "Mercatini di Natale",
+        "subtitle": "Domenica 6 dicembre",
+        "dateTime": "2026-12-06T00:00",
+        "text": "mercatino • Trani • Porto • Apertura dei mercatini natalizi",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Trani%20%E2%80%A2%20Porto%20%E2%80%A2%20Apertura%20dei%20mercatini%20natalizi&location=Porto%2C%20Trani&dates=20261206%2F20261207&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.regionepuglia.org/mercatini-natale-bat/"
       },
       {
         "title": "Mostra Hobbismo e Scambio a Carbonara",
