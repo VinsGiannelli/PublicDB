@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-02T01:36:04.000Z",
+  "lastModifiedDate": "2026-12-02T01:36:37.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-01T16:05:26.000Z",
+    "lastModifiedDate": "2026-12-02T01:36:37.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -435,33 +435,6 @@
       "watchlistHash": "e78da8d7"
     },
     "items": [
-      {
-        "title": "Villaggio del Gusto – Christmas Edition",
-        "subtitle": "Martedì 1 dicembre",
-        "dateTime": "2026-12-01T00:00",
-        "text": "mercatino • Bari • Piazza Umberto I • Mercatini artigianali, prodotti tipici pugliesi e street food",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto%20%E2%80%93%20Christmas%20Edition&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Mercatini%20artigianali%2C%20prodotti%20tipici%20pugliesi%20e%20street%20food&location=Piazza%20Umberto%20I%2C%20Bari&dates=20261201%2F20261202&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.bariexperience.com/news-eventi/villaggio-del-gusto-2026-christmas-edition-bari-natale-piazza-umberto-mercatini-luminarie-streetfood/"
-      },
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "Martedì 1 dicembre • Ore 16:00",
-        "dateTime": "2026-12-01T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, accesso da Via Monte Pertica • VI edizione, luminarie artigianali e audioguide; ingresso gratuito",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261201T160000%2F20261201T220000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
-        "title": "Luci di Natale – Le Avventure di Pinocchio",
-        "subtitle": "Martedì 1 dicembre • 16:00",
-        "dateTime": "2026-12-01T16:00",
-        "text": "evento tradizionale • Locorotondo • Centro storico • Percorso di installazioni luminose dedicate a Pinocchio, dalle 16:00 alle 23:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=evento%20tradizionale%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Percorso%20di%20installazioni%20luminose%20dedicate%20a%20Pinocchio%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Centro%20storico%2C%20Locorotondo&dates=20261201T160000%2F20261201T230000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
-      },
       {
         "title": "Villaggio del Gusto – Christmas Edition",
         "subtitle": "Mercoledì 2 dicembre",
@@ -751,6 +724,24 @@
         "linkDettagliEvento": "https://trovasagre.com/evento/il-profumo-di-gravina-sagra-del-tarallo-gravina-in-puglia-ba-2026"
       },
       {
+        "title": "Aspettando San Nicola",
+        "subtitle": "Sabato 5 dicembre",
+        "dateTime": "2026-12-05T00:00",
+        "text": "evento tradizionale • Terlizzi • Piazza Cavour • Discesa di San Nicola e Adeodato dalla Torre dell’Orologio",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aspettando%20San%20Nicola&details=evento%20tradizionale%20%E2%80%A2%20Terlizzi%20%E2%80%A2%20Piazza%20Cavour%20%E2%80%A2%20Discesa%20di%20San%20Nicola%20e%20Adeodato%20dalla%20Torre%20dell%E2%80%99Orologio&location=Piazza%20Cavour%2C%20Terlizzi&dates=20261205%2F20261206&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.terlizziviva.it/notizie/aspettando-san-nicola-terlizzi-si-prepara-alla-discesa-del-santo-e-di-adeodato-dalla-torre-dell-orologio/"
+      },
+      {
+        "title": "Fiera di San Nicola",
+        "subtitle": "Sabato 5 dicembre",
+        "dateTime": "2026-12-05T00:00",
+        "text": "mercatino • Terlizzi • Terlizzi • Fiera tradizionale con posteggi commerciali",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiera%20di%20San%20Nicola&details=mercatino%20%E2%80%A2%20Terlizzi%20%E2%80%A2%20Terlizzi%20%E2%80%A2%20Fiera%20tradizionale%20con%20posteggi%20commerciali&location=Terlizzi%2C%20Terlizzi&dates=20261205%2F20261206&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/terlizzi/fiera-di-san-nicola-132110"
+      },
+      {
         "title": "Mercatino Natalizio",
         "subtitle": "Sabato 5 dicembre • ore 10:00",
         "dateTime": "2026-12-05T10:00",
@@ -803,6 +794,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20di%20Natale%20di%20Sant%E2%80%99Andrea&dates=20261205T180000%2F20261205T220000&details=evento%20tradizionale%20%E2%80%A2%20Conversano%20%E2%80%A2%20Parrocchia%20Sant%E2%80%99Andrea%20Apostolo%20%E2%80%A2%20Inaugurazione%20del%20villaggio%20natalizio%20dalle%2018%3A00%20alle%2022%3A00&location=Parrocchia%20Sant%E2%80%99Andrea%20Apostolo%2C%20Conversano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.oggiconversano.it/2026/11/10/conversano-si-avvicina-il-25-dicembre-e-torna-il-villaggio-di-natale-della-parrocchia-santandrea-apostolo/"
+      },
+      {
+        "title": "Pettole nelle Gnostre e Cioccolato in Sagra",
+        "subtitle": "Sabato 5 dicembre • 18:00",
+        "dateTime": "2026-12-05T18:00",
+        "text": "sagra • Noci • Centro storico • Pettole, cioccolato e prodotti artigianali; ingresso gratuito",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pettole%20nelle%20Gnostre%20e%20Cioccolato%20in%20Sagra&details=sagra%20%E2%80%A2%20Noci%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Pettole%2C%20cioccolato%20e%20prodotti%20artigianali%3B%20ingresso%20gratuito&location=Centro%20storico%2C%20Noci&dates=20261205T180000%2F20261205T180000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.telebari.it/spettacoli/273165-a-noci-i-sapori-di-natale-dopo-15-anni-torna-pettole-nelle-gnostre-e-cioccolato-in-sagra.html"
       },
       {
         "title": "Accensione dell'albero di Natale",
@@ -974,6 +974,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Piantagrane%20%E2%80%93%20Festa%20Rurale&details=Mercatino%20di%20produttori%20e%20artigiani%2C%20scambio%20semi%20e%20talee&location=MAT%20Laboratorio%20urbano%2C%20Terlizzi&dates=20261206T103000%2F20261206T113000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/mercatini/"
+      },
+      {
+        "title": "Pettole nelle Gnostre e Cioccolato in Sagra",
+        "subtitle": "Domenica 6 dicembre • 11:00",
+        "dateTime": "2026-12-06T11:00",
+        "text": "sagra • Noci • Centro storico • Pettole, cioccolato e prodotti artigianali; ingresso gratuito",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pettole%20nelle%20Gnostre%20e%20Cioccolato%20in%20Sagra&details=sagra%20%E2%80%A2%20Noci%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Pettole%2C%20cioccolato%20e%20prodotti%20artigianali%3B%20ingresso%20gratuito&location=Centro%20storico%2C%20Noci&dates=20261206T110000%2F20261206T110000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.telebari.it/spettacoli/273165-a-noci-i-sapori-di-natale-dopo-15-anni-torna-pettole-nelle-gnostre-e-cioccolato-in-sagra.html"
       },
       {
         "title": "Danze dal mondo – Trio Amaj",
