@@ -80,11 +80,11 @@
     "order": 8,
     "title": "Lascia Che Io Sia",
     "artist": "Nek",
-    "bpm": 97,
+    "bpm": 95,
     "beats": 4,
     "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://chordify.net/it/chords/nek-songs/lascia-che-io-sia-chords",
+    "bpmStatus": "confermato",
+    "bpmSource": "Utente",
     "meterStatus": "dimostrativa"
   },
   {
