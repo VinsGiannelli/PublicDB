@@ -91,11 +91,11 @@
     "order": 9,
     "title": "Laura Non C’è",
     "artist": "Nek",
-    "bpm": 126,
+    "bpm": 120,
     "beats": 4,
     "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://songbpm.com/%40nek/laura-non-c-e",
+    "bpmStatus": "confermato",
+    "bpmSource": "Utente",
     "meterStatus": "dimostrativa"
   },
   {
