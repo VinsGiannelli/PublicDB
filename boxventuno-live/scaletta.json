@@ -168,14 +168,15 @@
   },
   {
     "order": 16,
-    "title": "Sei solo tu (acustico) (tagliato)",
+    "title": "Sei solo tu (acustico)",
     "artist": "Nek",
-    "bpm": 95,
-    "beats": 4,
-    "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://songbpm.com/%40nek/sei-solo-tu-senza-laura-pausini",
-    "meterStatus": "dimostrativa"
+    "bpm": null,
+    "beats": null,
+    "meter": null,
+    "bpmStatus": "non applicabile",
+    "bpmSource": "Utente",
+    "meterStatus": "non applicabile",
+    "noDrums": true
   },
   {
     "order": 17,
