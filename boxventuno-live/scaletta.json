@@ -183,11 +183,11 @@
     "title": "E da qui",
     "artist": "Nek",
     "bpm": 155,
-    "beats": 4,
-    "meter": "4/4",
+    "beats": 3,
+    "meter": "3/4",
     "bpmStatus": "confermato",
     "bpmSource": "Utente",
-    "meterStatus": "dimostrativa"
+    "meterStatus": "confermato"
   },
   {
     "order": 18,
