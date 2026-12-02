@@ -182,11 +182,11 @@
     "order": 17,
     "title": "E da qui",
     "artist": "Nek",
-    "bpm": 157,
+    "bpm": 155,
     "beats": 4,
     "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://songbpm.com/%40nek/e-da-qui",
+    "bpmStatus": "confermato",
+    "bpmSource": "Utente",
     "meterStatus": "dimostrativa"
   },
   {
