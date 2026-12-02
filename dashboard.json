@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-02T01:36:37.000Z",
+  "lastModifiedDate": "2026-12-02T10:14:59.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-02T01:36:37.000Z",
+    "lastModifiedDate": "2026-12-02T10:14:59.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -580,15 +580,6 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338648.html"
       },
       {
-        "title": "The Floydians – Tributo ai Pink Floyd",
-        "subtitle": "Venerdì 4 dicembre",
-        "dateTime": "2026-12-04T00:00",
-        "text": "live • Matera • MidNight Pub Live, Via dell’Agricoltura • Tributo dal vivo ai Pink Floyd; ingresso libero; orario discordante",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20Floydians%20%E2%80%93%20Tributo%20ai%20Pink%20Floyd&dates=20261204%2F20261205&details=live%20%E2%80%A2%20Matera%20%E2%80%A2%20MidNight%20Pub%20Live%2C%20Via%20dell%E2%80%99Agricoltura%20%E2%80%A2%20Tributo%20dal%20vivo%20ai%20Pink%20Floyd%3B%20ingresso%20libero%3B%20orario%20discordante&location=MidNight%20Pub%20Live%2C%20Via%20dell%E2%80%99Agricoltura%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.evients.com/events/the-floydians-pink-floyd-tribute-band/8cb30e3b1f3d441db5d98d745ab7655a"
-      },
-      {
         "title": "Mercatino Natalizio",
         "subtitle": "Venerdì 4 dicembre, ore 10:00",
         "dateTime": "2026-12-04T10:00",
@@ -650,6 +641,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Duguma%20Live&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Bu%C3%B2%2C%20Via%20Mameli%204%20%E2%80%A2%20Concerto%20di%20world%20music%20con%20Cesare%20Pastanella%2C%20Ana%20Estrela%20e%20Aldo%20De%20Palma&location=Bu%C3%B2%2C%20Via%20Mameli%204%2C%20Bari&dates=20261204T213000%2F20261204T213000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/337627.html"
+      },
+      {
+        "title": "The Floydians – Tributo ai Pink Floyd",
+        "subtitle": "Venerdì 4 dicembre • 22:00",
+        "dateTime": "2026-12-04T22:00",
+        "text": "live • Matera • MidNight Pub Live, Via dell’Agricoltura • Tributo dal vivo ai Pink Floyd; ingresso libero",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20Floydians%20%E2%80%93%20Tributo%20ai%20Pink%20Floyd&details=live%20%E2%80%A2%20Matera%20%E2%80%A2%20MidNight%20Pub%20Live%2C%20Via%20dell%E2%80%99Agricoltura%20%E2%80%A2%20Tributo%20dal%20vivo%20ai%20Pink%20Floyd%3B%20ingresso%20libero&location=Midnight%20Pub%20Live%2C%20Matera&dates=20261204T220000%2F20261204T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.midnightpublive.com/event/pink-floyd-tribute-band-2/"
       },
       {
         "title": "Surfer Joe Trio",
@@ -992,6 +992,15 @@
         "logo": "LIVE",
         "link": "https://www.google.com/calendar/render?action=TEMPLATE&text=Danze%20dal%20mondo%20%E2%80%93%20Trio%20Amaj&dates=20261206T113000%2F20261206T130000&ctz=Europe%2FRome&details=Trio%20Amaj%2C%20concerto-aperitivo.%20https%3A%2F%2Fwww.pugliacreativa.it%2Fevent%2Fdanze-dal-mondo%2F&location=Teatro%20comunale%20Niccol%C3%B2%20van%20Westerhout%2C%20Mola%20di%20Bari",
         "linkDettagliEvento": "https://www.pugliacreativa.it/event/danze-dal-mondo/"
+      },
+      {
+        "title": "Elvira & Anita Viesti",
+        "subtitle": "Domenica 6 dicembre • 20:00",
+        "dateTime": "2026-12-06T20:00",
+        "text": "live • Acquaviva delle Fonti • Piadineria Bistrot, Via Attollino 4 • Cena con musica dal vivo; menù fisso 20 €",
+        "logo": "LIVE",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338673.html",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Elvira%20%26%20Anita%20Viesti&details=live%20%E2%80%A2%20Acquaviva%20delle%20Fonti%20%E2%80%A2%20Piadineria%20Bistrot%2C%20Via%20Attollino%204%20%E2%80%A2%20Cena%20con%20musica%20dal%20vivo%3B%20men%C3%B9%20fisso%2020%20%E2%82%AC&location=Piadineria%20Bistrot%2C%20Via%20Attollino%204%2C%20Acquaviva%20delle%20Fonti&dates=20261206T200000%2F20261206T200000&ctz=Europe%2FRome"
       },
       {
         "title": "Fiera delle Pro Loco",
