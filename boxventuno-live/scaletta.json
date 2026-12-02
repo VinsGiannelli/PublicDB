@@ -47,11 +47,11 @@
     "order": 5,
     "title": "Via Le Mani Dagli Occhi",
     "artist": "Negramaro",
-    "bpm": 100,
+    "bpm": 180,
     "beats": 4,
     "meter": "4/4",
-    "bpmStatus": "provvisorio",
-    "bpmSource": "https://getsongbpm.com/song/via-le-mani-dagli-occhi/JqxX0o",
+    "bpmStatus": "confermato",
+    "bpmSource": "Utente",
     "meterStatus": "dimostrativa"
   },
   {
