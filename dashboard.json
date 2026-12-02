@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-01T16:05:26.000Z",
+  "lastModifiedDate": "2026-12-02T01:36:04.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -259,7 +259,7 @@
     ]
   },
   "sport": {
-    "lastModifiedDate": "2026-11-30T01:49:16.388Z",
+    "lastModifiedDate": "2026-12-02T01:36:04.000Z",
     "items": [
       {
         "title": "F1 Abu Dhabi – FP1",
@@ -294,8 +294,8 @@
         "dateTime": "2026-12-05T14:30",
         "text": "Serie C Girone C • Partita",
         "logo": "BA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Inter%20U23%E2%80%93Bari&dates=20261205T133000Z%2F20261205T153000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.laprovinciaunicatv.it/live/sport/team/detail/bari/"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Inter%20U23%E2%80%93Bari&dates=20261205T133000Z%2F20261205T153000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=Sesto%20San%20Giovanni&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://arenarete.com/bari/notizie/il-bari-torna-al-lavoro-dopo-il-savoia-sabato-alle-14-30-l-inter-u23"
       },
       {
         "title": "F1 Abu Dhabi – Qualifiche",
