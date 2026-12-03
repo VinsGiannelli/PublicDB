@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-03T03:41:19.000Z",
+  "lastModifiedDate": "2026-12-03T05:11:16.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-03T03:41:19.000Z",
+    "lastModifiedDate": "2026-12-03T05:11:16.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -436,24 +436,6 @@
     },
     "items": [
       {
-        "title": "Quartetto d’archi Sud Est Donne",
-        "subtitle": "Mercoledì 2 dicembre, ore 18:00",
-        "dateTime": "2026-12-02T18:00",
-        "text": "live • Sammichele di Bari • Hotel Esperia • Quartetto d’archi con musiche di Mozart, Vivaldi, Mascagni e Brahms; ingresso libero",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Quartetto%20d%E2%80%99archi%20Sud%20Est%20Donne&details=Concerto%20del%20quartetto%20d'archi%20Sud%20Est%20Donne.%20Ingresso%20libero.&location=Hotel%20Esperia%2C%20Sammichele%20di%20Bari&dates=20261202T180000%2F20261202T190000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/336886.html"
-      },
-      {
-        "title": "Giovanni Caccamo – L’alba dentro l’imbrunire",
-        "subtitle": "Mercoledì 2 dicembre • 21:00",
-        "dateTime": "2026-12-02T21:00",
-        "text": "live • Matera • Auditorium Gervasio • Omaggio a Franco Battiato con Orchestra ICO della Magna Grecia",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Giovanni%20Caccamo%20%E2%80%93%20L%E2%80%99alba%20dentro%20l%E2%80%99imbrunire&dates=20261202T210000%2F20261202T210000&details=live%20%E2%80%A2%20Matera%20%E2%80%A2%20Auditorium%20Gervasio%20%E2%80%A2%20Omaggio%20a%20Franco%20Battiato%20con%20Orchestra%20ICO%20della%20Magna%20Grecia&location=Auditorium%20Gervasio%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.orchestramagnagrecia.info/event/lalba-dentro-limbrunire/"
-      },
-      {
         "title": "Mercatino di San Nicola",
         "subtitle": "Giovedì 3 dicembre",
         "dateTime": "2026-12-03T00:00",
@@ -506,6 +488,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rossorelativo%20%E2%80%93%20Tributo%20a%20Tiziano%20Ferro&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Fix%20It%20Culture%2C%20Viale%20Luigi%20Einaudi%2060%20%E2%80%A2%20Cena%20spettacolo%20con%20tributo%20dal%20vivo%20a%20Tiziano%20Ferro&location=Fix%20It%20Culture%2C%20Viale%20Luigi%20Einaudi%2060%2C%20Bari&dates=20261203T210000%2F20261203T210000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/bari/rossorelativo-tributo-a-tiziano-ferro-live-show-dinner-170711"
+      },
+      {
+        "title": "Amerigo Verardi – Salotto Acustico",
+        "subtitle": "Giovedì 3 dicembre • 21:00",
+        "dateTime": "2026-12-03T21:00",
+        "text": "live • Putignano • Quadro – I MAKE, ex macello • Concerto con Elio Di Menza; ingresso libero",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Amerigo%20Verardi%20%E2%80%93%20Salotto%20Acustico&details=live%20%E2%80%A2%20Putignano%20%E2%80%A2%20Quadro%20%E2%80%93%20I%20MAKE%2C%20ex%20macello%20%E2%80%A2%20Concerto%20con%20Elio%20Di%20Menza%3B%20ingresso%20libero&location=Quadro%20%E2%80%93%20I%20MAKE%2C%20ex%20macello%2C%20Putignano&dates=20261203T210000%2F20261203T210000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338843.html"
       },
       {
         "title": "Mercatino di San Nicola",
@@ -596,6 +587,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Love%20Paradiso%20%E2%80%93%20Tributo%20a%20Tommaso%20Paradiso&details=live%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Ostinati%20%E2%80%93%20Nati%20per%20fare%20gli%20Osti%20%E2%80%A2%20Tribute%20band%20di%20Tommaso%20Paradiso%20e%20Thegiornalisti&location=Ostinati%2C%20Via%20Sant'Angelo%2025%2C%20Monopoli&dates=20261204T210000%2F20261204T220000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/333815.html"
+      },
+      {
+        "title": "Juke Box Live con Adriano",
+        "subtitle": "Venerdì 4 dicembre • 21:00",
+        "dateTime": "2026-12-04T21:00",
+        "text": "live • Bisceglie • Da Sergio e Davide, Panoramica Umberto Paternostro 273 • Canzoni su richiesta eseguite dal vivo; ingresso libero",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Juke%20Box%20Live%20con%20Adriano&details=live%20%E2%80%A2%20Bisceglie%20%E2%80%A2%20Da%20Sergio%20e%20Davide%2C%20Panoramica%20Umberto%20Paternostro%20273%20%E2%80%A2%20Canzoni%20su%20richiesta%20eseguite%20dal%20vivo%3B%20ingresso%20libero&location=Da%20Sergio%20e%20Davide%2C%20Panoramica%20Umberto%20Paternostro%20273%2C%20Bisceglie&dates=20261204T210000%2F20261204T210000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338639.html"
       },
       {
         "title": "Marco Fracasia – 4321 Hz Tour",
