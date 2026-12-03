@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-03T05:11:16.000Z",
+  "lastModifiedDate": "2026-12-03T17:44:17.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-03T05:11:16.000Z",
+    "lastModifiedDate": "2026-12-03T17:44:17.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -823,6 +823,15 @@
         "linkDettagliEvento": "https://www.telebari.it/spettacoli/273165-a-noci-i-sapori-di-natale-dopo-15-anni-torna-pettole-nelle-gnostre-e-cioccolato-in-sagra.html"
       },
       {
+        "title": "Mercatini di Natale",
+        "subtitle": "Sabato 5 dicembre • 19:30",
+        "dateTime": "2026-12-05T19:30",
+        "text": "mercatino • Giovinazzo • Istituto Vittorio Emanuele II • Artigianato, caldarroste e prodotti natalizi; Touring Juvenatium",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%20%E2%80%A2%20Artigianato%2C%20caldarroste%20e%20prodotti%20natalizi%3B%20Touring%20Juvenatium&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Giovinazzo&dates=20261205T193000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.giovinazzoviva.it/notizie/tornano-i-mercatini-di-natale-della-touring-juvenatium/"
+      },
+      {
         "title": "Accensione dell'albero di Natale",
         "subtitle": "Sabato 5 dicembre • 20:00",
         "dateTime": "2026-12-05T20:00",
@@ -994,6 +1003,15 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/bari/l-artigianato-per-il-sociale-88121"
       },
       {
+        "title": "Mercato dell’Antiquariato e del Collezionismo",
+        "subtitle": "Domenica 6 dicembre • 08:00",
+        "dateTime": "2026-12-06T08:00",
+        "text": "mercatino • Rutigliano • Borgo Antico • Espositori di antiquariato e collezionismo; ingresso libero",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercato%20dell%E2%80%99Antiquariato%20e%20del%20Collezionismo&details=mercatino%20%E2%80%A2%20Rutigliano%20%E2%80%A2%20Borgo%20Antico%20%E2%80%A2%20Espositori%20di%20antiquariato%20e%20collezionismo%3B%20ingresso%20libero&location=Borgo%20Antico%2C%20Rutigliano&dates=20261206T080000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338670.html"
+      },
+      {
         "title": "Apulia for Christmas",
         "subtitle": "Domenica 6 dicembre, ore 10:00",
         "dateTime": "2026-12-06T10:00",
@@ -1037,6 +1055,15 @@
         "logo": "LIVE",
         "link": "https://www.google.com/calendar/render?action=TEMPLATE&text=Danze%20dal%20mondo%20%E2%80%93%20Trio%20Amaj&dates=20261206T113000%2F20261206T130000&ctz=Europe%2FRome&details=Trio%20Amaj%2C%20concerto-aperitivo.%20https%3A%2F%2Fwww.pugliacreativa.it%2Fevent%2Fdanze-dal-mondo%2F&location=Teatro%20comunale%20Niccol%C3%B2%20van%20Westerhout%2C%20Mola%20di%20Bari",
         "linkDettagliEvento": "https://www.pugliacreativa.it/event/danze-dal-mondo/"
+      },
+      {
+        "title": "Mercatini di Natale",
+        "subtitle": "Domenica 6 dicembre • 19:00",
+        "dateTime": "2026-12-06T19:00",
+        "text": "mercatino • Giovinazzo • Istituto Vittorio Emanuele II • Artigianato, caldarroste e prodotti natalizi; Touring Juvenatium",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%20%E2%80%A2%20Artigianato%2C%20caldarroste%20e%20prodotti%20natalizi%3B%20Touring%20Juvenatium&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Giovinazzo&dates=20261206T190000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.giovinazzoviva.it/notizie/tornano-i-mercatini-di-natale-della-touring-juvenatium/"
       },
       {
         "title": "Elvira & Anita Viesti",
@@ -1093,6 +1120,15 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/335320.html"
       },
       {
+        "title": "Mercatini di Natale al Parco Belvedere",
+        "subtitle": "Lunedì 7 dicembre • 16:00",
+        "dateTime": "2026-12-07T16:00",
+        "text": "mercatino • Ruvo di Puglia • Parco Belvedere • Bancarelle natalizie e animazione; ingresso libero",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20al%20Parco%20Belvedere&details=mercatino%20%E2%80%A2%20Ruvo%20di%20Puglia%20%E2%80%A2%20Parco%20Belvedere%20%E2%80%A2%20Bancarelle%20natalizie%20e%20animazione%3B%20ingresso%20libero&location=Parco%20Belvedere%2C%20Ruvo%20di%20Puglia&dates=20261207T160000%2F20261207T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.ruvochannel.com/il-parco-belvedere-accende-il-natale-albero-fanfara-dei-bersaglieri-e-tre-giorni-di-mercatini/"
+      },
+      {
         "title": "Pettole, vino e dolci natalizi in festa",
         "subtitle": "Lunedì 7 dicembre, ore 18:00",
         "dateTime": "2026-12-07T18:00",
@@ -1109,6 +1145,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=A%E2%80%99%20Fanov%20da%20Macul%C3%A6t&details=evento%20tradizionale%20%E2%80%A2%20Barletta%20%E2%80%A2%20Lungomare%20Pietro%20Paolo%20Mennea%20%E2%80%A2%20Intrattenimento%20e%20accensione%20del%20fal%C3%B2%20dell%E2%80%99Immacolata%20alle%2020%3A30&location=Lungomare%20Pietro%20Paolo%20Mennea%2C%20Barletta&dates=20261207T183000%2F20261207T183000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://barlettaviva.it/notizie/la-fanov-da-macul-t-torna-anche-quest-anno-appuntamento-il-7-dicembre/"
+      },
+      {
+        "title": "Mercatini di Natale",
+        "subtitle": "Lunedì 7 dicembre • 19:00",
+        "dateTime": "2026-12-07T19:00",
+        "text": "mercatino • Giovinazzo • Istituto Vittorio Emanuele II • Artigianato, caldarroste e prodotti natalizi; Touring Juvenatium",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%20%E2%80%A2%20Artigianato%2C%20caldarroste%20e%20prodotti%20natalizi%3B%20Touring%20Juvenatium&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Giovinazzo&dates=20261207T190000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.giovinazzoviva.it/notizie/tornano-i-mercatini-di-natale-della-touring-juvenatium/"
       },
       {
         "title": "La Fanoje – Mercatini di Natale",
