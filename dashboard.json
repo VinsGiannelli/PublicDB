@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-03T17:44:17.000Z",
+  "lastModifiedDate": "2026-12-03T22:12:35.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-03T17:44:17.000Z",
+    "lastModifiedDate": "2026-12-03T22:12:35.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -553,6 +553,15 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338788.html"
       },
       {
+        "title": "All You Need is Rock",
+        "subtitle": "Venerdì 4 dicembre",
+        "dateTime": "2026-12-04T00:00",
+        "text": "live • Bari • Crossroad Saloon, Via Nicola Tridente • Rock dal vivo; ingresso libero; orario discordante",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=All%20You%20Need%20is%20Rock&dates=20261204%2F20261205&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Crossroad%20Saloon%2C%20Via%20Nicola%20Tridente%20%E2%80%A2%20Rock%20dal%20vivo%3B%20ingresso%20libero%3B%20orario%20discordante&location=Crossroad%20Saloon%2C%20Via%20Nicola%20Tridente%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://buzzeventmap.com/event/9d213dd8-7a59-44ec-ae26-56e792af4806"
+      },
+      {
         "title": "Mercatino Natalizio",
         "subtitle": "Venerdì 4 dicembre, ore 10:00",
         "dateTime": "2026-12-04T10:00",
@@ -623,6 +632,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Duguma%20Live&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Bu%C3%B2%2C%20Via%20Mameli%204%20%E2%80%A2%20Concerto%20di%20world%20music%20con%20Cesare%20Pastanella%2C%20Ana%20Estrela%20e%20Aldo%20De%20Palma&location=Bu%C3%B2%2C%20Via%20Mameli%204%2C%20Bari&dates=20261204T213000%2F20261204T213000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/337627.html"
+      },
+      {
+        "title": "Rainbow Bridge Live",
+        "subtitle": "Venerdì 4 dicembre • 21:30",
+        "dateTime": "2026-12-04T21:30",
+        "text": "live • Barletta • Kalispera, Piazza della Disfida 17 • Omaggio a Jimi Hendrix e rock anni Sessanta; ingresso libero",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rainbow%20Bridge%20Live&dates=20261204T213000&details=live%20%E2%80%A2%20Barletta%20%E2%80%A2%20Kalispera%2C%20Piazza%20della%20Disfida%2017%20%E2%80%A2%20Omaggio%20a%20Jimi%20Hendrix%20e%20rock%20anni%20Sessanta%3B%20ingresso%20libero&location=Kalispera%2C%20Piazza%20della%20Disfida%2017%2C%20Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/339097.html"
       },
       {
         "title": "The Floydians – Tributo ai Pink Floyd",
