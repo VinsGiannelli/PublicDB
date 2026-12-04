@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-04T01:40:45.475Z",
+  "lastModifiedDate": "2026-12-04T04:44:19Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-04T01:15:02.000Z",
+    "lastModifiedDate": "2026-12-04T04:44:19Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -435,42 +435,6 @@
       "watchlistHash": "e78da8d7"
     },
     "items": [
-      {
-        "title": "Mercatino di San Nicola",
-        "subtitle": "Giovedì 3 dicembre",
-        "dateTime": "2026-12-03T00:00",
-        "text": "mercatino • Molfetta • Quartiere a ponente • Mercatino tradizionale di San Nicola, commercio su aree pubbliche",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20San%20Nicola&details=mercatino%20%E2%80%A2%20Molfetta%20%E2%80%A2%20Quartiere%20a%20ponente%20%E2%80%A2%20Mercatino%20tradizionale%20di%20San%20Nicola%2C%20commercio%20su%20aree%20pubbliche&location=Quartiere%20a%20ponente%2C%20Molfetta&dates=20261203%2F20261204&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.molfetta.ba.it/Novita/Avvisi/Bando-per-la-partecipazione-alla-Fiera-della-Madonna-dei-Martiri-e-al-Mercatino-di-San-Nicola-anno-2026-Pubblicata-Graduatoria-provvisoria"
-      },
-      {
-        "title": "Villaggio del Gusto – Christmas Edition",
-        "subtitle": "Giovedì 3 dicembre",
-        "dateTime": "2026-12-03T00:00",
-        "text": "mercatino • Bari • Piazza Umberto I • Mercatini artigianali, prodotti tipici pugliesi e street food",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto%20%E2%80%93%20Christmas%20Edition&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Mercatini%20artigianali%2C%20prodotti%20tipici%20pugliesi%20e%20street%20food&location=Piazza%20Umberto%20I%2C%20Bari&dates=20261203%2F20261204&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.bariexperience.com/news-eventi/villaggio-del-gusto-2026-christmas-edition-bari-natale-piazza-umberto-mercatini-luminarie-streetfood/"
-      },
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "Giovedì 3 dicembre • Ore 16:00",
-        "dateTime": "2026-12-03T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, accesso da Via Monte Pertica • VI edizione, luminarie artigianali e audioguide; ingresso gratuito",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%20%E2%80%A2%20VI%20edizione%2C%20luminarie%20artigianali%20e%20audioguide%3B%20ingresso%20gratuito&location=Ex%20Hotel%20dei%20Trulli%2C%20accesso%20da%20Via%20Monte%20Pertica%2C%20Alberobello&dates=20261203T160000%2F20261203T220000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
-        "title": "Luci di Natale – Le Avventure di Pinocchio",
-        "subtitle": "Giovedì 3 dicembre • 16:00",
-        "dateTime": "2026-12-03T16:00",
-        "text": "evento tradizionale • Locorotondo • Centro storico • Percorso di installazioni luminose dedicate a Pinocchio, dalle 16:00 alle 23:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=evento%20tradizionale%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Percorso%20di%20installazioni%20luminose%20dedicate%20a%20Pinocchio%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Centro%20storico%2C%20Locorotondo&dates=20261203T160000%2F20261203T230000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
-      },
       {
         "title": "Mercatino di San Nicola",
         "subtitle": "Venerdì 4 dicembre",
@@ -1030,6 +994,15 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/mercatini/"
       },
       {
+        "title": "Mercatini di Natale",
+        "subtitle": "Domenica 6 dicembre • 10:30",
+        "dateTime": "2026-12-06T10:30",
+        "text": "mercatino • Altamura • Piazza Repubblica • Artigianato; 10:30–13:00 e 17:30–21:30",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Altamura%20%E2%80%A2%20Piazza%20Repubblica%20%E2%80%A2%20Artigianato%3B%2010%3A30%E2%80%9313%3A00%20e%2017%3A30%E2%80%9321%3A30&location=Piazza%20Repubblica%2C%20Altamura&dates=20261206T103000%2F20261206T130000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://unmagiconatale.it/mercatini"
+      },
+      {
         "title": "Pettole nelle Gnostre e Cioccolato in Sagra",
         "subtitle": "Domenica 6 dicembre • 11:00",
         "dateTime": "2026-12-06T11:00",
@@ -1120,6 +1093,15 @@
         "linkDettagliEvento": "https://www.ruvochannel.com/il-parco-belvedere-accende-il-natale-albero-fanfara-dei-bersaglieri-e-tre-giorni-di-mercatini/"
       },
       {
+        "title": "Mercatini di Natale",
+        "subtitle": "Lunedì 7 dicembre • 17:30",
+        "dateTime": "2026-12-07T17:30",
+        "text": "mercatino • Altamura • Piazza Repubblica • Artigianato; 17:30–21:30",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Altamura%20%E2%80%A2%20Piazza%20Repubblica%20%E2%80%A2%20Artigianato%3B%2017%3A30%E2%80%9321%3A30&location=Piazza%20Repubblica%2C%20Altamura&dates=20261207T173000%2F20261207T213000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://unmagiconatale.it/mercatini"
+      },
+      {
         "title": "Pettole, vino e dolci natalizi in festa",
         "subtitle": "Lunedì 7 dicembre, ore 18:00",
         "dateTime": "2026-12-07T18:00",
@@ -1154,6 +1136,24 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La%20Fanoje%20%E2%80%93%20Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Capurso%20%E2%80%A2%20Villa%20comunale%20%E2%80%A2%20Mercatini%2C%20artigianato%20e%20gastronomia%3B%20fal%C3%B2%20in%20Piazza%20Gramsci%20alle%2020%3A45&location=Villa%20comunale%2C%20Capurso&dates=20261207T203000%2F20261207T203000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://eventi-bari.it/fanoje-capurso-7-8-dicembre-2026/"
+      },
+      {
+        "title": "Mercatini di Natale",
+        "subtitle": "Martedì 8 dicembre • 10:30",
+        "dateTime": "2026-12-08T10:30",
+        "text": "mercatino • Altamura • Piazza Repubblica • Artigianato; 10:30–13:00 e 17:30–21:30",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Altamura%20%E2%80%A2%20Piazza%20Repubblica%20%E2%80%A2%20Artigianato%3B%2010%3A30%E2%80%9313%3A00%20e%2017%3A30%E2%80%9321%3A30&location=Piazza%20Repubblica%2C%20Altamura&dates=20261208T103000%2F20261208T130000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://unmagiconatale.it/mercatini"
+      },
+      {
+        "title": "Mercatini di Natale al Parco Belvedere",
+        "subtitle": "Martedì 8 dicembre • 16:00",
+        "dateTime": "2026-12-08T16:00",
+        "text": "mercatino • Ruvo di Puglia • Parco Belvedere • Bancarelle natalizie dalle 16:00 alle 22:00; ingresso libero",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20al%20Parco%20Belvedere&details=mercatino%20%E2%80%A2%20Ruvo%20di%20Puglia%20%E2%80%A2%20Parco%20Belvedere%20%E2%80%A2%20Bancarelle%20natalizie%20dalle%2016%3A00%20alle%2022%3A00%3B%20ingresso%20libero&location=Parco%20Belvedere%2C%20Ruvo%20di%20Puglia&dates=20261208T160000%2F20261208T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.ruvochannel.com/il-parco-belvedere-accende-il-natale-albero-fanfara-dei-bersaglieri-e-tre-giorni-di-mercatini/"
       }
     ]
   }
