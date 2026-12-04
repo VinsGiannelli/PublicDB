@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-04T04:44:19Z",
+  "lastModifiedDate": "2026-12-04T09:40:55Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-04T04:44:19Z",
+    "lastModifiedDate": "2026-12-04T09:40:55Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -904,15 +904,6 @@
         "linkDettagliEvento": "https://www.presepematera.it/"
       },
       {
-        "title": "Fiera delle Pro Loco",
-        "subtitle": "Domenica 6 dicembre 2026",
-        "dateTime": "2026-12-06T00:00",
-        "text": "evento tradizionale • Bari • Nuova Fiera del Levante • Pro Loco italiane, tradizioni territoriali, enogastronomia e patrimonio culturale",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiera%20delle%20Pro%20Loco&dates=20261206%2F20261207&details=Fiera%20delle%20Pro%20Loco%3A%20tradizioni%2C%20enogastronomia%20e%20patrimonio%20culturale%20dei%20territori%20italiani.&location=Nuova%20Fiera%20del%20Levante%2C%20Bari%2C%20Italia&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.prolocolecce.it/2026/11/10/nasce-lhub-arce-puglia-per-lalleanza-delle-reti-delle-comunita-educanti-di-puglia/"
-      },
-      {
         "title": "Mercatini di Natale al Parco Belvedere",
         "subtitle": "Domenica 6 dicembre",
         "dateTime": "2026-12-06T00:00",
@@ -965,6 +956,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercato%20dell%E2%80%99Antiquariato%20e%20del%20Collezionismo&details=mercatino%20%E2%80%A2%20Rutigliano%20%E2%80%A2%20Borgo%20Antico%20%E2%80%A2%20Espositori%20di%20antiquariato%20e%20collezionismo%3B%20ingresso%20libero&location=Borgo%20Antico%2C%20Rutigliano&dates=20261206T080000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338670.html"
+      },
+      {
+        "title": "Fiera delle Pro Loco",
+        "subtitle": "Domenica 6 dicembre, ore 10:00",
+        "dateTime": "2026-12-06T10:00",
+        "text": "evento tradizionale • Bari • Nuova Fiera del Levante • Tradizioni territoriali ed enogastronomia; dalle 10:00 alle 20:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiera%20delle%20Pro%20Loco&details=evento%20tradizionale%20%E2%80%A2%20Bari%20%E2%80%A2%20Nuova%20Fiera%20del%20Levante%20%E2%80%A2%20Tradizioni%20territoriali%20ed%20enogastronomia%3B%20dalle%2010%3A00%20alle%2020%3A30&location=Nuova%20Fiera%20del%20Levante%2C%20Bari&dates=20261206T100000%2F20261206T203000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://fieradelleproloco.it/"
       },
       {
         "title": "Apulia for Christmas",
@@ -1039,15 +1039,6 @@
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Elvira%20%26%20Anita%20Viesti&details=live%20%E2%80%A2%20Acquaviva%20delle%20Fonti%20%E2%80%A2%20Piadineria%20Bistrot%2C%20Via%20Attollino%204%20%E2%80%A2%20Cena%20con%20musica%20dal%20vivo%3B%20men%C3%B9%20fisso%2020%20%E2%82%AC&location=Piadineria%20Bistrot%2C%20Via%20Attollino%204%2C%20Acquaviva%20delle%20Fonti&dates=20261206T200000%2F20261206T200000&ctz=Europe%2FRome"
       },
       {
-        "title": "Fiera delle Pro Loco",
-        "subtitle": "Lunedì 7 dicembre 2026",
-        "dateTime": "2026-12-07T00:00",
-        "text": "evento tradizionale • Bari • Nuova Fiera del Levante • Pro Loco italiane, tradizioni territoriali, enogastronomia e patrimonio culturale",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiera%20delle%20Pro%20Loco&dates=20261207%2F20261208&details=Fiera%20delle%20Pro%20Loco%3A%20tradizioni%2C%20enogastronomia%20e%20patrimonio%20culturale%20dei%20territori%20italiani.&location=Nuova%20Fiera%20del%20Levante%2C%20Bari%2C%20Italia&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.prolocolecce.it/2026/11/10/nasce-lhub-arce-puglia-per-lalleanza-delle-reti-delle-comunita-educanti-di-puglia/"
-      },
-      {
         "title": "Villaggio Enogastronomico di Alberobello",
         "subtitle": "Lunedì 7 dicembre",
         "dateTime": "2026-12-07T00:00",
@@ -1073,6 +1064,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Trani%20%E2%80%A2%20Porto%20%E2%80%A2%20Mercatini%20natalizi&location=Porto%2C%20Trani&dates=20261207%2F20261208&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.regionepuglia.org/mercatini-natale-bat/"
+      },
+      {
+        "title": "Fiera delle Pro Loco",
+        "subtitle": "Lunedì 7 dicembre, ore 10:00",
+        "dateTime": "2026-12-07T10:00",
+        "text": "evento tradizionale • Bari • Nuova Fiera del Levante • Tradizioni territoriali ed enogastronomia; dalle 10:00 alle 20:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiera%20delle%20Pro%20Loco&details=evento%20tradizionale%20%E2%80%A2%20Bari%20%E2%80%A2%20Nuova%20Fiera%20del%20Levante%20%E2%80%A2%20Tradizioni%20territoriali%20ed%20enogastronomia%3B%20dalle%2010%3A00%20alle%2020%3A30&location=Nuova%20Fiera%20del%20Levante%2C%20Bari&dates=20261207T100000%2F20261207T203000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://fieradelleproloco.it/"
       },
       {
         "title": "Apulia for Christmas",
@@ -1136,6 +1136,24 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La%20Fanoje%20%E2%80%93%20Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Capurso%20%E2%80%A2%20Villa%20comunale%20%E2%80%A2%20Mercatini%2C%20artigianato%20e%20gastronomia%3B%20fal%C3%B2%20in%20Piazza%20Gramsci%20alle%2020%3A45&location=Villa%20comunale%2C%20Capurso&dates=20261207T203000%2F20261207T203000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://eventi-bari.it/fanoje-capurso-7-8-dicembre-2026/"
+      },
+      {
+        "title": "Fiera delle Pro Loco",
+        "subtitle": "Martedì 8 dicembre, ore 10:00",
+        "dateTime": "2026-12-08T10:00",
+        "text": "evento tradizionale • Bari • Nuova Fiera del Levante • Tradizioni territoriali ed enogastronomia; dalle 10:00 alle 20:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiera%20delle%20Pro%20Loco&details=evento%20tradizionale%20%E2%80%A2%20Bari%20%E2%80%A2%20Nuova%20Fiera%20del%20Levante%20%E2%80%A2%20Tradizioni%20territoriali%20ed%20enogastronomia%3B%20dalle%2010%3A00%20alle%2020%3A30&location=Nuova%20Fiera%20del%20Levante%2C%20Bari&dates=20261208T100000%2F20261208T203000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://fieradelleproloco.it/"
+      },
+      {
+        "title": "Apulia for Christmas",
+        "subtitle": "Martedì 8 dicembre, ore 10:00",
+        "dateTime": "2026-12-08T10:00",
+        "text": "mercatino • Monopoli • Tenuta Monacelle • Mercatini artigianali e gastronomia; ingresso libero; dalle 10:00 alle 22:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Apulia%20for%20Christmas&details=mercatino%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Tenuta%20Monacelle%20%E2%80%A2%20Mercatini%20artigianali%20e%20gastronomia%3B%20ingresso%20libero%3B%20dalle%2010%3A00%20alle%2022%3A00&location=Tenuta%20Monacelle%2C%20Monopoli&dates=20261208T100000%2F20261208T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.caminvattin.it/event/apulia-for-christmas-2026/"
       },
       {
         "title": "Mercatini di Natale",
