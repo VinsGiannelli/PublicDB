@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-03T22:12:35.000Z",
+  "lastModifiedDate": "2026-12-04T01:15:02.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-03T22:12:35.000Z",
+    "lastModifiedDate": "2026-12-04T01:15:02.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -470,33 +470,6 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&details=evento%20tradizionale%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Percorso%20di%20installazioni%20luminose%20dedicate%20a%20Pinocchio%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Centro%20storico%2C%20Locorotondo&dates=20261203T160000%2F20261203T230000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
-      },
-      {
-        "title": "Silvia Mezzanotte – InCanto Italiano",
-        "subtitle": "Giovedì 3 dicembre • 21:00",
-        "dateTime": "2026-12-03T21:00",
-        "text": "live • Monopoli • Auditorium Teatro Radar • Concerto con Orchestra Suoni del Sud • Ingresso 15 €",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Silvia%20Mezzanotte%20%E2%80%93%20InCanto%20Italiano&details=live%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Auditorium%20Teatro%20Radar%20%E2%80%A2%20Concerto%20con%20Orchestra%20Suoni%20del%20Sud%20%E2%80%A2%20Ingresso%2015%20%E2%82%AC&location=Auditorium%20Teatro%20Radar%2C%20Via%20Magenta%2071%2C%20Monopoli&dates=20261203T200000Z%2F20261203T210000Z&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/329983.html"
-      },
-      {
-        "title": "Rossorelativo – Tributo a Tiziano Ferro",
-        "subtitle": "Giovedì 3 dicembre • 21:00",
-        "dateTime": "2026-12-03T21:00",
-        "text": "live • Bari • Fix It Culture, Viale Luigi Einaudi 60 • Cena spettacolo con tributo dal vivo a Tiziano Ferro",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rossorelativo%20%E2%80%93%20Tributo%20a%20Tiziano%20Ferro&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Fix%20It%20Culture%2C%20Viale%20Luigi%20Einaudi%2060%20%E2%80%A2%20Cena%20spettacolo%20con%20tributo%20dal%20vivo%20a%20Tiziano%20Ferro&location=Fix%20It%20Culture%2C%20Viale%20Luigi%20Einaudi%2060%2C%20Bari&dates=20261203T210000%2F20261203T210000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/bari/rossorelativo-tributo-a-tiziano-ferro-live-show-dinner-170711"
-      },
-      {
-        "title": "Amerigo Verardi – Salotto Acustico",
-        "subtitle": "Giovedì 3 dicembre • 21:00",
-        "dateTime": "2026-12-03T21:00",
-        "text": "live • Putignano • Quadro – I MAKE, ex macello • Concerto con Elio Di Menza; ingresso libero",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Amerigo%20Verardi%20%E2%80%93%20Salotto%20Acustico&details=live%20%E2%80%A2%20Putignano%20%E2%80%A2%20Quadro%20%E2%80%93%20I%20MAKE%2C%20ex%20macello%20%E2%80%A2%20Concerto%20con%20Elio%20Di%20Menza%3B%20ingresso%20libero&location=Quadro%20%E2%80%93%20I%20MAKE%2C%20ex%20macello%2C%20Putignano&dates=20261203T210000%2F20261203T210000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338843.html"
       },
       {
         "title": "Mercatino di San Nicola",
