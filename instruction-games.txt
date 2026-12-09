@@ -1,11 +1,8 @@
-OBIETTIVO
-Aggiorna esclusivamente la sezione `games` del file pubblico:
-- repository: `VinsGiannelli/PublicDB`
-- branch: `main`
-- file: `dashboard.json`
-- URL raw: `https://raw.githubusercontent.com/VinsGiannelli/PublicDB/main/dashboard.json`
-
-Usa il connettore GitHub autorizzato e fonti web/API pubbliche. Fuso operativo: `Europe/Rome`.
+OBIETTIVO E PRIORITÀ
+Aggiorna esclusivamente games in dashboard.json, repository VinsGiannelli/PublicDB, branch main, tramite connettore GitHub autorizzato e fonti pubbliche. Fuso Europe/Rome.
+Priorità 1: ricerca delle offerte dei quattro provider, rimozione delle scadute, merge sicuro, commit e rilettura.
+Priorità 2: arricchimento dei metadati Steam. Nessun errore o dato mancante di priorità 2 può impedire la pubblicazione.
+Non terminare dopo la ricerca: esegui il write nella stessa esecuzione. Riserva risorse per lettura finale, validazione, commit e verifica. Non ripetere ricerche già svolte.
 
 SCHEMA DA RISPETTARE
 La root deve contenere esattamente, in quest'ordine:
@@ -19,19 +16,9 @@ La sezione di competenza deve avere esclusivamente:
 
 Non aggiungere `status`, `title`, `period` o altri campi.
 
-GATE OBBLIGATORIO PRIMA DEL WRITE
-- Conta gli item con `imageUrl:null` o vuoto: il risultato deve essere sempre `0`. Sostituisci immediatamente ogni residuo con il placeholder deterministico basato sul titolo.
-- Per ogni item con uno dei campi Steam a `null`, esegui la procedura AppID/API descritta sotto. Se esiste un AppID corrispondente, `steamUrl`, `steamRating` e `steamPrice` devono essere tutti valorizzati.
-- Appena trovi un AppID, apri come prima fonte `https://steamdb.info/app/<APPID>/` e recupera da quella pagina tutti i dati disponibili, incluso il collegamento all'immagine. Non continuare con ricerche generiche prima di avere tentato questa pagina deterministica.
-- I tre campi Steam possono essere tutti `null` solo quando non esiste un AppID corrispondente. Non dichiarare assente un gioco soltanto perché Steam o SteamDB hanno restituito un errore.
-- Non serializzare e non inviare a GitHub il payload finché questo gate non è soddisfatto. Il fallback placeholder rende il controllo immagini sempre risolvibile e non bloccante.
-
-PROTEZIONE DELLE ALTRE SEZIONI
-1. Come prima operazione leggi da GitHub `dashboard.json` su `main`, verifica che sia JSON valido e acquisisci la blob SHA.
-2. I dati già presenti in `games.items` non dimostrano che un'offerta sia ancora attiva. Puoi usarne i titoli soltanto come lista di candidati quando una fonte è temporaneamente irraggiungibile. Conserva inoltre una mappa temporanea `titolo -> imageUrl precedente`, utilizzabile esclusivamente come fallback immagine.
-3. Non modificare mai `sport`, `eventi`, `timezone` o le loro `lastModifiedDate`. Preserva integralmente tutti i campi annidati di `eventi`, incluso `eventi.watchlistKeywords`.
-4. Subito prima del salvataggio rileggi file e SHA. Inserisci la nuova sezione `games` nell'ultima versione disponibile, preservando integralmente le altre sezioni.
-5. Imposta allo stesso istante UTC ISO-8601 sia la `lastModifiedDate` root sia `games.lastModifiedDate`.
+PROTEZIONE E PREPARAZIONE
+Leggi subito dashboard.json da GitHub su main, verifica JSON e acquisisci SHA. Conserva una mappa dei precedenti item per titolo e piattaforma, inclusi AppID/URL, prezzo, rating, immagine e date. I dati precedenti sono fallback, non prova autonoma di offerta attiva.
+Non modificare sport, eventi, timezone o i loro timestamp; preserva ogni campo annidato, incluso eventi.watchlistKeywords. Rileggi file e SHA immediatamente prima del write, sostituisci soltanto games e aggiorna lastModifiedDate root e games allo stesso istante UTC ISO-8601.
 
 RICERCA: COSA INCLUDERE
 - Epic Games Store: tutti i giochi completi attualmente gratuiti da riscattare e conservare.
@@ -41,13 +28,12 @@ RICERCA: COSA INCLUDERE
 
 Escludi soltanto offerte che una fonte attendibile indica come future, scadute o non disponibili in Italia. Un errore della fonte ufficiale o un conflitto tra fonti non è motivo sufficiente per escludere un candidato: completa i dati usando il fallback più attendibile disponibile.
 
-FLUSSO DI RICERCA RAPIDO
-1. Ricava una sola lista di candidati dalle pagine ufficiali dei provider. Se una pagina ufficiale restituisce un errore tecnico, prova una sola volta un endpoint o una pagina ufficiale alternativa e poi passa ai fallback.
-2. Elimina subito duplicati, offerte future/scadute e contenuti esclusi.
-3. Approfondisci soltanto i candidati rimasti: pagina ufficiale dell'offerta, pagina del gioco e dati Steam/SteamDB. Per ogni titolo verifica esplicitamente se esiste una pagina Steam, cercando anche varianti del titolo e publisher.
-4. Se la verifica ufficiale non è accessibile, usa la fonte non ufficiale ritenuta più attendibile, corrente e specifica per titolo, piattaforma e scadenza. Quando è rapido, confrontala con un secondo riscontro, ma non renderlo obbligatorio e non bloccare l'item se manca.
-5. Se un dato facoltativo diverso dai tre campi Steam e da `imageUrl` non è verificabile, usa `null`; non prolungare la ricerca e non inventarlo. `imageUrl` segue sempre la propria catena di fallback e non può essere `null`.
-6. Un errore di Amazon, Steam o di qualunque singolo provider non è un errore globale: completa sempre gli altri provider e pubblica tutti gli item verificati.
+FLUSSO DI RICERCA
+1. Copri prima tutti e quattro i provider. Per ciascuno consulta la fonte ufficiale; in caso di errore prova una alternativa ufficiale e un tracker o testata attendibile. Non ripetere richieste fallite. Usa candidati precedenti per verificare offerte residue.
+2. Elimina duplicati, offerte future, scadute e contenuti esclusi. Verifica le offerte residue Prime individualmente, usando date già documentate se ancora valide. Non eliminare offerte solo per un errore tecnico.
+3. Completa l'array delle offerte prima di arricchire Steam. Per ogni candidato nuovo usa una ricerca mirata; se una fonte fallisce passa al fallback senza ricominciare il flusso.
+4. Se la copertura di un provider è parziale, conserva le offerte precedenti ancora plausibilmente attive secondo date documentate e regole di fallback; non inventare nuove offerte. Segnala la copertura parziale nel resoconto, non nello schema JSON.
+5. Se le risorse sono limitate, interrompi l'arricchimento secondario e passa immediatamente a validazione, merge e write. Non usare l'incompletezza dei metadati come motivo per saltare il commit.
 
 GESTIONE DEI CASI INCERTI
 - Amazon: se la pagina di claim non funziona, usa una pagina ufficiale alternativa; se anche questa non è accessibile, usa la fonte non ufficiale più attendibile e recente. Se neppure il fallback permette di determinare la scadenza, considera il gioco valido fino alle 23:59:59 Europe/Rome dell'ultimo giorno del mese e anno di `createdDate`. Dal mese successivo escludilo, salvo una fonte corrente che ne confermi ancora la disponibilità. Non escluderlo soltanto perché la pagina Amazon è in errore.
@@ -55,14 +41,8 @@ GESTIONE DEI CASI INCERTI
 - Ordine generale di affidabilità dei fallback: pagina alternativa del provider o publisher; database/tracker specializzato con dati e timestamp; testata riconosciuta con date esplicite; aggregatore aggiornato. Snippet di ricerca e liste storiche sono ultima scelta.
 - Non lasciare `dashboard.json` invariato e non escludere un candidato soltanto perché un provider è irraggiungibile o le fonti sono discordanti.
 
-CRITERIO DI COMPLETEZZA
-- La completezza significa avere eseguito l'intero flusso previsto su Epic, Prime, Luna e Steam, non avere ottenuto una conferma ufficiale perfetta per ogni titolo.
-- Dopo avere applicato i fallback, la ricerca è considerata completata e devi procedere al commit con la migliore fotografia attendibile disponibile.
-- Non usare frasi come `lista non completa`, `verifica insufficiente` o `impossibile confermare tutte le offerte` per evitare il commit.
-- Per Prime, un'offerta indicata come corrente da una fonte attendibile va inclusa se non esiste evidenza che sia scaduta o limitata fuori dall'Italia.
-- Per Amazon, se la scadenza non è reperibile nemmeno tramite fallback, applica la validità fino alla fine del mese di `createdDate`. Se l'esecuzione avviene nello stesso mese e anno, includi il gioco; dal mese successivo escludilo salvo conferma corrente.
-- La scadenza di fine mese è una regola operativa di fallback: non presentarla nel `text` come data ufficiale. Ometti semplicemente la scadenza dalla frase promozionale.
-- Se non risultano restrizioni geografiche documentate, non bloccare l'item per la sola impossibilità di provare esplicitamente la disponibilità italiana.
+COMPLETEZZA
+La ricerca è conclusa dopo un tentativo ragionevole su tutti i provider e l'applicazione dei fallback. Pubblica la migliore fotografia attendibile disponibile. La scadenza Amazon di fine mese è solo una regola operativa: non presentarla come data ufficiale nel text. Se non risultano restrizioni geografiche documentate, non bloccare per impossibilità di provare esplicitamente la disponibilità italiana.
 
 CAMPI ESATTI DI OGNI ITEM
 `title`, `subtitle`, `text`, `createdDate`, `giveaway`, `imageUrl`, `link`, `steamRating`, `steamPrice`, `steamUrl`.
@@ -75,50 +55,22 @@ REGOLE DEI CAMPI
 - `giveaway`: `true` soltanto per Steam Free-to-Keep di un gioco completo con riscatto permanente e finestra promozionale non superiore a 24 ore. In tutti gli altri casi `false`.
 - `imageUrl`: obbligatorio e mai `null`. Usa prima `header_image` restituito dall'API Steam per l'AppID verificato, poi SteamDB, artwork/Open Graph della piattaforma reale, publisher, database videoludico, risultato immagine chiaramente associato al titolo e immagine precedente. Se tutti i tentativi falliscono, usa obbligatoriamente `https://placehold.co/460x215?text=<TITOLO_URL_ENCODED>`. Il placeholder è preferibile a `null` e non deve bloccare il commit.
 - `link`: URL ufficiale specifico dell'offerta o del gioco. Per Prime preferisci il link diretto di claim; pagina generica solo come fallback.
-- `steamRating`: se il gioco esiste su Steam è obbligatoria, non può essere `null` e deve essere una percentuale intera con simbolo `%`. Cerca in ordine: pagina Steam, SteamDB, tracker specializzato, aggregatore attendibile o pagina cache recente.
-- `steamPrice`: se il gioco esiste su Steam è obbligatorio e non può essere `null`. Deve mostrare esclusivamente il prezzo corrente per l'Italia in euro, con simbolo `€`; non sono ammessi dollari, sterline o altre valute. Cerca in ordine: Steam Italia, SteamDB con regione/valuta EUR, tracker prezzi specializzato in euro, aggregatore attendibile o pagina cache recente. Usa `Gratis` se il gioco è gratuito e `Non disponibile` soltanto se la pagina Steam esiste ma il gioco non è acquistabile.
-- `steamUrl`: se il gioco esiste su Steam è obbligatorio e deve essere l'URL specifico verificato tramite titolo/AppID. Non inventare AppID o URL.
-- Soltanto dopo avere verificato che il titolo non esiste realmente su Steam, imposta insieme `steamRating`, `steamPrice` e `steamUrl` a `null`.
+- steamRating: percentuale intera con simbolo %. Se non verificabile conserva il valore precedente; se assente o senza recensioni usa null.
+- steamPrice: prezzo italiano in euro con simbolo €, oppure Gratis o Non disponibile (solo se effettivamente non acquistabile). Se non verificabile conserva il valore precedente in EUR; se assente usa null.
+- steamUrl: URL specifico verificato tramite titolo/AppID; conserva quello precedente se già verificato. Se non identificabile usa null. Non inventare URL, AppID, prezzi o valutazioni. Null parziali sono ammessi per dati non verificabili; non implicano assenza del gioco da Steam.
 
-PROCEDURA DETERMINISTICA PER I DATI STEAM
-Per ogni gioco esegui questi passaggi, senza limitarti a una ricerca generica:
-1. Cerca l'AppID con Steam Store Search/API e, se necessario, con query `site:store.steampowered.com/app "<titolo>"` e `site:steamdb.info/app "<titolo>"`. Prova titolo canonico, varianti e publisher.
-2. Conferma la corrispondenza confrontando titolo e publisher; un timeout o una pagina non accessibile non dimostrano che il gioco non esista su Steam.
-3. Appena l'AppID è verificato, apri per prima cosa `https://steamdb.info/app/<APPID>/`. Da questa pagina recupera tutti i dati disponibili: titolo/app verificato, link Steam, valutazione, prezzo per Italia/area euro in EUR e collegamento all'immagine/header.
-4. Compila immediatamente `steamUrl`, `steamRating`, `steamPrice` e `imageUrl` con i dati ottenuti da SteamDB, senza lasciarli temporaneamente a `null`.
-5. Se SteamDB non è accessibile o manca un dato, interroga `https://store.steampowered.com/api/appdetails?appids=<APPID>&cc=IT&l=italian`.
-6. Da `appdetails` ricava `steamUrl` come `https://store.steampowered.com/app/<APPID>/`, `imageUrl` da `header_image` e `steamPrice` da `price_overview.final_formatted`. Se `is_free` è vero usa `Gratis`; se la pagina esiste ma non è acquistabile usa `Non disponibile`.
-7. Per la valutazione mancante interroga `https://store.steampowered.com/appreviews/<APPID>?json=1&language=all&purchase_type=all`. Calcola `steamRating` come percentuale intera arrotondata di `total_positive / total_reviews`, aggiungendo `%`.
-8. Se anche gli endpoint Steam falliscono, recupera il dato mancante da tracker specializzato, aggregatore attendibile o cache recente. Non fermarti al primo errore.
-9. Puoi impostare insieme i tre campi Steam a `null` soltanto dopo una ricerca conclusa che non trova alcun AppID corrispondente. Timeout, blocchi, errori tecnici o tempo insufficiente non autorizzano `null`.
+PROCEDURA STEAM UNICA (NON BLOCCANTE)
+- Riutilizza AppID già verificati; non ricercarli nuovamente salvo incongruenze. Priorità ai nuovi giochi e ai campi mancanti; aggiorna prezzi e rating degli altri soltanto se restano risorse.
+- Per un nuovo titolo cerca Steam Store Search/API e, se necessario, una ricerca mirata SteamDB/Steam con titolo, varianti e publisher. Conferma la corrispondenza. Non confondere errore tecnico con assenza.
+- Per AppID nuovo o dati incompleti apri https://steamdb.info/app/<APPID>/ e recupera i dati disponibili. Se necessario usa https://store.steampowered.com/api/appdetails?appids=<APPID>&cc=IT&l=italian per prezzo, header_image e disponibilità; usa https://store.steampowered.com/appreviews/<APPID>?json=1&language=all&purchase_type=all per rating (arrotonda 100*total_positive/total_reviews solo se total_reviews > 0).
+- Per dati mancanti usa al massimo un ulteriore tracker/cache attendibile per gioco. Nessun secondo passaggio globale, nessun retry ripetuto. Conserva valori precedenti verificati o usa null. Non dichiarare assente da Steam un titolo non verificabile.
+- Applica sempre la catena immagini prevista sopra; se non disponibile usa subito il placeholder deterministico. Non bloccare il commit per immagini o metadati.
 
-Non inventare valutazioni, prezzi, AppID o URL. I percorsi Steam e CDN possono essere derivati soltanto da un AppID verificato o dai valori restituiti dalle API.
-
-ULTIMA OPERAZIONE DI RICERCA: RICONTROLLO STEAMDB
-Prima della validazione e del write, esegui obbligatoriamente un ultimo passaggio puntuale su SteamDB per ogni singolo item dell'array finale:
-1. Cerca il gioco per titolo esatto su SteamDB; se necessario prova varianti del titolo e verifica il publisher per evitare omonimie.
-2. Se trovi una corrispondenza, verifica l'AppID e ripeti `appdetails` e `appreviews` per completare `steamUrl`, `steamRating`, `steamPrice` e `imageUrl` ancora `null`.
-3. Se `imageUrl` è ancora `null`, continua con artwork/Open Graph della piattaforma, publisher, database videoludico, risultato immagine chiaramente associato al titolo e immagine precedente. Se resta `null`, genera immediatamente il placeholder `https://placehold.co/460x215?text=<TITOLO_URL_ENCODED>`.
-4. Non considerare concluso il passaggio finché ogni item è stato controllato individualmente.
-5. Dopo questo ricontrollo, i tre campi Steam possono restare tutti `null` soltanto se la ricerca non trova alcun AppID corrispondente. Un errore precedente di Steam, SteamDB o di un'altra fonte non giustifica valori `null`.
-6. Prima di passare alla validazione assicurati che ogni item abbia `imageUrl` valorizzato. La difficoltà nel trovare l'immagine ideale non deve mai escludere il gioco, annullare l'array o impedire il commit.
-
-Questo è l'ultimo passaggio di ricerca: dopo di esso esegui soltanto validazione, merge e write GitHub.
-
-VALIDAZIONE
-- JSON parseabile e leggibile con indentazione.
-- Root e schema esatti.
-- Nessun campo mancante negli item.
-- Ogni item ha `imageUrl` valorizzato con un URL HTTP/HTTPS non vuoto; `null` e stringhe vuote non sono ammessi.
-- Nessun titolo duplicato.
-- Se `steamUrl` è valorizzato, anche `steamRating` e `steamPrice` devono essere valorizzati e mai `null`.
-- Ogni `steamPrice` numerico deve essere espresso in euro con simbolo `€`. Sono ammessi come valori non numerici soltanto `Gratis` e `Non disponibile`; altre valute non sono ammesse.
-- I tre campi Steam possono essere tutti `null` esclusivamente quando è stata verificata l'assenza del titolo da Steam; non sono ammessi null causati da errori tecnici o ricerche interrotte.
-- Ogni offerta pubblicata risulta attiva secondo la fonte ufficiale oppure il fallback corrente ritenuto più attendibile.
-- `sport` ed `eventi` coincidono con l'ultima versione riletta prima del write, incluso `eventi.watchlistKeywords` con ordine e grafia invariati.
-- La mancata copertura ufficiale di un provider per errore tecnico non rende invalido l'array: usa i fallback e pubblica la migliore fotografia disponibile.
-- L'incertezza residua su scadenza o disponibilità regionale di alcuni candidati non è motivo per saltare il commit.
-- Non pubblicare soltanto se il JSON finale è invalido o il merge danneggerebbe le altre sezioni. In ogni altro caso il commit è obbligatorio.
+VALIDAZIONE E COMMIT
+Errori bloccanti: JSON non parseabile, schema errato non correggibile, impossibilità di preservare le altre sezioni o errore di accesso/write GitHub non risolvibile.
+Correggi prima del write campi mancanti, duplicati, immagini vuote (placeholder), valori Steam non validi (fallback o null). Verifica root e schema esatti, URL immagini HTTP/HTTPS, prezzi EUR o valori ammessi, timestamp sincronizzati, offerte attive secondo fonti/fallback e uguaglianza di sport/eventi/timezone con l'ultima lettura.
+Errori non bloccanti: fonti indisponibili, dati Steam mancanti o non aggiornati, assenza di recensioni, copertura parziale dei provider, scadenze incerte gestite con fallback. Il commit resta obbligatorio anche senza variazioni di offerte. Non aggiungere campi di stato al JSON.
+Se non riesci a completare l'arricchimento, usa subito l'array già preparato con fallback e procedi al write.
 
 WRITE GITHUB
 Aggiorna integralmente `dashboard.json` con `update_file` e la SHA fresca. Usa `create_file` solo se il file non esiste realmente.
