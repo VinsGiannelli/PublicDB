@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T12:35:18.936Z",
+  "lastModifiedDate": "2026-12-09T12:58:52.878Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T10:57:28.537Z",
@@ -315,7 +315,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T12:35:18.936Z",
+    "lastModifiedDate": "2026-12-09T12:58:52.878Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -411,8 +411,8 @@
       "Ennio Morricone"
     ],
     "sagreExecution": {
-      "lastCompletedStep": "D03",
-      "lastCompletedAt": "2026-12-09T12:35:18.936Z",
+      "lastCompletedStep": "O1",
+      "lastCompletedAt": "2026-12-09T12:58:52.878Z",
       "cycleDate": "2026-12-09",
       "watchlistHash": null
     },
@@ -424,13 +424,13 @@
     },
     "items": [
       {
-        "title": "Villaggio Enogastronomico",
+        "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Mercoledì 9 dicembre",
         "dateTime": "2026-12-09T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Prodotti enogastronomici",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261209%2F20261210&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Prodotti%20enogastronomici&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
+        "text": "evento tradizionale • Monopoli • Piazza Vittorio Emanuele II e centro storico • Percorso di luminarie natalizie; dall’imbrunire fino alle 24:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261209%2F20261210&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
       },
       {
         "title": "Mercatino di Natale",
@@ -442,13 +442,13 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790"
       },
       {
-        "title": "Illuminandia – Le Avventure di Pinocchio",
+        "title": "Villaggio Enogastronomico",
         "subtitle": "Mercoledì 9 dicembre",
         "dateTime": "2026-12-09T00:00",
-        "text": "evento tradizionale • Monopoli • Piazza Vittorio Emanuele II e centro storico • Percorso di luminarie natalizie; dall’imbrunire fino alle 24:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261209%2F20261210&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+        "text": "mercatino • Alberobello • Piazza del Popolo • Prodotti enogastronomici",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261209%2F20261210&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Prodotti%20enogastronomici&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
       },
       {
         "title": "Villaggio del Gusto",
@@ -469,15 +469,6 @@
         "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
       },
       {
-        "title": "Mercatino Natalizio",
-        "subtitle": "Mercoledì 9 dicembre, ore 10:00",
-        "dateTime": "2026-12-09T10:00",
-        "text": "mercatino • Polignano a Mare • Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso • Casette di artigianato e prodotti enogastronomici, dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261209T100000%2F20261210T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%2C%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
-      },
-      {
         "title": "Mercatini di Natale sulla Muraglia",
         "subtitle": "Mercoledì 9 dicembre, ore 10:00",
         "dateTime": "2026-12-09T10:00",
@@ -485,6 +476,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261209T100000%2F20261209T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%2022%20casette%20dedicate%20ad%20artigianato%2C%20idee%20regalo%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/bari/mercatino-natalizio-2026-127906"
+      },
+      {
+        "title": "Mercatino Natalizio",
+        "subtitle": "Mercoledì 9 dicembre, ore 10:00",
+        "dateTime": "2026-12-09T10:00",
+        "text": "mercatino • Polignano a Mare • Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso • Casette di artigianato e prodotti enogastronomici, dalle 10:00 alle 24:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261209T100000%2F20261210T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%2C%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
         "title": "Luci di Natale – Mercatini",
@@ -523,24 +523,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Giovedì 10 dicembre",
-        "dateTime": "2026-12-10T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Prodotti enogastronomici",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261210%2F20261211&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Prodotti%20enogastronomici&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
-      },
-      {
-        "title": "Solennità della Madonna di Loreto",
-        "subtitle": "Giovedì 10 dicembre",
-        "dateTime": "2026-12-10T00:00",
-        "text": "evento tradizionale • Molfetta • Chiesa di Santa Teresa, Piazza Vittorio Emanuele • Celebrazioni alle 9:00, 11:00 e 19:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Solennit%C3%A0%20della%20Madonna%20di%20Loreto&dates=20261210%2F20261211&details=evento%20tradizionale%20%E2%80%A2%20Molfetta%20%E2%80%A2%20Chiesa%20di%20Santa%20Teresa%2C%20Piazza%20Vittorio%20Emanuele%20%E2%80%A2%20Celebrazioni%20alle%209%3A00%2C%2011%3A00%20e%2019%3A00&location=Chiesa%20di%20Santa%20Teresa%2C%20Piazza%20Vittorio%20Emanuele%2C%20Molfetta&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.molfettaviva.it/notizie/molfetta-celebra-la-madonna-di-loreto-due-giorni-di-appuntamenti-nella-chiesa-di-santa-teresa/"
-      },
-      {
         "title": "Festa di Santa Lucia",
         "subtitle": "Giovedì 10 dicembre",
         "dateTime": "2026-12-10T00:00",
@@ -557,6 +539,33 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261210%2F20261211&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20e%20Nativit%C3%A0%20Luminosa%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Giovedì 10 dicembre",
+        "dateTime": "2026-12-10T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261210T00%3A00%2F20261211&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Solennità della Madonna di Loreto",
+        "subtitle": "Giovedì 10 dicembre",
+        "dateTime": "2026-12-10T00:00",
+        "text": "evento tradizionale • Molfetta • Chiesa di Santa Teresa, Piazza Vittorio Emanuele • Celebrazioni alle 9:00, 11:00 e 19:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Solennit%C3%A0%20della%20Madonna%20di%20Loreto&dates=20261210%2F20261211&details=evento%20tradizionale%20%E2%80%A2%20Molfetta%20%E2%80%A2%20Chiesa%20di%20Santa%20Teresa%2C%20Piazza%20Vittorio%20Emanuele%20%E2%80%A2%20Celebrazioni%20alle%209%3A00%2C%2011%3A00%20e%2019%3A00&location=Chiesa%20di%20Santa%20Teresa%2C%20Piazza%20Vittorio%20Emanuele%2C%20Molfetta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.molfettaviva.it/notizie/molfetta-celebra-la-madonna-di-loreto-due-giorni-di-appuntamenti-nella-chiesa-di-santa-teresa/"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Giovedì 10 dicembre",
+        "dateTime": "2026-12-10T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Prodotti enogastronomici",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261210%2F20261211&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Prodotti%20enogastronomici&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
       },
       {
         "title": "Villaggio del Gusto",
@@ -595,15 +604,6 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
-        "title": "Presepe di Luce",
-        "subtitle": "Giovedì 10 dicembre, ore 16:00",
-        "dateTime": "2026-12-10T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261210T160000%2F20261210T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Giovedì 10 dicembre, ore 16:00",
         "dateTime": "2026-12-10T16:00",
@@ -611,6 +611,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261210T160000%2F20261210T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.giraitalia.com/fiera/puglia/luci-natale-locorotondo-mercatini-avventure-pinocchio-18"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Giovedì 10 dicembre, ore 16:00",
+        "dateTime": "2026-12-10T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261210T160000%2F20261210T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "Mostra Presepi",
@@ -631,15 +640,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Iconico Natale – Accensione dell’albero",
-        "subtitle": "Giovedì 10 dicembre, ore 19:30",
-        "dateTime": "2026-12-10T19:30",
-        "text": "evento tradizionale • Bitonto • Piazza Cavour • Inaugurazione del programma natalizio con accensione dell’albero",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Iconico%20Natale%20%E2%80%93%20Accensione%20dell%E2%80%99albero&dates=20261210T193000%2F20261210T193000&details=evento%20tradizionale%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Piazza%20Cavour%20%E2%80%A2%20Inaugurazione%20del%20programma%20natalizio%20con%20accensione%20dell%E2%80%99albero&location=Piazza%20Cavour%2C%20Bitonto&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
-      },
-      {
         "title": "Festa di Sant’Erasmo",
         "subtitle": "Giovedì 10 dicembre, ore 19:30",
         "dateTime": "2026-12-10T19:30",
@@ -649,13 +649,13 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/en/santeramo-in-colle/festa-di-sant-erasmo-168825"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Venerdì 11 dicembre",
-        "dateTime": "2026-12-11T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261211%2F20261212&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+        "title": "Iconico Natale – Accensione dell’albero",
+        "subtitle": "Giovedì 10 dicembre, ore 19:30",
+        "dateTime": "2026-12-10T19:30",
+        "text": "evento tradizionale • Bitonto • Piazza Cavour • Inaugurazione del programma natalizio con accensione dell’albero",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Iconico%20Natale%20%E2%80%93%20Accensione%20dell%E2%80%99albero&dates=20261210T193000%2F20261210T193000&details=evento%20tradizionale%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Piazza%20Cavour%20%E2%80%A2%20Inaugurazione%20del%20programma%20natalizio%20con%20accensione%20dell%E2%80%99albero&location=Piazza%20Cavour%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
@@ -665,6 +665,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261211%2F20261212&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Venerdì 11 dicembre",
+        "dateTime": "2026-12-11T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261211T00%3A00%2F20261212&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Venerdì 11 dicembre",
+        "dateTime": "2026-12-11T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261211%2F20261212&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Villaggio del Gusto",
@@ -703,15 +721,6 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
-        "title": "Presepe di Luce",
-        "subtitle": "Venerdì 11 dicembre, ore 16:00",
-        "dateTime": "2026-12-11T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 23:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261211T160000%2F20261211T233000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2023%3A30&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Venerdì 11 dicembre, ore 16:00",
         "dateTime": "2026-12-11T16:00",
@@ -719,6 +728,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261211T160000%2F20261211T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Venerdì 11 dicembre, ore 16:00",
+        "dateTime": "2026-12-11T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 23:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261211T160000%2F20261211T233000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2023%3A30&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "Borgo del Natale",
@@ -766,13 +784,13 @@
         "linkDettagliEvento": "https://www.midnightpublive.com/event/litfiba-tribute-band/"
       },
       {
-        "title": "Villaggio Enogastronomico",
+        "title": "Festeggiamenti in onore di Santa Lucia",
         "subtitle": "Sabato 12 dicembre",
         "dateTime": "2026-12-12T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261212%2F20261213&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+        "text": "evento tradizionale • Turi • Centro abitato • Festeggiamenti religiosi promossi dalla Parrocchia Maria SS.ma Assunta",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festeggiamenti%20in%20onore%20di%20Santa%20Lucia&dates=20261212%2F20261213&details=evento%20tradizionale%20%E2%80%A2%20Turi%20%E2%80%A2%20Centro%20abitato%20%E2%80%A2%20Festeggiamenti%20religiosi%20promossi%20dalla%20Parrocchia%20Maria%20SS.ma%20Assunta&location=Centro%20abitato%2C%20Turi&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/turi/festeggiamenti-in-onore-di-santa-lucia-163109"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
@@ -784,15 +802,6 @@
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
       },
       {
-        "title": "Sagra delle Pettole e dei Dolci Natalizi",
-        "subtitle": "Sabato 12 dicembre",
-        "dateTime": "2026-12-12T00:00",
-        "text": "sagra • Bari-Palese • Piazza Magrini e Corso Vittorio Emanuele • XX edizione con pettole, dolci natalizi, bancarelle e intrattenimento",
-        "logo": "SAGRA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sagra%20delle%20Pettole%20e%20dei%20Dolci%20Natalizi&dates=20261212%2F20261213&details=sagra%20%E2%80%A2%20Bari-Palese%20%E2%80%A2%20Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%20%E2%80%A2%20XX%20edizione%20con%20pettole%2C%20dolci%20natalizi%2C%20bancarelle%20e%20intrattenimento&location=Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%2C%20Bari-Palese&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.caminvattin.it/event/sagra-delle-pettole-e-dei-dolci-natalizi-palese/"
-      },
-      {
         "title": "La pettue – U dolge de la vescigghje",
         "subtitle": "Sabato 12 dicembre",
         "dateTime": "2026-12-12T00:00",
@@ -802,13 +811,13 @@
         "linkDettagliEvento": "https://www.chesagra.it/puglia/ba/grumo-appula/sagra-la-pettue"
       },
       {
-        "title": "Festeggiamenti in onore di Santa Lucia",
+        "title": "Mercatino di Natale",
         "subtitle": "Sabato 12 dicembre",
         "dateTime": "2026-12-12T00:00",
-        "text": "evento tradizionale • Turi • Centro abitato • Festeggiamenti religiosi promossi dalla Parrocchia Maria SS.ma Assunta",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festeggiamenti%20in%20onore%20di%20Santa%20Lucia&dates=20261212%2F20261213&details=evento%20tradizionale%20%E2%80%A2%20Turi%20%E2%80%A2%20Centro%20abitato%20%E2%80%A2%20Festeggiamenti%20religiosi%20promossi%20dalla%20Parrocchia%20Maria%20SS.ma%20Assunta&location=Centro%20abitato%2C%20Turi&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/turi/festeggiamenti-in-onore-di-santa-lucia-163109"
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261212T00%3A00%2F20261213&ctz=Europe%2FRome"
       },
       {
         "title": "Presepe Vivente nei Sassi",
@@ -818,6 +827,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20nei%20Sassi&dates=20261212%2F20261213&details=evento%20tradizionale%20%E2%80%A2%20Matera%20%E2%80%A2%20Sasso%20Caveoso%20%E2%80%A2%20XVI%20edizione%20%E2%80%9CVera%20Fratellanza%E2%80%9D%2C%20percorso%20di%201%2C5%20km%20con%20oltre%20200%20figuranti&location=Sasso%20Caveoso%2C%20Matera&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://events.materawelcome.it/events/view/teatro/8718/xvi_edizione_presepe_vivente_nei_sassi_di_matera?nav=1&sez=prossimi"
+      },
+      {
+        "title": "Sagra delle Pettole e dei Dolci Natalizi",
+        "subtitle": "Sabato 12 dicembre",
+        "dateTime": "2026-12-12T00:00",
+        "text": "sagra • Bari-Palese • Piazza Magrini e Corso Vittorio Emanuele • XX edizione con pettole, dolci natalizi, bancarelle e intrattenimento",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sagra%20delle%20Pettole%20e%20dei%20Dolci%20Natalizi&dates=20261212%2F20261213&details=sagra%20%E2%80%A2%20Bari-Palese%20%E2%80%A2%20Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%20%E2%80%A2%20XX%20edizione%20con%20pettole%2C%20dolci%20natalizi%2C%20bancarelle%20e%20intrattenimento&location=Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%2C%20Bari-Palese&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.caminvattin.it/event/sagra-delle-pettole-e-dei-dolci-natalizi-palese/"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Sabato 12 dicembre",
+        "dateTime": "2026-12-12T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261212%2F20261213&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Mercatino del fai da te e hobbismo artistico",
@@ -919,15 +946,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Spectacularis",
-        "subtitle": "Sabato 12 dicembre, ore 18:00",
-        "dateTime": "2026-12-12T18:00",
-        "text": "evento tradizionale • Terlizzi • S.E.R.R.E., Contrada Parco, SP Terlizzi–Ruvo • Villaggio di Natale con mercatino delle tipicità e falò; dalle 18:00 alle 21:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Spectacularis&dates=20261212T180000%2F20261212T213000&details=evento%20tradizionale%20%E2%80%A2%20Terlizzi%20%E2%80%A2%20S.E.R.R.E.%2C%20Contrada%20Parco%2C%20SP%20Terlizzi%E2%80%93Ruvo%20%E2%80%A2%20Villaggio%20di%20Natale%20con%20mercatino%20delle%20tipicit%C3%A0%20e%20fal%C3%B2%3B%20dalle%2018%3A00%20alle%2021%3A30&location=S.E.R.R.E.%2C%20Contrada%20Parco%2C%20SP%20Terlizzi%E2%80%93Ruvo%2C%20Terlizzi&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.giraitalia.com/sagra/puglia/spectacularis-terlizzi?da=lista"
-      },
-      {
         "title": "Il Villaggio di Babbo Natale",
         "subtitle": "Sabato 12 dicembre, ore 18:00",
         "dateTime": "2026-12-12T18:00",
@@ -944,6 +962,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=J%C3%B2%20a%20J%C3%B2%20%E2%80%93%20Grande%20Fal%C3%B2%20di%20Santa%20Lucia&dates=20261212T180000%2F20261213T000000&details=evento%20tradizionale%20%E2%80%A2%20Corato%20%E2%80%A2%20Piazza%20Cesare%20Battisti%20%E2%80%A2%20Santa%20Messa%20e%20fiaccolata%2C%20accensione%20del%20fal%C3%B2%20alle%2019%3A30%2C%20stand%20enogastronomici%20e%20musica&location=Piazza%20Cesare%20Battisti%2C%20Corato&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.coratoviva.it/notizie/a-corato-torna-il-grande-falo-tradizionale-di-santa-lucia-54-edizione-j-a-j/"
+      },
+      {
+        "title": "Spectacularis",
+        "subtitle": "Sabato 12 dicembre, ore 18:00",
+        "dateTime": "2026-12-12T18:00",
+        "text": "evento tradizionale • Terlizzi • S.E.R.R.E., Contrada Parco, SP Terlizzi–Ruvo • Villaggio di Natale con mercatino delle tipicità e falò; dalle 18:00 alle 21:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Spectacularis&dates=20261212T180000%2F20261212T213000&details=evento%20tradizionale%20%E2%80%A2%20Terlizzi%20%E2%80%A2%20S.E.R.R.E.%2C%20Contrada%20Parco%2C%20SP%20Terlizzi%E2%80%93Ruvo%20%E2%80%A2%20Villaggio%20di%20Natale%20con%20mercatino%20delle%20tipicit%C3%A0%20e%20fal%C3%B2%3B%20dalle%2018%3A00%20alle%2021%3A30&location=S.E.R.R.E.%2C%20Contrada%20Parco%2C%20SP%20Terlizzi%E2%80%93Ruvo%2C%20Terlizzi&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.giraitalia.com/sagra/puglia/spectacularis-terlizzi?da=lista"
       },
       {
         "title": "I Falò di Santa Lucia",
@@ -964,13 +991,13 @@
         "linkDettagliEvento": "https://www.midnightpublive.com/event/rammstein-tribute-band/"
       },
       {
-        "title": "Villaggio Enogastronomico",
+        "title": "Festeggiamenti in onore di Santa Lucia",
         "subtitle": "Domenica 13 dicembre",
         "dateTime": "2026-12-13T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261213%2F20261214&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+        "text": "evento tradizionale • Turi • Centro abitato • Festeggiamenti religiosi promossi dalla Parrocchia Maria SS.ma Assunta",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festeggiamenti%20in%20onore%20di%20Santa%20Lucia&dates=20261213%2F20261214&details=evento%20tradizionale%20%E2%80%A2%20Turi%20%E2%80%A2%20Centro%20abitato%20%E2%80%A2%20Festeggiamenti%20religiosi%20promossi%20dalla%20Parrocchia%20Maria%20SS.ma%20Assunta&location=Centro%20abitato%2C%20Turi&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/turi/festeggiamenti-in-onore-di-santa-lucia-163109"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
@@ -982,22 +1009,13 @@
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
       },
       {
-        "title": "Sagra delle Pettole e dei Dolci Natalizi",
+        "title": "Mercatino di Natale",
         "subtitle": "Domenica 13 dicembre",
         "dateTime": "2026-12-13T00:00",
-        "text": "sagra • Bari-Palese • Piazza Magrini e Corso Vittorio Emanuele • XX edizione con pettole, dolci natalizi, bancarelle e intrattenimento",
-        "logo": "SAGRA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sagra%20delle%20Pettole%20e%20dei%20Dolci%20Natalizi&dates=20261213%2F20261214&details=sagra%20%E2%80%A2%20Bari-Palese%20%E2%80%A2%20Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%20%E2%80%A2%20XX%20edizione%20con%20pettole%2C%20dolci%20natalizi%2C%20bancarelle%20e%20intrattenimento&location=Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%2C%20Bari-Palese&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.caminvattin.it/event/sagra-delle-pettole-e-dei-dolci-natalizi-palese/"
-      },
-      {
-        "title": "Festeggiamenti in onore di Santa Lucia",
-        "subtitle": "Domenica 13 dicembre",
-        "dateTime": "2026-12-13T00:00",
-        "text": "evento tradizionale • Turi • Centro abitato • Festeggiamenti religiosi promossi dalla Parrocchia Maria SS.ma Assunta",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festeggiamenti%20in%20onore%20di%20Santa%20Lucia&dates=20261213%2F20261214&details=evento%20tradizionale%20%E2%80%A2%20Turi%20%E2%80%A2%20Centro%20abitato%20%E2%80%A2%20Festeggiamenti%20religiosi%20promossi%20dalla%20Parrocchia%20Maria%20SS.ma%20Assunta&location=Centro%20abitato%2C%20Turi&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/turi/festeggiamenti-in-onore-di-santa-lucia-163109"
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261213T00%3A00%2F20261214&ctz=Europe%2FRome"
       },
       {
         "title": "Presepe Vivente nei Sassi",
@@ -1007,6 +1025,33 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20nei%20Sassi&dates=20261213%2F20261214&details=evento%20tradizionale%20%E2%80%A2%20Matera%20%E2%80%A2%20Sasso%20Caveoso%20%E2%80%A2%20XVI%20edizione%20%E2%80%9CVera%20Fratellanza%E2%80%9D%2C%20percorso%20di%201%2C5%20km%20con%20oltre%20200%20figuranti&location=Sasso%20Caveoso%2C%20Matera&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://events.materawelcome.it/events/view/teatro/8718/xvi_edizione_presepe_vivente_nei_sassi_di_matera?nav=1&sez=prossimi"
+      },
+      {
+        "title": "Sagra delle Pettole e dei Dolci Natalizi",
+        "subtitle": "Domenica 13 dicembre",
+        "dateTime": "2026-12-13T00:00",
+        "text": "sagra • Bari-Palese • Piazza Magrini e Corso Vittorio Emanuele • XX edizione con pettole, dolci natalizi, bancarelle e intrattenimento",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sagra%20delle%20Pettole%20e%20dei%20Dolci%20Natalizi&dates=20261213%2F20261214&details=sagra%20%E2%80%A2%20Bari-Palese%20%E2%80%A2%20Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%20%E2%80%A2%20XX%20edizione%20con%20pettole%2C%20dolci%20natalizi%2C%20bancarelle%20e%20intrattenimento&location=Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%2C%20Bari-Palese&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.caminvattin.it/event/sagra-delle-pettole-e-dei-dolci-natalizi-palese/"
+      },
+      {
+        "title": "Villaggio di Natale al Municipio 5",
+        "subtitle": "Domenica 13 dicembre",
+        "dateTime": "2026-12-13T00:00",
+        "text": "mercatino • Bari-Santo Spirito • Piazza dei Mille e San Francesco • Mercatino di Natale dalle 08:00, laboratorio elfico, lettura animata e parata di mascotte",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://www.nataleabari.it/eventi/villaggio-di-natale-al-municipio-5/",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio+di+Natale+al+Municipio+5&details=mercatino+%E2%80%A2+Bari-Santo+Spirito+%E2%80%A2+Piazza+dei+Mille+e+San+Francesco+%E2%80%A2+Mercatino+di+Natale+dalle+08%3A00%2C+laboratorio+elfico%2C+lettura+animata+e+parata+di+mascotte&location=Piazza+dei+Mille+e+San+Francesco%2C+Bari-Santo+Spirito&dates=20261213T00%3A00%2F20261214&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Domenica 13 dicembre",
+        "dateTime": "2026-12-13T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261213%2F20261214&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Mercatini d’Inverno",
@@ -1025,6 +1070,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20del%20fai%20da%20te%20e%20hobbismo%20artistico&dates=20261213T080000%2F20261214T000000&details=mercatino%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20%E2%80%A2%20Artigianato%2C%20antiquariato%2C%20collezionismo%20e%20vintage&location=Piazza%20Vittorio%20Emanuele%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/monopoli/mercatino-del-fai-da-te-e-hobbismo-artistico-184851"
+      },
+      {
+        "title": "Mercatini Natalizi",
+        "subtitle": "Domenica 13 dicembre, ore 09:00",
+        "dateTime": "2026-12-13T09:00",
+        "text": "mercatino • Fasano • Corso Vittorio Emanuele • Mercatini natalizi a cura dell'Associazione Venditori Ambulanti; dalle 09:00 alle 21:00",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini+Natalizi&details=mercatino+%E2%80%A2+Fasano+%E2%80%A2+Corso+Vittorio+Emanuele+%E2%80%A2+Mercatini+natalizi+a+cura+dell%27Associazione+Venditori+Ambulanti%3B+dalle+09%3A00+alle+21%3A00&location=Corso+Vittorio+Emanuele%2C+Fasano&dates=20261213T090000%2F20261213T210000&ctz=Europe%2FRome"
       },
       {
         "title": "Villaggio del Gusto",
@@ -1081,6 +1135,15 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
+        "title": "Santa Lucia – La festa che apre le feste",
+        "subtitle": "Domenica 13 dicembre, ore 10:00",
+        "dateTime": "2026-12-13T10:00",
+        "text": "evento tradizionale • Bari-Carbonara • Piazza Umberto I • Mercatini, raccolta solidale del giocattolo, animazione natalizia e musica; dalle 10:00 alle 12:00",
+        "logo": "TRADIZIONE",
+        "linkDettagliEvento": "https://www.nataleabari.it/eventi/santa-lucia/",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Santa+Lucia+%E2%80%93+La+festa+che+apre+le+feste&details=evento+tradizionale+%E2%80%A2+Bari-Carbonara+%E2%80%A2+Piazza+Umberto+I+%E2%80%A2+Mercatini%2C+raccolta+solidale+del+giocattolo%2C+animazione+natalizia+e+musica%3B+dalle+10%3A00+alle+12%3A00&location=Piazza+Umberto+I%2C+Bari-Carbonara&dates=20261213T100000%2F20261213T120000&ctz=Europe%2FRome"
+      },
+      {
         "title": "Villaggio di Babbo Natale – Giardino Morvillo",
         "subtitle": "Domenica 13 dicembre, ore 10:00",
         "dateTime": "2026-12-13T10:00",
@@ -1117,6 +1180,24 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
+        "title": "Babbo Natale vien dal mare",
+        "subtitle": "Domenica 13 dicembre, ore 17:00",
+        "dateTime": "2026-12-13T17:00",
+        "text": "evento tradizionale • Torre Canne di Fasano • Piazzale del Faro • XI edizione con pettolata, musica e intrattenimento per bambini; dalle 17:00",
+        "logo": "TRADIZIONE",
+        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Babbo+Natale+vien+dal+mare&details=evento+tradizionale+%E2%80%A2+Torre+Canne+di+Fasano+%E2%80%A2+Piazzale+del+Faro+%E2%80%A2+XI+edizione+con+pettolata%2C+musica+e+intrattenimento+per+bambini%3B+dalle+17%3A00&location=Piazzale+del+Faro%2C+Torre+Canne+di+Fasano&dates=20261213T170000%2F20261213T180000&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Mercatino di solidarietà",
+        "subtitle": "Domenica 13 dicembre, ore 17:00",
+        "dateTime": "2026-12-13T17:00",
+        "text": "mercatino • Ruvo di Puglia • Chiosco di Ruvo Solidale, Piazza Dante • Banco solidale del Lions Club Ruvo di Puglia Talos Host; dalle 17:00 alle 20:00",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/ruvo-di-puglia/mercatino-di-solidarieta-145348",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+solidariet%C3%A0&details=mercatino+%E2%80%A2+Ruvo+di+Puglia+%E2%80%A2+Chiosco+di+Ruvo+Solidale%2C+Piazza+Dante+%E2%80%A2+Banco+solidale+del+Lions+Club+Ruvo+di+Puglia+Talos+Host%3B+dalle+17%3A00+alle+20%3A00&location=Chiosco+di+Ruvo+Solidale%2C+Piazza+Dante%2C+Ruvo+di+Puglia&dates=20261213T170000%2F20261213T200000&ctz=Europe%2FRome"
+      },
+      {
         "title": "Borgo del Natale",
         "subtitle": "Domenica 13 dicembre, ore 17:30",
         "dateTime": "2026-12-13T17:30",
@@ -1135,13 +1216,22 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Lunedì 14 dicembre",
-        "dateTime": "2026-12-14T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "title": "Natale al Chiostro",
+        "subtitle": "Domenica 13 dicembre, ore 18:00",
+        "dateTime": "2026-12-13T18:00",
+        "text": "mercatino • Fasano • Chiostro dei Minori Osservanti • Mercatino solidale, regalo sospeso e intrattenimento per bambini; dalle 18:00 alle 20:00",
         "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261214%2F20261215&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Natale+al+Chiostro&details=mercatino+%E2%80%A2+Fasano+%E2%80%A2+Chiostro+dei+Minori+Osservanti+%E2%80%A2+Mercatino+solidale%2C+regalo+sospeso+e+intrattenimento+per+bambini%3B+dalle+18%3A00+alle+20%3A00&location=Chiostro+dei+Minori+Osservanti%2C+Fasano&dates=20261213T180000%2F20261213T200000&ctz=Europe%2FRome"
+      },
+      {
+        "title": "XXIV Sagra delle Pettole",
+        "subtitle": "Domenica 13 dicembre, ore 18:00",
+        "dateTime": "2026-12-13T18:00",
+        "text": "sagra • Conversano • Corso Umberto I • Sagra tradizionale delle pettole e mercatini nell'ambito dei festeggiamenti civili di Santa Lucia",
+        "logo": "SAGRA",
+        "linkDettagliEvento": "https://www.comune.conversano.ba.it/novita/magia-e-bellezza-a-natale-conversano-dinverno-il-programma/",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=XXIV+Sagra+delle+Pettole&details=sagra+%E2%80%A2+Conversano+%E2%80%A2+Corso+Umberto+I+%E2%80%A2+Sagra+tradizionale+delle+pettole+e+mercatini+nell%27ambito+dei+festeggiamenti+civili+di+Santa+Lucia&location=Corso+Umberto+I%2C+Conversano&dates=20261213T180000%2F20261213T190000&ctz=Europe%2FRome"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
@@ -1151,6 +1241,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261214%2F20261215&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Lunedì 14 dicembre",
+        "dateTime": "2026-12-14T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261214T00%3A00%2F20261215&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Lunedì 14 dicembre",
+        "dateTime": "2026-12-14T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261214%2F20261215&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Villaggio del Gusto",
@@ -1189,15 +1297,6 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
-        "title": "Presepe di Luce",
-        "subtitle": "Lunedì 14 dicembre, ore 16:00",
-        "dateTime": "2026-12-14T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261214T160000%2F20261214T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Lunedì 14 dicembre, ore 16:00",
         "dateTime": "2026-12-14T16:00",
@@ -1205,6 +1304,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261214T160000%2F20261214T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Lunedì 14 dicembre, ore 16:00",
+        "dateTime": "2026-12-14T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261214T160000%2F20261214T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "I Presepi del Chiostro",
@@ -1216,15 +1324,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Martedì 15 dicembre",
-        "dateTime": "2026-12-15T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261215%2F20261216&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Martedì 15 dicembre",
         "dateTime": "2026-12-15T00:00",
@@ -1232,6 +1331,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261215%2F20261216&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Martedì 15 dicembre",
+        "dateTime": "2026-12-15T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261215T00%3A00%2F20261216&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Martedì 15 dicembre",
+        "dateTime": "2026-12-15T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261215%2F20261216&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Villaggio del Gusto",
@@ -1270,15 +1387,6 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
-        "title": "Presepe di Luce",
-        "subtitle": "Martedì 15 dicembre, ore 16:00",
-        "dateTime": "2026-12-15T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261215T160000%2F20261215T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Martedì 15 dicembre, ore 16:00",
         "dateTime": "2026-12-15T16:00",
@@ -1286,6 +1394,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261215T160000%2F20261215T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Martedì 15 dicembre, ore 16:00",
+        "dateTime": "2026-12-15T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261215T160000%2F20261215T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "I Presepi del Chiostro",
@@ -1297,15 +1414,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Mercoledì 16 dicembre",
-        "dateTime": "2026-12-16T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261216%2F20261217&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Mercoledì 16 dicembre",
         "dateTime": "2026-12-16T00:00",
@@ -1313,6 +1421,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261216%2F20261217&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Mercoledì 16 dicembre",
+        "dateTime": "2026-12-16T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261216T00%3A00%2F20261217&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Mercoledì 16 dicembre",
+        "dateTime": "2026-12-16T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261216%2F20261217&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Villaggio del Gusto",
@@ -1351,15 +1477,6 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
-        "title": "Presepe di Luce",
-        "subtitle": "Mercoledì 16 dicembre, ore 16:00",
-        "dateTime": "2026-12-16T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261216T160000%2F20261216T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Mercoledì 16 dicembre, ore 16:00",
         "dateTime": "2026-12-16T16:00",
@@ -1367,6 +1484,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261216T160000%2F20261216T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Mercoledì 16 dicembre, ore 16:00",
+        "dateTime": "2026-12-16T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261216T160000%2F20261216T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "I Presepi del Chiostro",
@@ -1378,15 +1504,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Giovedì 17 dicembre",
-        "dateTime": "2026-12-17T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261217%2F20261218&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Giovedì 17 dicembre",
         "dateTime": "2026-12-17T00:00",
@@ -1394,6 +1511,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261217%2F20261218&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Giovedì 17 dicembre",
+        "dateTime": "2026-12-17T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261217T00%3A00%2F20261218&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Giovedì 17 dicembre",
+        "dateTime": "2026-12-17T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261217%2F20261218&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Villaggio del Gusto",
@@ -1432,15 +1567,6 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
-        "title": "Presepe di Luce",
-        "subtitle": "Giovedì 17 dicembre, ore 16:00",
-        "dateTime": "2026-12-17T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261217T160000%2F20261217T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Giovedì 17 dicembre, ore 16:00",
         "dateTime": "2026-12-17T16:00",
@@ -1448,6 +1574,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261217T160000%2F20261217T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Giovedì 17 dicembre, ore 16:00",
+        "dateTime": "2026-12-17T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261217T160000%2F20261217T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "I Presepi del Chiostro",
@@ -1459,15 +1594,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Venerdì 18 dicembre",
-        "dateTime": "2026-12-18T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261218%2F20261219&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Venerdì 18 dicembre",
         "dateTime": "2026-12-18T00:00",
@@ -1475,6 +1601,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261218%2F20261219&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Venerdì 18 dicembre",
+        "dateTime": "2026-12-18T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261218T00%3A00%2F20261219&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Venerdì 18 dicembre",
+        "dateTime": "2026-12-18T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261218%2F20261219&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Villaggio del Gusto",
@@ -1513,15 +1657,6 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
-        "title": "Presepe di Luce",
-        "subtitle": "Venerdì 18 dicembre, ore 16:00",
-        "dateTime": "2026-12-18T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 23:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261218T160000%2F20261218T233000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2023%3A30&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Venerdì 18 dicembre, ore 16:00",
         "dateTime": "2026-12-18T16:00",
@@ -1529,6 +1664,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261218T160000%2F20261218T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Venerdì 18 dicembre, ore 16:00",
+        "dateTime": "2026-12-18T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 23:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261218T160000%2F20261218T233000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2023%3A30&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "Borgo del Natale",
@@ -1549,15 +1693,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Sabato 19 dicembre",
-        "dateTime": "2026-12-19T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261219%2F20261220&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Sabato 19 dicembre",
         "dateTime": "2026-12-19T00:00",
@@ -1565,6 +1700,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261219%2F20261220&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Sabato 19 dicembre",
+        "dateTime": "2026-12-19T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261219T00%3A00%2F20261220&ctz=Europe%2FRome"
       },
       {
         "title": "Presepe Vivente nei Sassi",
@@ -1576,6 +1720,15 @@
         "linkDettagliEvento": "https://events.materawelcome.it/events/view/teatro/8718/xvi_edizione_presepe_vivente_nei_sassi_di_matera?nav=1&sez=prossimi"
       },
       {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Sabato 19 dicembre",
+        "dateTime": "2026-12-19T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261219%2F20261220&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "Sabato 19 dicembre, ore 09:00",
         "dateTime": "2026-12-19T09:00",
@@ -1583,6 +1736,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261219T090000%2F20261219T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
+      },
+      {
+        "title": "Luci di Natale – Mercatini",
+        "subtitle": "Sabato 19 dicembre, ore 10:00",
+        "dateTime": "2026-12-19T10:00",
+        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Mercatini natalizi; dalle 10:00 alle 22:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261219T100000%2F20261219T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2010%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
       },
       {
         "title": "Matera Christmas Village",
@@ -1610,15 +1772,6 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261219T100000%2F20261220T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
-      },
-      {
-        "title": "Luci di Natale – Mercatini",
-        "subtitle": "Sabato 19 dicembre, ore 10:00",
-        "dateTime": "2026-12-19T10:00",
-        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Mercatini natalizi; dalle 10:00 alle 22:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261219T100000%2F20261219T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2010%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
       },
       {
         "title": "Gravinae Nativitas",
@@ -1657,15 +1810,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Domenica 20 dicembre",
-        "dateTime": "2026-12-20T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261220%2F20261221&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Domenica 20 dicembre",
         "dateTime": "2026-12-20T00:00",
@@ -1673,6 +1817,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261220%2F20261221&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Domenica 20 dicembre",
+        "dateTime": "2026-12-20T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261220T00%3A00%2F20261221&ctz=Europe%2FRome"
       },
       {
         "title": "Presepe Vivente nei Sassi",
@@ -1684,6 +1837,15 @@
         "linkDettagliEvento": "https://events.materawelcome.it/events/view/teatro/8718/xvi_edizione_presepe_vivente_nei_sassi_di_matera?nav=1&sez=prossimi"
       },
       {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Domenica 20 dicembre",
+        "dateTime": "2026-12-20T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261220%2F20261221&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "Domenica 20 dicembre, ore 09:00",
         "dateTime": "2026-12-20T09:00",
@@ -1691,6 +1853,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261220T090000%2F20261220T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
+      },
+      {
+        "title": "Luci di Natale – Mercatini",
+        "subtitle": "Domenica 20 dicembre, ore 10:00",
+        "dateTime": "2026-12-20T10:00",
+        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Mercatini natalizi; dalle 10:00 alle 22:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261220T100000%2F20261220T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2010%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
       },
       {
         "title": "Matera Christmas Village",
@@ -1718,15 +1889,6 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261220T100000%2F20261221T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
-      },
-      {
-        "title": "Luci di Natale – Mercatini",
-        "subtitle": "Domenica 20 dicembre, ore 10:00",
-        "dateTime": "2026-12-20T10:00",
-        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Mercatini natalizi; dalle 10:00 alle 22:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261220T100000%2F20261220T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2010%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
       },
       {
         "title": "Gravinae Nativitas",
@@ -1765,15 +1927,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Lunedì 21 dicembre",
-        "dateTime": "2026-12-21T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261221%2F20261222&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Lunedì 21 dicembre",
         "dateTime": "2026-12-21T00:00",
@@ -1781,6 +1934,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261221%2F20261222&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Lunedì 21 dicembre",
+        "dateTime": "2026-12-21T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261221T00%3A00%2F20261222&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Lunedì 21 dicembre",
+        "dateTime": "2026-12-21T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261221%2F20261222&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Villaggio del Gusto",
@@ -1819,15 +1990,6 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
-        "title": "Presepe di Luce",
-        "subtitle": "Lunedì 21 dicembre, ore 16:00",
-        "dateTime": "2026-12-21T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261221T160000%2F20261221T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Lunedì 21 dicembre, ore 16:00",
         "dateTime": "2026-12-21T16:00",
@@ -1835,6 +1997,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261221T160000%2F20261221T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Lunedì 21 dicembre, ore 16:00",
+        "dateTime": "2026-12-21T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261221T160000%2F20261221T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "I Presepi del Chiostro",
@@ -1846,15 +2017,6 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Martedì 22 dicembre",
-        "dateTime": "2026-12-22T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261222%2F20261223&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Martedì 22 dicembre",
         "dateTime": "2026-12-22T00:00",
@@ -1862,6 +2024,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261222%2F20261223&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Martedì 22 dicembre",
+        "dateTime": "2026-12-22T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261222T00%3A00%2F20261223&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Martedì 22 dicembre",
+        "dateTime": "2026-12-22T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261222%2F20261223&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Villaggio del Gusto",
@@ -1900,15 +2080,6 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
-        "title": "Presepe di Luce",
-        "subtitle": "Martedì 22 dicembre, ore 16:00",
-        "dateTime": "2026-12-22T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261222T160000%2F20261222T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Martedì 22 dicembre, ore 16:00",
         "dateTime": "2026-12-22T16:00",
@@ -1918,13 +2089,13 @@
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
       },
       {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Mercoledì 23 dicembre",
-        "dateTime": "2026-12-23T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261223%2F20261224&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+        "title": "Presepe di Luce",
+        "subtitle": "Martedì 22 dicembre, ore 16:00",
+        "dateTime": "2026-12-22T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261222T160000%2F20261222T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
@@ -1934,6 +2105,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261223%2F20261224&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Mercoledì 23 dicembre",
+        "dateTime": "2026-12-23T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261223T00%3A00%2F20261224&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Mercoledì 23 dicembre",
+        "dateTime": "2026-12-23T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261223%2F20261224&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
         "title": "Villaggio del Gusto",
@@ -1972,15 +2161,6 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
-        "title": "Presepe di Luce",
-        "subtitle": "Mercoledì 23 dicembre, ore 16:00",
-        "dateTime": "2026-12-23T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261223T160000%2F20261223T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Mercoledì 23 dicembre, ore 16:00",
         "dateTime": "2026-12-23T16:00",
@@ -1988,6 +2168,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261223T160000%2F20261223T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Mercoledì 23 dicembre, ore 16:00",
+        "dateTime": "2026-12-23T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261223T160000%2F20261223T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       }
     ]
   }
