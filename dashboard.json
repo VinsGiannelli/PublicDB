@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T11:54:16.907Z",
+  "lastModifiedDate": "2026-12-09T12:03:59.539Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T10:57:28.537Z",
@@ -315,7 +315,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T11:54:16.907Z",
+    "lastModifiedDate": "2026-12-09T12:03:59.539Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -411,8 +411,8 @@
       "Ennio Morricone"
     ],
     "sagreExecution": {
-      "lastCompletedStep": "D00",
-      "lastCompletedAt": "2026-12-09T11:54:16.907Z",
+      "lastCompletedStep": "D01",
+      "lastCompletedAt": "2026-12-09T12:03:59.539Z",
       "cycleDate": "2026-12-09",
       "watchlistHash": null
     },
@@ -512,6 +512,114 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261210%2F20261211&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie&location=Piazza%20Vittorio%20Veneto%2C%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Giovedì 10 dicembre",
+        "dateTime": "2026-12-10T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Prodotti enogastronomici",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261210%2F20261211&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Prodotti%20enogastronomici&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
+      },
+      {
+        "title": "Solennità della Madonna di Loreto",
+        "subtitle": "Giovedì 10 dicembre",
+        "dateTime": "2026-12-10T00:00",
+        "text": "evento tradizionale • Molfetta • Chiesa di Santa Teresa, Piazza Vittorio Emanuele • Celebrazioni alle 9:00, 11:00 e 19:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Solennit%C3%A0%20della%20Madonna%20di%20Loreto&dates=20261210%2F20261211&details=evento%20tradizionale%20%E2%80%A2%20Molfetta%20%E2%80%A2%20Chiesa%20di%20Santa%20Teresa%2C%20Piazza%20Vittorio%20Emanuele%20%E2%80%A2%20Celebrazioni%20alle%209%3A00%2C%2011%3A00%20e%2019%3A00&location=Chiesa%20di%20Santa%20Teresa%2C%20Piazza%20Vittorio%20Emanuele%2C%20Molfetta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.molfettaviva.it/notizie/molfetta-celebra-la-madonna-di-loreto-due-giorni-di-appuntamenti-nella-chiesa-di-santa-teresa/"
+      },
+      {
+        "title": "Festa di Santa Lucia",
+        "subtitle": "Giovedì 10 dicembre",
+        "dateTime": "2026-12-10T00:00",
+        "text": "evento tradizionale • Triggiano • Via Ponte e Via Carroccio • Appuntamenti della festa; processione principale prevista il 14 dicembre",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festa%20di%20Santa%20Lucia&dates=20261210%2F20261211&details=evento%20tradizionale%20%E2%80%A2%20Triggiano%20%E2%80%A2%20Via%20Ponte%20e%20Via%20Carroccio%20%E2%80%A2%20Appuntamenti%20della%20festa%3B%20processione%20principale%20prevista%20il%2014%20dicembre&location=Via%20Ponte%20e%20Via%20Carroccio%2C%20Triggiano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/en/triggiano/festa-di-santa-lucia-189342"
+      },
+      {
+        "title": "Illuminandia – Le Avventure di Pinocchio",
+        "subtitle": "Giovedì 10 dicembre",
+        "dateTime": "2026-12-10T00:00",
+        "text": "evento tradizionale • Monopoli • Piazza Vittorio Emanuele II e centro storico • Percorso di luminarie e Natività Luminosa; dall’imbrunire fino alle 24:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261210%2F20261211&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20e%20Nativit%C3%A0%20Luminosa%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
+      },
+      {
+        "title": "Villaggio del Gusto",
+        "subtitle": "Giovedì 10 dicembre, ore 09:00",
+        "dateTime": "2026-12-10T09:00",
+        "text": "mercatino • Bari • Piazza Umberto I • Stand gastronomici, artigianato e prodotti tipici; dalle 09:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261210T090000%2F20261210T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
+      },
+      {
+        "title": "Mercatini di Natale sulla Muraglia",
+        "subtitle": "Giovedì 10 dicembre, ore 10:00",
+        "dateTime": "2026-12-10T10:00",
+        "text": "mercatino • Bari • Via Venezia, Bari Vecchia • Casette di artigianato e specialità natalizie; dalle 10:00 alle 22:30",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261210T100000%2F20261210T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%20Casette%20di%20artigianato%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.paesechevai.it/puglia/bari/mercatini-di-natale-sulla-muraglia/"
+      },
+      {
+        "title": "Mercatino Natalizio",
+        "subtitle": "Giovedì 10 dicembre, ore 10:00",
+        "dateTime": "2026-12-10T10:00",
+        "text": "mercatino • Polignano a Mare • Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso • Casette di artigianato e prodotti enogastronomici; dalle 10:00 alle 24:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261210T100000%2F20261211T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Giovedì 10 dicembre, ore 16:00",
+        "dateTime": "2026-12-10T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261210T160000%2F20261210T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
+      },
+      {
+        "title": "Luci di Natale – Mercatini",
+        "subtitle": "Giovedì 10 dicembre, ore 16:00",
+        "dateTime": "2026-12-10T16:00",
+        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Mercatini natalizi; dalle 16:00 alle 22:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261210T160000%2F20261210T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.giraitalia.com/fiera/puglia/luci-natale-locorotondo-mercatini-avventure-pinocchio-18"
+      },
+      {
+        "title": "Mostra Presepi",
+        "subtitle": "Giovedì 10 dicembre, ore 17:00",
+        "dateTime": "2026-12-10T17:00",
+        "text": "evento tradizionale • Acquaviva delle Fonti • Sala Angelillo • Apertura della mostra di presepi; dalle 17:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra%20Presepi&dates=20261210T170000%2F20261210T210000&details=evento%20tradizionale%20%E2%80%A2%20Acquaviva%20delle%20Fonti%20%E2%80%A2%20Sala%20Angelillo%20%E2%80%A2%20Apertura%20della%20mostra%20di%20presepi%3B%20dalle%2017%3A00%20alle%2021%3A00&location=Sala%20Angelillo%2C%20Acquaviva%20delle%20Fonti&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/en/acquaviva-delle-fonti/mostra-presepi-169861"
+      },
+      {
+        "title": "Iconico Natale – Accensione dell’albero",
+        "subtitle": "Giovedì 10 dicembre, ore 19:30",
+        "dateTime": "2026-12-10T19:30",
+        "text": "evento tradizionale • Bitonto • Piazza Cavour • Inaugurazione del programma natalizio con accensione dell’albero",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Iconico%20Natale%20%E2%80%93%20Accensione%20dell%E2%80%99albero&dates=20261210T193000%2F20261210T193000&details=evento%20tradizionale%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Piazza%20Cavour%20%E2%80%A2%20Inaugurazione%20del%20programma%20natalizio%20con%20accensione%20dell%E2%80%99albero&location=Piazza%20Cavour%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
+      },
+      {
+        "title": "Festa di Sant’Erasmo",
+        "subtitle": "Giovedì 10 dicembre, ore 19:30",
+        "dateTime": "2026-12-10T19:30",
+        "text": "festa patronale • Santeramo in Colle • Chiesa di Sant’Erasmo, Piazza Garibaldi • Processione per le vie del centro",
+        "logo": "PATRONALE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festa%20di%20Sant%E2%80%99Erasmo&dates=20261210T193000%2F20261210T193000&details=festa%20patronale%20%E2%80%A2%20Santeramo%20in%20Colle%20%E2%80%A2%20Chiesa%20di%20Sant%E2%80%99Erasmo%2C%20Piazza%20Garibaldi%20%E2%80%A2%20Processione%20per%20le%20vie%20del%20centro&location=Chiesa%20di%20Sant%E2%80%99Erasmo%2C%20Piazza%20Garibaldi%2C%20Santeramo%20in%20Colle&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/en/santeramo-in-colle/festa-di-sant-erasmo-168825"
       },
       {
         "title": "Matera Christmas Village",
