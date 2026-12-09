@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T12:58:52.878Z",
+  "lastModifiedDate": "2026-12-09T13:05:00.174Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T10:57:28.537Z",
@@ -315,7 +315,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T12:58:52.878Z",
+    "lastModifiedDate": "2026-12-09T13:05:00.174Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -417,9 +417,9 @@
       "watchlistHash": null
     },
     "concertiExecution": {
-      "lastCompletedStep": null,
-      "lastCompletedAt": null,
-      "cycleDate": null,
+      "lastCompletedStep": "O1",
+      "lastCompletedAt": "2026-12-09T13:05:00.174Z",
+      "cycleDate": "2026-12-09",
       "watchlistHash": null
     },
     "items": [
@@ -521,6 +521,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261209T180000%2F20261209T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
+      },
+      {
+        "title": "Gospel Singers",
+        "subtitle": "Mercoledì 9 dicembre, ore 19:30",
+        "dateTime": "2026-12-09T19:30",
+        "text": "live • Bari • Chiesa San Paolo, quartiere San Paolo • Concerto di musica gospel",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gospel+Singers&dates=20261209T1930%2F20261209T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+San+Paolo%2C+quartiere+San+Paolo+%E2%80%A2+Concerto+di+musica+gospel&location=Chiesa+San+Paolo%2C+quartiere+San+Paolo%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
       },
       {
         "title": "Festa di Santa Lucia",
@@ -649,6 +658,15 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/en/santeramo-in-colle/festa-di-sant-erasmo-168825"
       },
       {
+        "title": "Gospel Singers",
+        "subtitle": "Giovedì 10 dicembre, ore 19:30",
+        "dateTime": "2026-12-10T19:30",
+        "text": "live • Bari • Chiesa San Pio X, Bari Stanic • Concerto di musica gospel",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gospel+Singers&dates=20261210T1930%2F20261210T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+San+Pio+X%2C+Bari+Stanic+%E2%80%A2+Concerto+di+musica+gospel&location=Chiesa+San+Pio+X%2C+Bari+Stanic%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
+      },
+      {
         "title": "Iconico Natale – Accensione dell’albero",
         "subtitle": "Giovedì 10 dicembre, ore 19:30",
         "dateTime": "2026-12-10T19:30",
@@ -773,6 +791,51 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Olio%20Buono&dates=20261211T190000%2F20261211T190000&details=evento%20tradizionale%20%E2%80%A2%20Acquaviva%20delle%20Fonti%20%E2%80%A2%20Azienda%20Agricola%20Maria%20Luber%20%E2%80%A2%20Degustazione%20guidata%20dell%E2%80%99olio%20a%20cura%20della%20Pro%20Loco%20Curtomartino%2C%20nel%20programma%20Natale%20in%20Citt%C3%A0&location=Azienda%20Agricola%20Maria%20Luber%2C%20Acquaviva%20delle%20Fonti&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/acquaviva-delle-fonti/olio-buono-degustazione-guidata-169863"
+      },
+      {
+        "title": "Gospel Singers",
+        "subtitle": "Venerdì 11 dicembre, ore 19:30",
+        "dateTime": "2026-12-11T19:30",
+        "text": "live • Bari • Chiesa San Cataldo • Concerto di musica gospel",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gospel+Singers&dates=20261211T1930%2F20261211T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+San+Cataldo+%E2%80%A2+Concerto+di+musica+gospel&location=Chiesa+San+Cataldo%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
+      },
+      {
+        "title": "Mirabile costellazione",
+        "subtitle": "Venerdì 11 dicembre, ore 20:00",
+        "dateTime": "2026-12-11T20:00",
+        "text": "live • Matera • Palazzo Viceconte • Concerto da camera con Mihaela Costea, Cristian Sebastian Nappi e Mihaela Gromoglasova",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mirabile+costellazione&dates=20261211T2000%2F20261211T2000&details=live+%E2%80%A2+Matera+%E2%80%A2+Palazzo+Viceconte+%E2%80%A2+Concerto+da+camera+con+Mihaela+Costea%2C+Cristian+Sebastian+Nappi+e+Mihaela+Gromoglasova&location=Palazzo+Viceconte%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sassilive.it/events/concerto-mirabile-costellazione-con-il-trio-de-la-toscanini-prospettive-music-festival-di-lams-e-associazione-rocco-dambrosio-palazzo-viceconte-matera/"
+      },
+      {
+        "title": "Appuntamento senza fine",
+        "subtitle": "Venerdì 11 dicembre, ore 21:00",
+        "dateTime": "2026-12-11T21:00",
+        "text": "live • Mola di Bari • Palazzo Pesce, Via Van Westerhout 24 • Omaggio dal vivo a Gino Paoli e Ornella Vanoni",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Appuntamento+senza+fine&dates=20261211T2100%2F20261211T2300&details=live+%E2%80%A2+Mola+di+Bari+%E2%80%A2+Palazzo+Pesce%2C+Via+Van+Westerhout+24+%E2%80%A2+Omaggio+dal+vivo+a+Gino+Paoli+e+Ornella+Vanoni&location=Palazzo+Pesce%2C+Via+Van+Westerhout+24%2C+Mola+di+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.eventiamola.it/events/2026-12-11/"
+      },
+      {
+        "title": "Radio Donna",
+        "subtitle": "Venerdì 11 dicembre, ore 21:00",
+        "dateTime": "2026-12-11T21:00",
+        "text": "live • Bari • Chorìa - Note di Puglia, Via Giulio Petroni 127/A • Musica italiana dal vivo",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Radio+Donna&dates=20261211T2100%2F20261211T2100&details=live+%E2%80%A2+Bari+%E2%80%A2+Chor%C3%ACa+-+Note+di+Puglia%2C+Via+Giulio+Petroni+127%2FA+%E2%80%A2+Musica+italiana+dal+vivo&location=Chor%C3%ACa+-+Note+di+Puglia%2C+Via+Giulio+Petroni+127%2FA%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338897.html"
+      },
+      {
+        "title": "Sherocks90s – Christmas 90 Night",
+        "subtitle": "Venerdì 11 dicembre, ore 21:00",
+        "dateTime": "2026-12-11T21:00",
+        "text": "live • Bari • Phoenix American Bar & Kitchen, Via Giulio Petroni 104 • Tributo live alle voci femminili degli anni Novanta",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sherocks90s+%E2%80%93+Christmas+90+Night&dates=20261211T2100%2F20261211T2100&details=live+%E2%80%A2+Bari+%E2%80%A2+Phoenix+American+Bar+%26+Kitchen%2C+Via+Giulio+Petroni+104+%E2%80%A2+Tributo+live+alle+voci+femminili+degli+anni+Novanta&location=Phoenix+American+Bar+%26+Kitchen%2C+Via+Giulio+Petroni+104%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/339601.html"
       },
       {
         "title": "Litfiba – Tribute Band",
@@ -982,6 +1045,60 @@
         "linkDettagliEvento": "https://www.giornaledipuglia.com/2026/12/putignano-il-natale-si-accende-il-6.html"
       },
       {
+        "title": "John & Paul – A Night with Lennon and McCartney",
+        "subtitle": "Sabato 12 dicembre, ore 19:00",
+        "dateTime": "2026-12-12T19:00",
+        "text": "live • Bari • Villaggio di Natale, Piazza Garibaldi • Musica live dedicata a John Lennon e Paul McCartney",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=John+%26+Paul+%E2%80%93+A+Night+with+Lennon+and+McCartney&dates=20261212T1900%2F20261212T1900&details=live+%E2%80%A2+Bari+%E2%80%A2+Villaggio+di+Natale%2C+Piazza+Garibaldi+%E2%80%A2+Musica+live+dedicata+a+John+Lennon+e+Paul+McCartney&location=Villaggio+di+Natale%2C+Piazza+Garibaldi%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=2"
+      },
+      {
+        "title": "Black and Blues – Concerto di Natale",
+        "subtitle": "Sabato 12 dicembre, ore 20:00",
+        "dateTime": "2026-12-12T20:00",
+        "text": "live • Bari • Chiesa di Santa Fara • Concerto natalizio dal vivo",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Black+and+Blues+%E2%80%93+Concerto+di+Natale&dates=20261212T2000%2F20261212T2130&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+di+Santa+Fara+%E2%80%A2+Concerto+natalizio+dal+vivo&location=Chiesa+di+Santa+Fara%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=12"
+      },
+      {
+        "title": "On The Radio Trio",
+        "subtitle": "Sabato 12 dicembre, ore 20:00",
+        "dateTime": "2026-12-12T20:00",
+        "text": "live • Bari • Largo Adua • Esibizione musicale dal vivo nel programma Natale a Largo Adua",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=On+The+Radio+Trio&dates=20261212T2000%2F20261212T2200&details=live+%E2%80%A2+Bari+%E2%80%A2+Largo+Adua+%E2%80%A2+Esibizione+musicale+dal+vivo+nel+programma+Natale+a+Largo+Adua&location=Largo+Adua%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=6"
+      },
+      {
+        "title": "Loveplay – Coldplay Tribute Band",
+        "subtitle": "Sabato 12 dicembre, ore 21:00",
+        "dateTime": "2026-12-12T21:00",
+        "text": "live • Bari • Fix It Culture, Viale Luigi Einaudi 60 • Tributo dal vivo ai Coldplay",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Loveplay+%E2%80%93+Coldplay+Tribute+Band&dates=20261212T2100%2F20261212T2100&details=live+%E2%80%A2+Bari+%E2%80%A2+Fix+It+Culture%2C+Viale+Luigi+Einaudi+60+%E2%80%A2+Tributo+dal+vivo+ai+Coldplay&location=Fix+It+Culture%2C+Viale+Luigi+Einaudi+60%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/339427.html"
+      },
+      {
+        "title": "Quelli del secondo piano",
+        "subtitle": "Sabato 12 dicembre, ore 21:00",
+        "dateTime": "2026-12-12T21:00",
+        "text": "live • Bari • Black Horses Pub, Via Principe Amedeo 162 • Musica italiana dal vivo",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Quelli+del+secondo+piano&dates=20261212T2100%2F20261212T2100&details=live+%E2%80%A2+Bari+%E2%80%A2+Black+Horses+Pub%2C+Via+Principe+Amedeo+162+%E2%80%A2+Musica+italiana+dal+vivo&location=Black+Horses+Pub%2C+Via+Principe+Amedeo+162%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/339738.html"
+      },
+      {
+        "title": "Early Dreams – Simple Minds Tribute",
+        "subtitle": "Sabato 12 dicembre, ore 21:30",
+        "dateTime": "2026-12-12T21:30",
+        "text": "live • Bari • La DolceVita Live, Via Giuseppe Albanese 41 • Tributo dal vivo ai Simple Minds",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Early+Dreams+%E2%80%93+Simple+Minds+Tribute&dates=20261212T2130%2F20261212T2130&details=live+%E2%80%A2+Bari+%E2%80%A2+La+DolceVita+Live%2C+Via+Giuseppe+Albanese+41+%E2%80%A2+Tributo+dal+vivo+ai+Simple+Minds&location=La+DolceVita+Live%2C+Via+Giuseppe+Albanese+41%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://howdidimissthat.com/bari/event/tributo-ai-simple-minds-2026-12-12"
+      },
+      {
         "title": "Rammstein – Tribute Band",
         "subtitle": "Sabato 12 dicembre, ore 22:00",
         "dateTime": "2026-12-12T22:00",
@@ -1097,6 +1214,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=J%C3%B2%20a%20J%C3%B2%20%E2%80%93%20Grande%20Fal%C3%B2%20di%20Santa%20Lucia&dates=20261213T093000%2F20261214T000000&details=evento%20tradizionale%20%E2%80%A2%20Corato%20%E2%80%A2%20Piazza%20Cesare%20Battisti%20%E2%80%A2%20Poesie%20e%20canti%20attorno%20al%20fal%C3%B2%20dalle%2009%3A30%2C%20stand%20enogastronomici%20e%20festa%20serale%20dalle%2019%3A30&location=Piazza%20Cesare%20Battisti%2C%20Corato&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.coratoviva.it/notizie/a-corato-torna-il-grande-falo-tradizionale-di-santa-lucia-54-edizione-j-a-j/"
+      },
+      {
+        "title": "Cérémonie",
+        "subtitle": "Domenica 13 dicembre, ore 10:00",
+        "dateTime": "2026-12-13T10:00",
+        "text": "live • Bari • Piazza Umberto I, Carbonara • Concerto dal vivo del duo Cérémonie",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=C%C3%A9r%C3%A9monie&dates=20261213T1000%2F20261213T1000&details=live+%E2%80%A2+Bari+%E2%80%A2+Piazza+Umberto+I%2C+Carbonara+%E2%80%A2+Concerto+dal+vivo+del+duo+C%C3%A9r%C3%A9monie&location=Piazza+Umberto+I%2C+Carbonara%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
       },
       {
         "title": "Luci di Natale – Mercatini",
@@ -1232,6 +1358,33 @@
         "logo": "SAGRA",
         "linkDettagliEvento": "https://www.comune.conversano.ba.it/novita/magia-e-bellezza-a-natale-conversano-dinverno-il-programma/",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=XXIV+Sagra+delle+Pettole&details=sagra+%E2%80%A2+Conversano+%E2%80%A2+Corso+Umberto+I+%E2%80%A2+Sagra+tradizionale+delle+pettole+e+mercatini+nell%27ambito+dei+festeggiamenti+civili+di+Santa+Lucia&location=Corso+Umberto+I%2C+Conversano&dates=20261213T180000%2F20261213T190000&ctz=Europe%2FRome"
+      },
+      {
+        "title": "L’Inizio – Biagio Antonacci Tribute Band",
+        "subtitle": "Domenica 13 dicembre, ore 19:00",
+        "dateTime": "2026-12-13T19:00",
+        "text": "live • Bari • Casa delle Culture, Via Barisano da Trani 15 • Cover di Stelle con tributo dal vivo a Biagio Antonacci",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=L%E2%80%99Inizio+%E2%80%93+Biagio+Antonacci+Tribute+Band&dates=20261213T1900%2F20261213T1900&details=live+%E2%80%A2+Bari+%E2%80%A2+Casa+delle+Culture%2C+Via+Barisano+da+Trani+15+%E2%80%A2+Cover+di+Stelle+con+tributo+dal+vivo+a+Biagio+Antonacci&location=Casa+delle+Culture%2C+Via+Barisano+da+Trani+15%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.eventivicino.it/evento/la-rassegna-cover-di-stelle-approda-al-teatro-della-casa-delle-culture-cover-band-l-inizio-biagio-antonacci-tribute-band-segue-cabaret-de-la-paranza-con-gli-attori-nino-marena-elvira-leone-5e7d86fd"
+      },
+      {
+        "title": "Sing Noel",
+        "subtitle": "Domenica 13 dicembre, ore 20:00",
+        "dateTime": "2026-12-13T20:00",
+        "text": "live • Molfetta • Cattedrale di Santa Maria Assunta • Concerto del Coro polifonico Luigi Capotorti",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sing+Noel&dates=20261213T2000%2F20261213T2000&details=live+%E2%80%A2+Molfetta+%E2%80%A2+Cattedrale+di+Santa+Maria+Assunta+%E2%80%A2+Concerto+del+Coro+polifonico+Luigi+Capotorti&location=Cattedrale+di+Santa+Maria+Assunta%2C+Molfetta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
+      },
+      {
+        "title": "Massimo Varini Trio",
+        "subtitle": "Domenica 13 dicembre, ore 20:30",
+        "dateTime": "2026-12-13T20:30",
+        "text": "live • Bari • MAST University, Via Edmondo De Amicis 31 • Concerto con Massimo Varini, Giuseppe Grondona e Mario Guarini",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Massimo+Varini+Trio&dates=20261213T2030%2F20261213T2030&details=live+%E2%80%A2+Bari+%E2%80%A2+MAST+University%2C+Via+Edmondo+De+Amicis+31+%E2%80%A2+Concerto+con+Massimo+Varini%2C+Giuseppe+Grondona+e+Mario+Guarini&location=MAST+University%2C+Via+Edmondo+De+Amicis+31%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.rockol.it/concerto-massimo-varini-mast-university-via-edmondo-de-amicis-31-bari-ba-13-dicembre-2026-c-norogy97wd3"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
