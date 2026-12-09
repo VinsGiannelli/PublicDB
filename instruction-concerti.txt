@@ -1,5 +1,5 @@
 ISTRUZIONI OPERATIVE — CONCERTI E MUSICA LIVE
-VERSIONE: 1.1 | 2026-12-09
+VERSIONE: 1.2 | 2026-12-09
 Queste istruzioni sono autonome. Il flusso esegue esclusivamente aggiornamenti incrementali e preserva gli eventi già pubblicati secondo le regole qui definite.
 
 OBIETTIVO
@@ -17,8 +17,9 @@ La blacklist condivisa si trova in eventi.blacklist e prevale sempre. Le watchli
 Non usare i campi dell'altro processo come input della tua watchlist.
 
 SCHEMA STATO
-L'oggetto stato del processo contiene esattamente: lastCompletedStep (D00..D14, D00-WL01..D14-WLnn, o null), lastCompletedAt (UTC ISO-8601 o null), cycleDate (YYYY-MM-DD o null, data in Europe/Rome di inizio ciclo), watchlistHash (stringa esadecimale o null). Un checkpoint nullo, nel vecchio formato o privo di una cycleDate valida avvia un nuovo ciclo da D00.
-Modifica ESCLUSIVAMENTE il tuo oggetto stato. Un campo null non segnala un'esecuzione già completata.
+L'oggetto stato del processo contiene esattamente: lastCompletedStep, lastCompletedAt, cycleDate e watchlistHash. I quattro campi a null rappresentano lo stato iniziale.
+Un checkpoint di avanzamento è utilizzabile se il codice è D00..D14 oppure Dxx-WLnn (offset 00..14 e indice batch positivo), lastCompletedAt è un timestamp ISO-8601 UTC valido e non futuro, e cycleDate è una data di calendario YYYY-MM-DD in Europe/Rome, non futura né successiva alla data locale di completamento. watchlistHash è null per una fase generale e contiene 8 cifre esadecimali per una fase mirata. Se la watchlist è cambiata ma il checkpoint è valido, applica la regola specifica dei batch.
+Se il checkpoint è assente, tutto a null, nel formato precedente o incoerente con queste regole, considera il ciclo da avviare: usa oggi in Europe/Rome come cycleDate ed esegui subito, nello stesso run, la ricerca generale D00. Prosegui con la raccolta, la validazione e la pubblicazione previste per D00. Riporta il motivo della ripartenza nel resoconto e salva il nuovo checkpoint solo quando D00 è completata, nello stesso commit dei dati. Modifica esclusivamente il checkpoint di questo flusso.
 
 CICLO DI RICERCA
 D00, D01, ..., D14 sono le fasi di ricerca GENERALE in ordine crescente, ciascuna per la sola data cycleDate + l'offset del codice in giorni di calendario. Queste fasi non effettuano il giro individuale di venue e keyword della watchlist.
