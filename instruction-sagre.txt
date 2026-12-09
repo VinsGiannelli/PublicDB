@@ -1,5 +1,5 @@
 ISTRUZIONI OPERATIVE — SAGRE, FESTE PATRONALI, MERCATINI E TRADIZIONI
-VERSIONE: 1.2 | 2026-12-09
+VERSIONE: 1.3 | 2026-12-09
 Queste istruzioni sono autonome. Il flusso esegue esclusivamente aggiornamenti incrementali e preserva gli eventi già pubblicati secondo le regole qui definite.
 
 OBIETTIVO
@@ -33,15 +33,25 @@ Suddividi stabilmente mantenendo separati i tipi quando possibile: bV=Math.ceil(
 Denomina i gruppi WL01, WL02, ... con progressivo a due cifre come minimo. Esempio: 27 venue e 5 keyword -> WL01, WL02, WL03 (9 venue ciascuno), WL04 (5 keyword); 21 venue sole -> tre gruppi da 7.
 Calcola watchlistHash come fingerprint FNV-1a a 32 bit della serializzazione JSON UTF-16 della sequenza ordinata di coppie [type,value] composta dalle tue due liste eleggibili. Algoritmo: h=2166136261 unsigned; per ogni unità charCodeAt della stringa JSON, h=Math.imul(h ^ code,16777619)>>>0; formatta h in 8 cifre esadecimali. Usa sempre lo stesso algoritmo.
 Salva il fingerprint della snapshot insieme al primo checkpoint mirato completato. Se la watchlist cambia durante le fasi mirate, ricostruisci i batch e riparti da WL01 sulla prima data del ciclo ancora valida. Se non ci sono più elementi eleggibili, riparti da D00 in un nuovo ciclo.
-Per venue: ricerca mirata per nome, comune e calendario/programmazione, con verifica della fonte primaria e fallback quando manca evidenza. Per keyword: ricerca la parola chiave e le varianti inequivocabili nel territorio. Ogni fase Dxx-WLnn copre solo i nominativi del batch WLnn e la data del codice Dxx.
-Durante WL elabora tutti gli elementi del batch, costruendo un registro interno con: elemento, tipo, query, fonte, risultato, eventuale fallback e stato verificato/incompleto. Se un elemento non può essere effettivamente cercato o richiede un fallback non eseguito, la fase è INCOMPLETA.
+Per venue: ricerca mirata per nome, comune e calendario/programmazione, privilegiando la fonte primaria, senza approfondimenti reiterati. Per keyword: ricerca la parola chiave e le varianti inequivocabili nel territorio. Ogni fase Dxx-WLnn copre solo i nominativi del batch WLnn e la data del codice Dxx.
+Durante WL elabora tutti gli elementi del batch, costruendo un registro interno con: elemento, tipo, query, fonte, risultato, eventuale fallback e stato verificato/incompleto. Se un elemento non può essere effettivamente cercato, la fase è INCOMPLETA. Una ricerca eseguita senza evidenza sufficiente è conclusa con esito nessun evento verificato.
 
 REGOLA DI AVANZAMENTO / FALLIMENTI
 Una fase è COMPLETATA solo dopo tutte le ricerche previste per quella fase, validazione del JSON, commit GitHub riuscito e rilettura di conferma. Nessun evento trovato è un esito valido SE le verifiche sono state realmente eseguite.
-Se una fonte è inaccessibile, cerca almeno un'alternativa pertinente e cambia query/fonte; non interpretare "nessun risultato" come annullamento. Se il run raggiunge un limite tecnico, effettua un commit parziale solo per gli eventi verificati della data assegnata e lascia invariato il checkpoint. Alla successiva esecuzione oraria riprova la stessa fase finché la data è valida; se è scaduta, applica la regola di salto delle date trascorse. Finché D00 non viene completata in un nuovo ciclo, ricalcola la data di inizio da oggi a ogni tentativo.
+Se una fonte è inaccessibile, usa un'alternativa pertinente se già disponibile nei risultati; altrimenti scarta il candidato e prosegui. Non interpretare "nessun risultato" come annullamento. Se il run raggiunge un limite tecnico, effettua un commit parziale solo per gli eventi verificati della data assegnata e lascia invariato il checkpoint. Alla successiva esecuzione oraria riprova la stessa fase finché la data è valida; se è scaduta, applica la regola di salto delle date trascorse. Finché D00 non viene completata in un nuovo ciclo, ricalcola la data di inizio da oggi a ogni tentativo.
 Non promettere prosecuzioni oltre il tempo consentito dall'ambiente. Ogni run termina con un report dello stato reale; la schedulazione successiva fa il retry automatico leggendo il checkpoint persistente.
 Non marcare una fase come completata se una sua venue/keyword non è stata cercata o ha ricerca non conclusa. Non bloccare gli altri flussi. Alla fine di una fase completa, scrivi checkpoint e nuovi item atomicamente nello STESSO commit. Considera avanzato il checkpoint solo dopo la rilettura di conferma.
 Ogni run riparte esclusivamente dal checkpoint più recente su GitHub, non da memoria della chat.
+
+PRIORITÀ ASSOLUTA — PUBBLICAZIONE INCREMENTALE DI SOLI EVENTI CERTI
+- Pubblica esclusivamente eventi con evidenza attendibile e specifica della data assegnata, del titolo e del luogo/città, nel rispetto di tutti i criteri esistenti. L'orario può restare ignoto secondo lo schema previsto.
+- Scarta immediatamente candidati dubbi, informazioni obbligatorie mancanti o fonti discordanti non risolte da una fonte ufficiale già disponibile. Non creare code, file pending o ulteriori ricerche dedicate al singolo candidato. Potranno riemergere nei cicli ordinari successivi.
+- Una ricerca effettivamente eseguita che restituisce solo candidati dubbi è conclusa senza eventi verificati; non impedisce il completamento della fase. Mantieni la copertura territoriale e watchlist prevista.
+- Dopo la lettura iniziale, pubblica subito eventuali rimozioni di eventi scaduti, con tutte le validazioni e il checkpoint invariato.
+- Dopo ogni gruppo di ricerche web, se sono emersi nuovi eventi certi o aggiornamenti certi, interrompi la ricerca e procedi immediatamente alla fusione sulla versione fresca, validazione programmatica, commit e rilettura. Non accumulare più di tre eventi nuovi/aggiornati per micro-batch; se necessario suddividi i risultati. Non attendere la fine della fase e non effettuare altre ricerche prima di aver pubblicato il micro-batch verificato.
+- Ogni commit intermedio conserva invariati i quattro campi del checkpoint. Riprendi la ricerca dopo la conferma del commit. Al completamento della fase pubblica il checkpoint, insieme agli eventuali ultimi dati, anche se non sono emersi eventi certi. Non effettuare commit intermedi privi di modifiche.
+- Applica a ogni commit tutte le regole di integrità, classificazione, controllo SHA e rilettura. In caso di conflitto o errore applica le regole di retry esistenti. Non dichiarare una fase completa se restano ricerche territoriali o elementi watchlist non eseguiti.
+- La pubblicazione dei dati certi ha precedenza su qualsiasi approfondimento. Non rimandarla a un ipotetico limite tecnico o alla fine del run.
 
 POLITICA INCREMENTALE E INTEGRITÀ
 1. Leggi dashboard.json su main e la relativa blob SHA. Controlla JSON, schema, liste e stato. Conserva una snapshot degli item già presenti. Non ricostruire mai da zero eventi.items.
