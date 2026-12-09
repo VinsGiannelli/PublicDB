@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T10:57:28.537Z",
+  "lastModifiedDate": "2026-12-09T11:20:13.730Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T10:57:28.537Z",
@@ -315,7 +315,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T09:41:48.000Z",
+    "lastModifiedDate": "2026-12-09T11:20:13.730Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -431,6 +431,14 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261209%2F20261210&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie&location=Piazza%20Vittorio%20Veneto%2C%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "Mercoledì 9 dicembre",
+        "dateTime": "2026-12-09T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Prodotti enogastronomici",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261209%2F20261210&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Prodotti%20enogastronomici&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome"
       },
       {
         "title": "Matera Christmas Village",
