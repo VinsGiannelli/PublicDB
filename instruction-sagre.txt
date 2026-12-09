@@ -1,5 +1,5 @@
 ISTRUZIONI OPERATIVE — SAGRE, FESTE PATRONALI, MERCATINI E TRADIZIONI
-VERSIONE: 1.4 | 2026-12-09
+VERSIONE: 1.5 | 2026-12-09
 Queste istruzioni sono autonome. Il flusso esegue esclusivamente aggiornamenti incrementali e preserva gli eventi già pubblicati secondo le regole qui definite.
 
 OBIETTIVO
@@ -19,7 +19,7 @@ Non usare i campi dell'altro processo come input della tua watchlist.
 SCHEMA STATO
 L'oggetto stato del processo contiene esattamente: lastCompletedStep, lastCompletedAt, cycleDate e watchlistHash. I quattro campi a null rappresentano lo stato iniziale.
 Un checkpoint di avanzamento è utilizzabile se il codice è O1, O2, O3 oppure O1-WLnn, O2-WLnn, O3-WLnn (indice batch positivo), lastCompletedAt è un timestamp ISO-8601 UTC valido e non futuro, e cycleDate è una data di calendario YYYY-MM-DD in Europe/Rome, non futura né successiva alla data locale di completamento. watchlistHash è null per una fase generale e contiene 8 cifre esadecimali per una fase mirata. Se la watchlist è cambiata ma il checkpoint è valido, applica la regola specifica dei batch.
-Se il checkpoint è assente, tutto a null, nel formato giornaliero precedente (O1..D14 o Dxx-WLnn) o in un altro formato non riconosciuto o incoerente con queste regole, considera il ciclo da avviare: usa oggi in Europe/Rome come cycleDate ed esegui subito, nello stesso run, la ricerca generale O1. Prosegui con la raccolta, la validazione e la pubblicazione previste per O1. Riporta il motivo della ripartenza nel resoconto e salva il nuovo checkpoint solo quando O1 è completata, nello stesso commit dei dati. Modifica esclusivamente il checkpoint di questo flusso.
+Se il checkpoint è assente, nullo o non rispetta le regole sopra, usa oggi in Europe/Rome come cycleDate ed esegui O1 subito, nello stesso run. Salva il nuovo checkpoint insieme ai dati solo quando O1 è completata.
 
 CICLO DI RICERCA
 Fasi di ricerca GENERALE (offset in giorni di calendario da cycleDate, estremi inclusi):
