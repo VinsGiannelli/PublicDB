@@ -423,9 +423,9 @@
       "Ennio Morricone"
     ],
     "sagreExecution": {
-      "lastCompletedStep": "O3",
-      "lastCompletedAt": "2026-11-24T01:40:23.870Z",
-      "cycleDate": "2026-11-23",
+      "lastCompletedStep": null,
+      "lastCompletedAt": null,
+      "cycleDate": null,
       "watchlistHash": null
     },
     "concertiExecution": {
