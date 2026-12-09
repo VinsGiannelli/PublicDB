@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T08:41:04.000Z",
+  "lastModifiedDate": "2026-12-09T09:41:48.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T08:41:04.000Z",
+    "lastModifiedDate": "2026-12-09T09:41:48.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -472,6 +472,15 @@
         "linkDettagliEvento": "https://www.midnightpublive.com/event/litfiba-tribute-band/"
       },
       {
+        "title": "Mercatino del fai da te e hobbismo artistico",
+        "subtitle": "Sabato 12 dicembre, ore 08:00",
+        "dateTime": "2026-12-12T08:00",
+        "text": "mercatino • Monopoli • Piazza Vittorio Emanuele • Artigianato, antiquariato, collezionismo e vintage",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20del%20fai%20da%20te%20e%20hobbismo%20artistico&dates=20261212T080000%2F20261213T000000&details=mercatino%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20%E2%80%A2%20Artigianato%2C%20antiquariato%2C%20collezionismo%20e%20vintage&location=Piazza%20Vittorio%20Emanuele%2C%20Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/monopoli/mercatino-del-fai-da-te-e-hobbismo-artistico-184851"
+      },
+      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Sabato 12 dicembre, ore 10:00",
         "dateTime": "2026-12-12T10:00",
@@ -488,6 +497,24 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rammstein%20%E2%80%93%20Tribute%20Band&dates=20261212T220000%2F20261212T220000&details=live%20%E2%80%A2%20Matera%20%E2%80%A2%20Midnight%20Pub%20Live%2C%20Via%20dell%E2%80%99Agricoltura%20%E2%80%A2%20Tributo%20dal%20vivo%20ai%20Rammstein&location=Midnight%20Pub%20Live%2C%20Via%20dell%E2%80%99Agricoltura%2C%20Matera&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.midnightpublive.com/event/rammstein-tribute-band/"
+      },
+      {
+        "title": "Mercatini d’Inverno",
+        "subtitle": "Domenica 13 dicembre, ore 08:00",
+        "dateTime": "2026-12-13T08:00",
+        "text": "mercatino • Trani • Piazza della Repubblica • Mercatini di Puglia Antiqua",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20d%E2%80%99Inverno&dates=20261213T080000%2F20261213T210000&details=mercatino%20%E2%80%A2%20Trani%20%E2%80%A2%20Piazza%20della%20Repubblica%20%E2%80%A2%20Mercatini%20di%20Puglia%20Antiqua&location=Piazza%20della%20Repubblica%2C%20Trani&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.trani.bt.it/it/news/natale-a-trani-2026-dal-4-dicembre-al-6-gennaio-tanti-appuntamenti-in-citta"
+      },
+      {
+        "title": "Mercatino del fai da te e hobbismo artistico",
+        "subtitle": "Domenica 13 dicembre, ore 08:00",
+        "dateTime": "2026-12-13T08:00",
+        "text": "mercatino • Monopoli • Piazza Vittorio Emanuele • Artigianato, antiquariato, collezionismo e vintage",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20del%20fai%20da%20te%20e%20hobbismo%20artistico&dates=20261213T080000%2F20261214T000000&details=mercatino%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20%E2%80%A2%20Artigianato%2C%20antiquariato%2C%20collezionismo%20e%20vintage&location=Piazza%20Vittorio%20Emanuele%2C%20Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/monopoli/mercatino-del-fai-da-te-e-hobbismo-artistico-184851"
       },
       {
         "title": "Luci di Natale – Mercatini",
