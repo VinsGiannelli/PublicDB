@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T13:28:28.577Z",
+  "lastModifiedDate": "2026-12-09T17:06:01.247Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T10:57:28.537Z",
@@ -270,7 +270,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T13:25:38.141Z",
+    "lastModifiedDate": "2026-12-09T17:06:01.247Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -367,8 +367,8 @@
       "Coro"
     ],
     "sagreExecution": {
-      "lastCompletedStep": "O1",
-      "lastCompletedAt": "2026-12-09T12:58:52.878Z",
+      "lastCompletedStep": "O2",
+      "lastCompletedAt": "2026-12-09T17:06:01.247Z",
       "cycleDate": "2026-12-09",
       "watchlistHash": null
     },
@@ -1379,6 +1379,15 @@
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
       },
       {
+        "title": "Festa di Santa Lucia",
+        "subtitle": "Lunedì 14 dicembre, ore 09:00",
+        "dateTime": "2026-12-14T09:00",
+        "text": "evento tradizionale • Cassano delle Murge • Chiesetta di Santa Lucia • Apertura della chiesetta, celebrazioni e bancarelle; messe alle 10:30 e alle 15:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festa%20di%20Santa%20Lucia&dates=20261214T090000%2F20261214T090000&details=evento%20tradizionale%20%E2%80%A2%20Cassano%20delle%20Murge%20%E2%80%A2%20Chiesetta%20di%20Santa%20Lucia%20%E2%80%A2%20Apertura%20della%20chiesetta%2C%20celebrazioni%20e%20bancarelle%3B%20messe%20alle%2010%3A30%20e%20alle%2015%3A30&location=Chiesetta%20di%20Santa%20Lucia%2C%20Cassano%20delle%20Murge&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/cassano-delle-murge/festa-di-santa-lucia-fede-e-tradizioni-196536"
+      },
+      {
         "title": "Matera Christmas Village",
         "subtitle": "Lunedì 14 dicembre, ore 10:00",
         "dateTime": "2026-12-14T10:00",
@@ -1451,6 +1460,15 @@
         "linkDettagliEvento": "https://madonnellarepublic.com/2026/12/06/mercatini-natale-bari-madonnella/"
       },
       {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Lunedì 14 dicembre, ore 18:00",
+        "dateTime": "2026-12-14T18:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio con produzioni locali; dalle 18:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261214T180000%2F20261214T180000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20con%20produzioni%20locali%3B%20dalle%2018%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
+      },
+      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Martedì 15 dicembre",
         "dateTime": "2026-12-15T00:00",
@@ -1485,6 +1503,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261215T090000%2F20261215T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
+      },
+      {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Martedì 15 dicembre, ore 09:00",
+        "dateTime": "2026-12-15T09:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio con produzioni locali; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261215T090000%2F20261215T090000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20con%20produzioni%20locali%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
       },
       {
         "title": "Matera Christmas Village",
@@ -1595,6 +1622,15 @@
         "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
+        "title": "Festa della Madonna della Madia",
+        "subtitle": "Mercoledì 16 dicembre, ore 05:00",
+        "dateTime": "2026-12-16T05:00",
+        "text": "festa patronale • Monopoli • Cala Batteria e centro storico • Tradizionale approdo dell’icona alle 05:00 e processione verso la Basilica Cattedrale alle 05:45",
+        "logo": "PATRONALE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festa%20della%20Madonna%20della%20Madia&dates=20261216T050000%2F20261216T050000&details=festa%20patronale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Cala%20Batteria%20e%20centro%20storico%20%E2%80%A2%20Tradizionale%20approdo%20dell%E2%80%99icona%20alle%2005%3A00%20e%20processione%20verso%20la%20Basilica%20Cattedrale%20alle%2005%3A45&location=Cala%20Batteria%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.monopolitimes.com/2026/11/25/monopoli-festa-madonna-della-madia-2026-programma-storia-1117/"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "Mercoledì 16 dicembre, ore 09:00",
         "dateTime": "2026-12-16T09:00",
@@ -1602,6 +1638,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261216T090000%2F20261216T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
+      },
+      {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Mercoledì 16 dicembre, ore 09:00",
+        "dateTime": "2026-12-16T09:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio con produzioni locali; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261216T090000%2F20261216T090000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20con%20produzioni%20locali%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
       },
       {
         "title": "Matera Christmas Village",
@@ -1656,6 +1701,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261216T180000%2F20261216T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
+      },
+      {
+        "title": "Presepiando Monopoli",
+        "subtitle": "Mercoledì 16 dicembre, ore 18:00",
+        "dateTime": "2026-12-16T18:00",
+        "text": "evento tradizionale • Monopoli • Chiese e luoghi storici del centro • Percorso diffuso di dodici presepi; apertura dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepiando%20Monopoli&dates=20261216T180000%2F20261216T180000&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Chiese%20e%20luoghi%20storici%20del%20centro%20%E2%80%A2%20Percorso%20diffuso%20di%20dodici%20presepi%3B%20apertura%20dalle%2018%3A00%20alle%2022%3A00&location=Chiese%20e%20luoghi%20storici%20del%20centro%2C%20Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Natale-a-Monopoli-tra-tradizione-cultura-e-spettacolo"
       },
       {
         "title": "Street Band con Assurd Batukada",
@@ -1737,6 +1791,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261217T090000%2F20261217T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
+      },
+      {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Giovedì 17 dicembre, ore 09:00",
+        "dateTime": "2026-12-17T09:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio con produzioni locali; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261217T090000%2F20261217T090000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20con%20produzioni%20locali%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
       },
       {
         "title": "Matera Christmas Village",
@@ -1874,6 +1937,15 @@
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
       },
       {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Venerdì 18 dicembre, ore 09:00",
+        "dateTime": "2026-12-18T09:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio con produzioni locali; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261218T090000%2F20261218T090000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20con%20produzioni%20locali%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
+      },
+      {
         "title": "Matera Christmas Village",
         "subtitle": "Venerdì 18 dicembre, ore 10:00",
         "dateTime": "2026-12-18T10:00",
@@ -1944,6 +2016,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Basso+di+Natale&dates=20261218T1800%2F20261218T1800&details=live+%E2%80%A2+Bari+%E2%80%A2+piazzale+antistante+la+Chiesa+San+Pasquale+%E2%80%A2+Trio+con+flauto%2C+vibrafono+e+contrabbasso&location=Chiesa+San+Pasquale%2C+Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
+      },
+      {
+        "title": "Presepiando Monopoli",
+        "subtitle": "Venerdì 18 dicembre, ore 18:00",
+        "dateTime": "2026-12-18T18:00",
+        "text": "evento tradizionale • Monopoli • Chiese e luoghi storici del centro • Percorso diffuso di dodici presepi; apertura dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepiando%20Monopoli&dates=20261218T180000%2F20261218T180000&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Chiese%20e%20luoghi%20storici%20del%20centro%20%E2%80%A2%20Percorso%20diffuso%20di%20dodici%20presepi%3B%20apertura%20dalle%2018%3A00%20alle%2022%3A00&location=Chiese%20e%20luoghi%20storici%20del%20centro%2C%20Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Natale-a-Monopoli-tra-tradizione-cultura-e-spettacolo"
       },
       {
         "title": "88TRIB3 – Max Pezzali e 883 Tribute",
