@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T13:05:00.174Z",
+  "lastModifiedDate": "2026-12-09T13:25:38.141Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T10:57:28.537Z",
@@ -315,7 +315,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T13:05:00.174Z",
+    "lastModifiedDate": "2026-12-09T13:25:38.141Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -417,8 +417,8 @@
       "watchlistHash": null
     },
     "concertiExecution": {
-      "lastCompletedStep": "O1",
-      "lastCompletedAt": "2026-12-09T13:05:00.174Z",
+      "lastCompletedStep": "O2",
+      "lastCompletedAt": "2026-12-09T13:25:38.141Z",
       "cycleDate": "2026-12-09",
       "watchlistHash": null
     },
@@ -1468,6 +1468,15 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
+        "title": "Christmas Street Artist",
+        "subtitle": "lunedì 14 dicembre • 17:30",
+        "dateTime": "2026-12-14T17:30",
+        "text": "live • Bari • itinerante da Via Pavoncelli a Corso Benedetto Croce • Musicisti e giocolieri",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas+Street+Artist&dates=20261214T1730%2F20261214T1730&details=live+%E2%80%A2+Bari+%E2%80%A2+itinerante+da+Via+Pavoncelli+a+Corso+Benedetto+Croce+%E2%80%A2+Musicisti+e+giocolieri&location=Via+Pavoncelli%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
+      },
+      {
         "title": "I Presepi del Chiostro",
         "subtitle": "Lunedì 14 dicembre, ore 18:00",
         "dateTime": "2026-12-14T18:00",
@@ -1475,6 +1484,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261214T180000%2F20261214T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
+      },
+      {
+        "title": "Coro Amedeo d’Aosta",
+        "subtitle": "lunedì 14 dicembre • 18:00",
+        "dateTime": "2026-12-14T18:00",
+        "text": "live • Bari • Chiesa di San Giuseppe • Concerto corale natalizio",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Coro+Amedeo+d%E2%80%99Aosta&dates=20261214T1800%2F20261214T1800&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+di+San+Giuseppe+%E2%80%A2+Concerto+corale+natalizio&location=Chiesa+di+San+Giuseppe%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://madonnellarepublic.com/2026/12/06/mercatini-natale-bari-madonnella/"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
@@ -1558,6 +1576,15 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
+        "title": "Christmas Street Artist",
+        "subtitle": "martedì 15 dicembre • 17:30",
+        "dateTime": "2026-12-15T17:30",
+        "text": "live • Bari • itinerante tra Via Salandra e Viale Orazio Flacco • Musicisti e giocolieri",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas+Street+Artist&dates=20261215T1730%2F20261215T1730&details=live+%E2%80%A2+Bari+%E2%80%A2+itinerante+tra+Via+Salandra+e+Viale+Orazio+Flacco+%E2%80%A2+Musicisti+e+giocolieri&location=Via+Salandra%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
+      },
+      {
         "title": "I Presepi del Chiostro",
         "subtitle": "Martedì 15 dicembre, ore 18:00",
         "dateTime": "2026-12-15T18:00",
@@ -1565,6 +1592,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261215T180000%2F20261215T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
+      },
+      {
+        "title": "The Sound of Christmas",
+        "subtitle": "martedì 15 dicembre • 20:00",
+        "dateTime": "2026-12-15T20:00",
+        "text": "live • Monopoli • Spazio Origine • Concerto gospel del Wanted Chorus diretto da Vincenzo Schettini",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Sound+of+Christmas&dates=20261215T2000%2F20261215T2000&details=live+%E2%80%A2+Monopoli+%E2%80%A2+Spazio+Origine+%E2%80%A2+Concerto+gospel+del+Wanted+Chorus+diretto+da+Vincenzo+Schettini&location=Spazio+Origine%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
+      },
+      {
+        "title": "Singing Christmas",
+        "subtitle": "martedì 15 dicembre • 20:30",
+        "dateTime": "2026-12-15T20:30",
+        "text": "live • Bisceglie • Politeama Italia • Concerto dei canti di Natale dell’associazione Fagipamafra",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Singing+Christmas&dates=20261215T2030%2F20261215T2030&details=live+%E2%80%A2+Bisceglie+%E2%80%A2+Politeama+Italia+%E2%80%A2+Concerto+dei+canti+di+Natale+dell%E2%80%99associazione+Fagipamafra&location=Politeama+Italia%2C+Bisceglie&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://andiamoinpuglia.it/eventi/singing-christmas-i-canti-di-natale-bisceglie-2026/"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
@@ -1657,6 +1702,51 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
+        "title": "Street Band con Assurd Batukada",
+        "subtitle": "mercoledì 16 dicembre • 19:00",
+        "dateTime": "2026-12-16T19:00",
+        "text": "live • Bari • itinerante da Viale della Repubblica a Parco De Bellis • Street band di percussioni con animazione",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Street+Band+con+Assurd+Batukada&dates=20261216T1900%2F20261216T1900&details=live+%E2%80%A2+Bari+%E2%80%A2+itinerante+da+Viale+della+Repubblica+a+Parco+De+Bellis+%E2%80%A2+Street+band+di+percussioni+con+animazione&location=Viale+della+Repubblica%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
+      },
+      {
+        "title": "Gospel Singers",
+        "subtitle": "mercoledì 16 dicembre • 19:30",
+        "dateTime": "2026-12-16T19:30",
+        "text": "live • Bari • Chiesa Santa Famiglia, Villaggio dei Lavoratori • Concerto di musica gospel",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gospel+Singers&dates=20261216T1930%2F20261216T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+Santa+Famiglia%2C+Villaggio+dei+Lavoratori+%E2%80%A2+Concerto+di+musica+gospel&location=Chiesa+Santa+Famiglia%2C+Villaggio+dei+Lavoratori%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
+      },
+      {
+        "title": "Lord Byron Has Got Talent",
+        "subtitle": "mercoledì 16 dicembre • 20:00",
+        "dateTime": "2026-12-16T20:00",
+        "text": "live • Bari • AncheCinema, Corso Italia 112 • Esibizioni dal vivo di rapper, cantanti e musicisti",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lord+Byron+Has+Got+Talent&dates=20261216T2000%2F20261216T2000&details=live+%E2%80%A2+Bari+%E2%80%A2+AncheCinema%2C+Corso+Italia+112+%E2%80%A2+Esibizioni+dal+vivo+di+rapper%2C+cantanti+e+musicisti&location=AncheCinema%2C+Corso+Italia+112%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.lordbyroncollege.sbs/"
+      },
+      {
+        "title": "The Sound of Christmas",
+        "subtitle": "mercoledì 16 dicembre • 20:00",
+        "dateTime": "2026-12-16T20:00",
+        "text": "live • Valenzano • Largo Plebiscito • Concerto gospel del Wanted Chorus diretto da Vincenzo Schettini",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Sound+of+Christmas&dates=20261216T2000%2F20261216T2000&details=live+%E2%80%A2+Valenzano+%E2%80%A2+Largo+Plebiscito+%E2%80%A2+Concerto+gospel+del+Wanted+Chorus+diretto+da+Vincenzo+Schettini&location=Largo+Plebiscito%2C+Valenzano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
+      },
+      {
+        "title": "American Christmas Gospel",
+        "subtitle": "mercoledì 16 dicembre • 21:00",
+        "dateTime": "2026-12-16T21:00",
+        "text": "live • Matera • Auditorium Gervasio • The Women of God, coro e band, con Orchestra ICO della Magna Grecia",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=American+Christmas+Gospel&dates=20261216T2100%2F20261216T2100&details=live+%E2%80%A2+Matera+%E2%80%A2+Auditorium+Gervasio+%E2%80%A2+The+Women+of+God%2C+coro+e+band%2C+con+Orchestra+ICO+della+Magna+Grecia&location=Auditorium+Gervasio%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.orchestramagnagrecia.info/event/american-christmas-gospel/"
+      },
+      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Giovedì 17 dicembre",
         "dateTime": "2026-12-17T00:00",
@@ -1745,6 +1835,51 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261217T180000%2F20261217T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
+      },
+      {
+        "title": "Candle Harmony",
+        "subtitle": "giovedì 17 dicembre • 18:00",
+        "dateTime": "2026-12-17T18:00",
+        "text": "live • Putignano • Piazza Teatro • Quartetto d’archi a lume di candela; replica alle 20:45",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Candle+Harmony&dates=20261217T1800%2F20261217T1800&details=live+%E2%80%A2+Putignano+%E2%80%A2+Piazza+Teatro+%E2%80%A2+Quartetto+d%E2%80%99archi+a+lume+di+candela%3B+replica+alle+20%3A45&location=Piazza+Teatro%2C+Putignano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.putignano.ba.it/anteprima/novita_3430.html"
+      },
+      {
+        "title": "Gospel Singers",
+        "subtitle": "giovedì 17 dicembre • 19:30",
+        "dateTime": "2026-12-17T19:30",
+        "text": "live • Bari • Chiesa Sant’Enrico, Villaggio Trieste • Concerto di musica gospel",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gospel+Singers&dates=20261217T1930%2F20261217T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+Sant%E2%80%99Enrico%2C+Villaggio+Trieste+%E2%80%A2+Concerto+di+musica+gospel&location=Chiesa+Sant%E2%80%99Enrico%2C+Villaggio+Trieste%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
+      },
+      {
+        "title": "Sounds Cool Choir",
+        "subtitle": "giovedì 17 dicembre • 20:00",
+        "dateTime": "2026-12-17T20:00",
+        "text": "live • Bari • Caffè d’Arte • Concerto corale diretto da Fabio Antonio Calabrese",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sounds+Cool+Choir&dates=20261217T2000%2F20261217T2000&details=live+%E2%80%A2+Bari+%E2%80%A2+Caff%C3%A8+d%E2%80%99Arte+%E2%80%A2+Concerto+corale+diretto+da+Fabio+Antonio+Calabrese&location=Caff%C3%A8+d%E2%80%99Arte%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
+      },
+      {
+        "title": "Sing Noel",
+        "subtitle": "giovedì 17 dicembre • 20:00",
+        "dateTime": "2026-12-17T20:00",
+        "text": "live • Molfetta • Parrocchia di San Pio X • Concerto del Coro polifonico Luigi Capotorti",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sing+Noel&dates=20261217T2000%2F20261217T2000&details=live+%E2%80%A2+Molfetta+%E2%80%A2+Parrocchia+di+San+Pio+X+%E2%80%A2+Concerto+del+Coro+polifonico+Luigi+Capotorti&location=Parrocchia+di+San+Pio+X%2C+Molfetta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
+      },
+      {
+        "title": "American Christmas Gospel",
+        "subtitle": "giovedì 17 dicembre • 21:00",
+        "dateTime": "2026-12-17T21:00",
+        "text": "live • Bisceglie • Teatro Garibaldi • The Women of God, coro e band, con Orchestra ICO della Magna Grecia",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=American+Christmas+Gospel&dates=20261217T2100%2F20261217T2100&details=live+%E2%80%A2+Bisceglie+%E2%80%A2+Teatro+Garibaldi+%E2%80%A2+The+Women+of+God%2C+coro+e+band%2C+con+Orchestra+ICO+della+Magna+Grecia&location=Teatro+Garibaldi%2C+Piazza+Regina+Margherita%2C+Bisceglie&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.orchestramagnagrecia.info/event/american-christmas-gospel-2/"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
@@ -1844,6 +1979,69 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261218T180000%2F20261218T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
+      },
+      {
+        "title": "Basso di Natale",
+        "subtitle": "venerdì 18 dicembre • 18:00",
+        "dateTime": "2026-12-18T18:00",
+        "text": "live • Bari • piazzale antistante la Chiesa San Pasquale • Trio con flauto, vibrafono e contrabbasso",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Basso+di+Natale&dates=20261218T1800%2F20261218T1800&details=live+%E2%80%A2+Bari+%E2%80%A2+piazzale+antistante+la+Chiesa+San+Pasquale+%E2%80%A2+Trio+con+flauto%2C+vibrafono+e+contrabbasso&location=Chiesa+San+Pasquale%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
+      },
+      {
+        "title": "88TRIB3 – Max Pezzali e 883 Tribute",
+        "subtitle": "venerdì 18 dicembre • 19:30",
+        "dateTime": "2026-12-18T19:30",
+        "text": "live • Bari • Arte - Sapori, Via Fratelli Rosselli 26 • Tributo dal vivo a Max Pezzali e agli 883",
+        "logo": "883",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=88TRIB3+%E2%80%93+Max+Pezzali+e+883+Tribute&dates=20261218T1930%2F20261218T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Arte+-+Sapori%2C+Via+Fratelli+Rosselli+26+%E2%80%A2+Tributo+dal+vivo+a+Max+Pezzali+e+agli+883&location=Arte+-+Sapori%2C+Via+Fratelli+Rosselli+26%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://anyplans.in/bari/max-pezzali-883-tribute-band-da-arte-sapori-pizza-talenti-an/"
+      },
+      {
+        "title": "Ecce venit Dominus",
+        "subtitle": "venerdì 18 dicembre • 20:00",
+        "dateTime": "2026-12-18T20:00",
+        "text": "live • Gioia del Colle • Chiesa di Santa Maria Maggiore • Concerto del coro In Cordis Jubilo diretto da Ilaria Fico",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ecce+venit+Dominus&dates=20261218T2000%2F20261218T2000&details=live+%E2%80%A2+Gioia+del+Colle+%E2%80%A2+Chiesa+di+Santa+Maria+Maggiore+%E2%80%A2+Concerto+del+coro+In+Cordis+Jubilo+diretto+da+Ilaria+Fico&location=Chiesa+di+Santa+Maria+Maggiore%2C+Gioia+del+Colle&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
+      },
+      {
+        "title": "Wanted Chorus – The Sound of Christmas",
+        "subtitle": "venerdì 18 dicembre • 21:00",
+        "dateTime": "2026-12-18T21:00",
+        "text": "live • Bari • Nuovo Teatro Abeliano, Via Padre Massimiliano Kolbe 3 • Concerto gospel diretto da Vincenzo Schettini",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wanted+Chorus+%E2%80%93+The+Sound+of+Christmas&dates=20261218T2100%2F20261218T2100&details=live+%E2%80%A2+Bari+%E2%80%A2+Nuovo+Teatro+Abeliano%2C+Via+Padre+Massimiliano+Kolbe+3+%E2%80%A2+Concerto+gospel+diretto+da+Vincenzo+Schettini&location=Nuovo+Teatro+Abeliano%2C+Via+Padre+Massimiliano+Kolbe+3%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://visitabari.com/eventi/concerto-gospel-del-wanted-chorus-al-nuovo-teatro-abeliano/"
+      },
+      {
+        "title": "Cedric Shannon Rives & The Unlimited Praise",
+        "subtitle": "venerdì 18 dicembre • 21:00",
+        "dateTime": "2026-12-18T21:00",
+        "text": "live • Molfetta • Cattedrale di Santa Maria Assunta, Corso Dante Alighieri 7 • Concerto gospel",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cedric+Shannon+Rives+%26+The+Unlimited+Praise&dates=20261218T2100%2F20261218T2100&details=live+%E2%80%A2+Molfetta+%E2%80%A2+Cattedrale+di+Santa+Maria+Assunta%2C+Corso+Dante+Alighieri+7+%E2%80%A2+Concerto+gospel&location=Cattedrale+di+Santa+Maria+Assunta%2C+Corso+Dante+Alighieri+7%2C+Molfetta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.cittando.com/it/italia/puglia/bari/cose-da-fare-a-molfetta/cedric-shannon-rives-the-unlimited-praise-gospel-singers-molfetta-biglietti"
+      },
+      {
+        "title": "Stars 2.0 – Simply Red Tribute",
+        "subtitle": "venerdì 18 dicembre • 21:30",
+        "dateTime": "2026-12-18T21:30",
+        "text": "live • Bari • Chorìa - Note di Puglia • Tributo dal vivo ai Simply Red",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Stars+2.0+%E2%80%93+Simply+Red+Tribute&dates=20261218T2130%2F20261218T2130&details=live+%E2%80%A2+Bari+%E2%80%A2+Chor%C3%ACa+-+Note+di+Puglia+%E2%80%A2+Tributo+dal+vivo+ai+Simply+Red&location=Chor%C3%ACa+-+Note+di+Puglia%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://anyplans.in/bari/gran-concerto-simply-red-tributo-by-stars-2-0-at-choria-bari/"
+      },
+      {
+        "title": "Rock 80’s",
+        "subtitle": "venerdì 18 dicembre • 22:00",
+        "dateTime": "2026-12-18T22:00",
+        "text": "live • Matera • Midnight Pub Live, Via dell’Agricoltura • Musica rock anni Ottanta dal vivo",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rock+80%E2%80%99s&dates=20261218T2200%2F20261218T2200&details=live+%E2%80%A2+Matera+%E2%80%A2+Midnight+Pub+Live%2C+Via+dell%E2%80%99Agricoltura+%E2%80%A2+Musica+rock+anni+Ottanta+dal+vivo&location=Midnight+Pub+Live%2C+Via+dell%E2%80%99Agricoltura%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.midnightpublive.com/event/rock-80s/"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
