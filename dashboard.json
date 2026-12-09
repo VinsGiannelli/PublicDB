@@ -417,10 +417,10 @@
       "watchlistHash": null
     },
     "concertiExecution": {
-      "lastCompletedStep": "WL04",
-      "lastCompletedAt": "2026-11-23T22:13:47.000Z",
-      "cycleDate": "2026-11-23",
-      "watchlistHash": "e78da8d7"
+      "lastCompletedStep": null,
+      "lastCompletedAt": null,
+      "cycleDate": null,
+      "watchlistHash": null
     },
     "items": [
       {
