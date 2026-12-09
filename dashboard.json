@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T11:20:13.730Z",
+  "lastModifiedDate": "2026-12-09T11:38:44.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T10:57:28.537Z",
@@ -315,7 +315,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T11:20:13.730Z",
+    "lastModifiedDate": "2026-12-09T11:38:44.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -439,6 +439,15 @@
         "text": "mercatino • Alberobello • Piazza del Popolo • Prodotti enogastronomici",
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261209%2F20261210&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Prodotti%20enogastronomici&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Luci di Natale – Mercatini",
+        "subtitle": "Mercoledì 9 dicembre, ore 16:00",
+        "dateTime": "2026-12-09T16:00",
+        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Mercatini natalizi, dalle 16:00 alle 22:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%2C%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&dates=20261209T160000%2F20261209T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://giraitalia.com/fiera/puglia/luci-natale-locorotondo-mercatini-avventure-pinocchio-17"
       },
       {
         "title": "Matera Christmas Village",
