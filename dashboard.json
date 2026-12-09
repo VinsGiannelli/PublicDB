@@ -1,20 +1,20 @@
 {
-  "lastModifiedDate": "2026-12-09T09:41:48.000Z",
+  "lastModifiedDate": "2026-12-09T10:57:28.537Z",
   "timezone": "Europe/Rome",
   "games": {
-    "lastModifiedDate": "2026-11-24T21:26:02.000Z",
+    "lastModifiedDate": "2026-12-09T10:57:28.537Z",
     "items": [
       {
-        "title": "Ad Infinitum",
-        "subtitle": "Epic Games Store",
-        "text": "Horror psicologico in prima persona tra trincee della Grande Guerra e incubi surreali, con esplorazione, rompicapi e creature legate ai traumi di un soldato. Riscattabile con Amazon Prime tramite Epic Games Store fino al 25 novembre 2026.",
-        "createdDate": "2026-10-22",
+        "title": "Adventure Time: Pirates of the Enchiridion",
+        "subtitle": "Amazon Luna Standard",
+        "text": "Avventura di ruolo con Finn e Jake nella Terra di Ooo sommersa, tra navigazione, indagini, esplorazione dei regni e combattimenti tattici contro pirati e altri nemici. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-03",
         "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1234430/header.jpg",
-        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
-        "steamRating": "75%",
-        "steamPrice": "19,99€",
-        "steamUrl": "https://store.steampowered.com/app/1234430/"
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728240/header.jpg",
+        "link": "https://luna.amazon.com/",
+        "steamRating": "91%",
+        "steamPrice": null,
+        "steamUrl": "https://store.steampowered.com/app/728240/"
       },
       {
         "title": "Arcadia Fallen",
@@ -29,6 +29,30 @@
         "steamUrl": "https://store.steampowered.com/app/1174640/"
       },
       {
+        "title": "Azul",
+        "subtitle": "Amazon Luna Standard",
+        "text": "Gioco strategico da tavolo digitale in cui selezioni tessere colorate, componi mosaici decorativi e ottimizzi il punteggio completando combinazioni senza accumulare materiali inutilizzati. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-03",
+        "giveaway": false,
+        "imageUrl": "https://placehold.co/460x215?text=Azul",
+        "link": "https://luna.amazon.com/",
+        "steamRating": null,
+        "steamPrice": null,
+        "steamUrl": null
+      },
+      {
+        "title": "Bloodshed",
+        "subtitle": "Epic Games Store",
+        "text": "Sparatutto roguelite in prima persona con grafica rétro, orde di nemici non morti, potenziamenti progressivi e combattimenti frenetici contro una setta intenzionata a scatenare l'apocalisse. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "createdDate": "2026-12-03",
+        "giveaway": false,
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2747550/header.jpg",
+        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
+        "steamRating": "84%",
+        "steamPrice": null,
+        "steamUrl": "https://store.steampowered.com/app/2747550/"
+      },
+      {
         "title": "Caravan SandWitch",
         "subtitle": "Amazon Games App",
         "text": "Avventura esplorativa fantascientifica su un pianeta desertico: guida un furgone, attraversa insediamenti e rovine, aiuta gli abitanti e cerca una persona scomparsa. Riscattabile con Amazon Prime tramite Amazon Games App fino al 16 dicembre 2026.",
@@ -41,9 +65,21 @@
         "steamUrl": "https://store.steampowered.com/app/1582650/"
       },
       {
+        "title": "CATAN",
+        "subtitle": "Amazon Luna Standard",
+        "text": "Adattamento digitale del gioco da tavolo strategico, in cui raccogli e scambi risorse, costruisci strade e insediamenti e competi con amici o avversari controllati dal computer. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-03",
+        "giveaway": false,
+        "imageUrl": "https://placehold.co/460x215?text=CATAN",
+        "link": "https://luna.amazon.com/",
+        "steamRating": null,
+        "steamPrice": null,
+        "steamUrl": null
+      },
+      {
         "title": "CLeM",
         "subtitle": "Epic Games Store",
-        "text": "Avventura narrativa enigmistica dalle atmosfere inquietanti: esplora una casa misteriosa, interpreta appunti alchemici e risolvi rompicapi per scoprire il significato di una voce. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "text": "Avventura narrativa enigmistica dalle atmosfere inquietanti: esplora una casa misteriosa, interpreta appunti alchemici e risolvi rompicapi per scoprire il significato di una voce. Riscattabile con Amazon Prime tramite Epic Games Store fino al 23 dicembre 2026.",
         "createdDate": "2026-11-19",
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1861440/header.jpg",
@@ -53,45 +89,21 @@
         "steamUrl": "https://store.steampowered.com/app/1861440/"
       },
       {
-        "title": "Contractor: The Clean Up Part II",
-        "subtitle": "Epic Games Store",
-        "text": "Simulatore rilassante di pulizia e recupero di cantieri: guida mezzi pesanti, raccogli macerie e ripristina aree industriali abbandonate, senza limiti di tempo. Riscattabile gratuitamente su Epic Games Store fino al 2 dicembre 2026.",
-        "createdDate": "2026-11-17",
+        "title": "Dog Man: Bark in Action",
+        "subtitle": "Amazon Luna Standard",
+        "text": "Avventura d'azione ispirata ai fumetti di Dav Pilkey, con dieci personaggi dotati di abilità differenti, gadget, livelli platform e scontri contro boss per salvare la città. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-03",
         "giveaway": false,
-        "imageUrl": "https://placehold.co/460x215?text=Contractor%3A%20The%20Clean%20Up%20Part%20II",
-        "link": "https://store.epicgames.com/p/contractor-the-clean-up-part-ii-1b1b57",
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4782240/header.jpg",
+        "link": "https://luna.amazon.com/",
         "steamRating": null,
         "steamPrice": null,
-        "steamUrl": null
-      },
-      {
-        "title": "Disney Epic Mickey: Rebrushed",
-        "subtitle": "Amazon Luna Standard",
-        "text": "Platform tridimensionale nel mondo dimenticato di Disney: usa pennello e solvente per modificare scenari, risolvere enigmi e influenzare la storia. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
-        "createdDate": "2026-11-05",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1522160/header.jpg",
-        "link": "https://luna.amazon.com/",
-        "steamRating": "89%",
-        "steamPrice": "39,99€",
-        "steamUrl": "https://store.steampowered.com/app/1522160/"
-      },
-      {
-        "title": "EA SPORTS Madden NFL 27",
-        "subtitle": "Amazon Luna Standard",
-        "text": "Simulazione di football americano con squadre NFL, strategie, carriera e gestione delle partite, animazioni personalizzate e condizioni meteorologiche dinamiche. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
-        "createdDate": "2026-11-05",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3940610/header.jpg",
-        "link": "https://luna.amazon.com/",
-        "steamRating": "40%",
-        "steamPrice": "69,99€",
-        "steamUrl": "https://store.steampowered.com/app/3940610/"
+        "steamUrl": "https://store.steampowered.com/app/4782240/"
       },
       {
         "title": "Jurassic World Evolution 2",
         "subtitle": "Epic Games Store",
-        "text": "Gestionale di parchi preistorici ispirato ai film Jurassic World: costruisci habitat, alleva dinosauri, gestisci sicurezza, visitatori e ricerca scientifica affrontando campagne e scenari alternativi. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "text": "Gestionale di parchi preistorici ispirato ai film Jurassic World: costruisci habitat, alleva dinosauri, gestisci sicurezza, visitatori e ricerca scientifica affrontando campagne e scenari alternativi. Riscattabile con Amazon Prime tramite Epic Games Store fino al 16 dicembre 2026.",
         "createdDate": "2026-11-12",
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg",
@@ -101,81 +113,33 @@
         "steamUrl": "https://store.steampowered.com/app/1244460/"
       },
       {
-        "title": "KIBORG",
-        "subtitle": "Amazon Games App",
-        "text": "Picchiaduro roguelite fantascientifico ambientato in una prigione galattica: affronta combattimenti brutali in terza persona, potenzia il corpo con impianti cibernetici e supera nuove sfide. Riscattabile con Prime tramite Amazon Games App fino al 2 dicembre 2026.",
-        "createdDate": "2026-10-29",
+        "title": "LEGO Star Wars: The Skywalker Saga",
+        "subtitle": "Amazon Luna Standard",
+        "text": "Avventura LEGO che ripercorre i nove film della saga Skywalker, con esplorazione di pianeti, combattimenti, rompicapi e numerosi personaggi giocabili in una galassia ricca di umorismo. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-03",
         "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2405060/header.jpg",
-        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
-        "steamRating": "84%",
-        "steamPrice": "14,70€",
-        "steamUrl": "https://store.steampowered.com/app/2405060/"
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg",
+        "link": "https://luna.amazon.com/",
+        "steamRating": "89%",
+        "steamPrice": null,
+        "steamUrl": "https://store.steampowered.com/app/920210/"
       },
       {
-        "title": "Kingdom Come: Deliverance II",
+        "title": "MOUSE: P.I. for Hire",
         "subtitle": "Amazon Luna Standard",
-        "text": "Gioco di ruolo storico nella Boemia del Quattrocento: esplora un vasto mondo medievale, affronta duelli realistici e scegli come proseguire la storia di Henry. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
-        "createdDate": "2026-11-05",
+        "text": "Sparatutto investigativo in prima persona con estetica dei cartoni animati degli anni Trenta, ambientazioni noir, musica jazz e combattimenti nei panni del detective privato Jack Pepper. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-03",
         "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1771300/header.jpg",
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/header.jpg",
         "link": "https://luna.amazon.com/",
         "steamRating": "94%",
-        "steamPrice": "59,99€",
-        "steamUrl": "https://store.steampowered.com/app/1771300/"
-      },
-      {
-        "title": "Mark of the Deep",
-        "subtitle": "Epic Games Store",
-        "text": "Avventura piratesca d'azione con esplorazione metroidvania e combattimenti impegnativi: attraversa un'isola maledetta, affronta boss e cerca la tua ciurma dispersa. Riscattabile gratuitamente su Epic Games Store fino al 26 novembre 2026.",
-        "createdDate": "2026-11-19",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1933370/header.jpg",
-        "link": "https://store.epicgames.com/p/mark-of-the-deep-f7dc08",
-        "steamRating": "69%",
-        "steamPrice": "19,50€",
-        "steamUrl": "https://store.steampowered.com/app/1933370/"
-      },
-      {
-        "title": "Mixtape",
-        "subtitle": "Amazon Luna Standard",
-        "text": "Avventura narrativa musicale su tre amici alla fine del liceo: rivivi ricordi, esplora scene oniriche e attraversa momenti di crescita accompagnati da canzoni. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
-        "createdDate": "2026-11-05",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/header.jpg",
-        "link": "https://luna.amazon.com/",
-        "steamRating": "87%",
-        "steamPrice": "19,99€",
-        "steamUrl": "https://store.steampowered.com/app/2582320/"
-      },
-      {
-        "title": "NBA THE RUN",
-        "subtitle": "Amazon Luna Standard",
-        "text": "Basket arcade competitivo tre contro tre con stelle NBA, campi urbani internazionali, schiacciate spettacolari e partite multiplayer veloci. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
-        "createdDate": "2026-11-05",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2866670/header.jpg",
-        "link": "https://luna.amazon.com/",
-        "steamRating": "66%",
-        "steamPrice": "30,49€",
-        "steamUrl": "https://store.steampowered.com/app/2866670/"
-      },
-      {
-        "title": "Police Simulator: Patrol Officers",
-        "subtitle": "Amazon Luna Standard",
-        "text": "Simulatore di polizia nella città immaginaria di Brighton: pattuglia le strade, controlla infrazioni, gestisci incidenti e collabora con altri agenti. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
-        "createdDate": "2026-11-05",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/997010/header.jpg",
-        "link": "https://luna.amazon.com/",
-        "steamRating": "73%",
-        "steamPrice": "29,99€",
-        "steamUrl": "https://store.steampowered.com/app/997010/"
+        "steamPrice": null,
+        "steamUrl": "https://store.steampowered.com/app/2416450/"
       },
       {
         "title": "Radiolight",
         "subtitle": "Epic Games Store",
-        "text": "Thriller investigativo ambientato nel 1985: nei panni di un poliziotto esplora un parco nazionale, segui misteriose trasmissioni radio e indaga sulla scomparsa di un bambino. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "text": "Thriller investigativo ambientato nel 1985: nei panni di un poliziotto esplora un parco nazionale, segui misteriose trasmissioni radio e indaga sulla scomparsa di un bambino. Riscattabile con Amazon Prime tramite Epic Games Store fino al 16 dicembre 2026.",
         "createdDate": "2026-11-12",
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1342690/e1dfebf1a87f453712b55035a4613336a6c2394e/header.jpg",
@@ -187,7 +151,7 @@
       {
         "title": "Squirrel with a Gun",
         "subtitle": "Amazon Games App",
-        "text": "Sandbox d'azione comico con uno scoiattolo armato: esplora il quartiere, risolvi enigmi, combatti agenti segreti e raccogli ghiande dorate. Riscattabile con Amazon Prime tramite Amazon Games App.",
+        "text": "Sandbox d'azione comico con uno scoiattolo armato: esplora il quartiere, risolvi enigmi, combatti agenti segreti e raccogli ghiande dorate. Riscattabile con Amazon Prime tramite Amazon Games App fino al 9 dicembre 2026.",
         "createdDate": "2026-11-05",
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2067050/header.jpg",
@@ -197,28 +161,28 @@
         "steamUrl": "https://store.steampowered.com/app/2067050/"
       },
       {
-        "title": "Time Travel: Escape Room Game",
-        "subtitle": "Legacy Games",
-        "text": "Avventura a enigmi che attraversa epoche differenti: esplora stanze, combina oggetti, risolvi indizi e trova la via d'uscita. Riscattabile con Amazon Prime tramite Legacy Games fino al 25 novembre 2026.",
-        "createdDate": "2026-10-22",
+        "title": "Strange Antiquities",
+        "subtitle": "Epic Games Store",
+        "text": "Avventura enigmistica ambientata nella cittadina di Undermere, dove gestisci una bottega di oggetti occulti, identifichi manufatti misteriosi e aiuti gli abitanti a risolvere problemi soprannaturali. Riscattabile gratuitamente su Epic Games Store fino al 10 dicembre 2026 alle 17:00.",
+        "createdDate": "2026-12-03",
         "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3094600/header.jpg",
-        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
-        "steamRating": "57%",
-        "steamPrice": "8,99€",
-        "steamUrl": "https://store.steampowered.com/app/3094600/"
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/header.jpg",
+        "link": "https://store.epicgames.com/en-US/free-games",
+        "steamRating": "95%",
+        "steamPrice": null,
+        "steamUrl": "https://store.steampowered.com/app/2885870/"
       },
       {
-        "title": "Trash Goblin",
-        "subtitle": "Epic Games Store",
-        "text": "Gestionale rilassante fantasy: ripulisci vecchi oggetti, restaura curiosità e vendile a clienti eccentrici, ampliando gradualmente la tua bottega. Riscattabile con Amazon Prime tramite Epic Games Store fino al 2 dicembre 2026.",
-        "createdDate": "2026-10-29",
+        "title": "The Man with the Bag – Naughty or Nice",
+        "subtitle": "Amazon Luna Standard",
+        "text": "Gioco natalizio interattivo in cui aiuti Babbo Natale a ritrovare la lista perduta, rispondi alle sue domande e indaghi sul contenuto del misterioso sacco. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-03",
         "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2407830/header.jpg",
-        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
-        "steamRating": "87%",
-        "steamPrice": "12,54€",
-        "steamUrl": "https://store.steampowered.com/app/2407830/"
+        "imageUrl": "https://placehold.co/460x215?text=The%20Man%20with%20the%20Bag%20%E2%80%93%20Naughty%20or%20Nice",
+        "link": "https://luna.amazon.com/",
+        "steamRating": null,
+        "steamPrice": null,
+        "steamUrl": null
       },
       {
         "title": "WarBreeds",
@@ -233,9 +197,33 @@
         "steamUrl": "https://store.steampowered.com/app/2464660/"
       },
       {
+        "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
+        "subtitle": "Epic Games Store",
+        "text": "Azione fantascientifica in terza persona nei panni del capitano Titus, con combattimenti ravvicinati e a distanza contro gli Orki, grafica migliorata e contenuti originali rimasterizzati. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "createdDate": "2026-12-03",
+        "giveaway": false,
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3169520/header.jpg",
+        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
+        "steamRating": null,
+        "steamPrice": null,
+        "steamUrl": "https://store.steampowered.com/app/3169520/"
+      },
+      {
+        "title": "Warhammer 40,000: Space Marine 2",
+        "subtitle": "Amazon Luna Standard",
+        "text": "Azione in terza persona nell'universo di Warhammer, con battaglie contro sciami di Tiranidi, missioni cooperative e una campagna dedicata al ritorno di Titus negli Ultramarines. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-03",
+        "giveaway": false,
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
+        "link": "https://luna.amazon.com/",
+        "steamRating": "86%",
+        "steamPrice": null,
+        "steamUrl": "https://store.steampowered.com/app/2183900/"
+      },
+      {
         "title": "Werewolf: The Apocalypse - Earthblood",
         "subtitle": "Epic Games Store",
-        "text": "Gioco d'azione in terza persona ambientato nel Mondo di Tenebra: controlla Cahal, alterna forma umana, lupo e Crinos e combatti una corporazione inquinante. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "text": "Gioco d'azione in terza persona ambientato nel Mondo di Tenebra: controlla Cahal, alterna forma umana, lupo e Crinos e combatti una corporazione inquinante. Riscattabile con Amazon Prime tramite Epic Games Store fino al 23 dicembre 2026.",
         "createdDate": "2026-11-19",
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/679110/header.jpg",
@@ -247,7 +235,7 @@
       {
         "title": "WRC Generations",
         "subtitle": "Epic Games Store",
-        "text": "Simulatore di rally ufficiale con vetture ibride, tracciati internazionali, condizioni meteo variabili e gare tecniche contro il cronometro. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "text": "Simulatore di rally ufficiale con vetture ibride, tracciati internazionali, condizioni meteo variabili e gare tecniche contro il cronometro. Riscattabile con Amazon Prime tramite Epic Games Store fino al 9 dicembre 2026.",
         "createdDate": "2026-11-05",
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1953520/header.jpg",
