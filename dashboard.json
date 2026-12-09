@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T11:48:18.081Z",
+  "lastModifiedDate": "2026-12-09T11:54:16.907Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T10:57:28.537Z",
@@ -315,7 +315,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T11:48:18.081Z",
+    "lastModifiedDate": "2026-12-09T11:54:16.907Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -411,9 +411,9 @@
       "Ennio Morricone"
     ],
     "sagreExecution": {
-      "lastCompletedStep": null,
-      "lastCompletedAt": null,
-      "cycleDate": null,
+      "lastCompletedStep": "D00",
+      "lastCompletedAt": "2026-12-09T11:54:16.907Z",
+      "cycleDate": "2026-12-09",
       "watchlistHash": null
     },
     "concertiExecution": {
@@ -442,6 +442,24 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
       },
       {
+        "title": "Mercatino di Natale",
+        "subtitle": "Mercoledì 9 dicembre",
+        "dateTime": "2026-12-09T00:00",
+        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20Natale&dates=20261209%2F20261210&details=mercatino%20%E2%80%A2%20Conversano%20%E2%80%A2%20Piazza%20Aldo%20Moro%20%E2%80%A2%20Sei%20casette%20in%20legno%2C%20prodotti%20e%20idee%20regalo&location=Piazza%20Aldo%20Moro%2C%20Conversano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790"
+      },
+      {
+        "title": "Villaggio del Gusto",
+        "subtitle": "Mercoledì 9 dicembre, ore 09:00",
+        "dateTime": "2026-12-09T09:00",
+        "text": "mercatino • Bari • Piazza Umberto I • Stand gastronomici, artigianato e prodotti tipici; dalle 09:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261209T090000%2F20261209T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
+      },
+      {
         "title": "Mercatino Natalizio",
         "subtitle": "Mercoledì 9 dicembre, ore 10:00",
         "dateTime": "2026-12-09T10:00",
@@ -451,6 +469,15 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
+        "title": "Mercatini di Natale sulla Muraglia",
+        "subtitle": "Mercoledì 9 dicembre, ore 10:00",
+        "dateTime": "2026-12-09T10:00",
+        "text": "mercatino • Bari • Via Venezia, Bari Vecchia • 22 casette dedicate ad artigianato, idee regalo e specialità natalizie; dalle 10:00 alle 22:30",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261209T100000%2F20261209T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%2022%20casette%20dedicate%20ad%20artigianato%2C%20idee%20regalo%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/bari/mercatino-natalizio-2026-127906"
+      },
+      {
         "title": "Luci di Natale – Mercatini",
         "subtitle": "Mercoledì 9 dicembre, ore 16:00",
         "dateTime": "2026-12-09T16:00",
@@ -458,6 +485,24 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%2C%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&dates=20261209T160000%2F20261209T220000&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://giraitalia.com/fiera/puglia/luci-natale-locorotondo-mercatini-avventure-pinocchio-17"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "Mercoledì 9 dicembre, ore 16:00",
+        "dateTime": "2026-12-09T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261209T160000%2F20261209T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.dabetlemmeagerusalemme.it/presepe-vivente-e-presepe-di-luce-2026/"
+      },
+      {
+        "title": "Festa della Venuta – Madonna di Loreto",
+        "subtitle": "Mercoledì 9 dicembre, ore 17:30",
+        "dateTime": "2026-12-09T17:30",
+        "text": "evento tradizionale • Molfetta • Chiesa di Santa Teresa, Piazza Vittorio Emanuele • Rievocazione dei falò alle 17:30; celebrazione alle 19:00 e benedizione del fuoco; iniziativa Nato a Sud alle 19:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festa%20della%20Venuta%20%E2%80%93%20Madonna%20di%20Loreto&dates=20261209T173000%2F20261209T173000&details=evento%20tradizionale%20%E2%80%A2%20Molfetta%20%E2%80%A2%20Chiesa%20di%20Santa%20Teresa%2C%20Piazza%20Vittorio%20Emanuele%20%E2%80%A2%20Rievocazione%20dei%20fal%C3%B2%20alle%2017%3A30%3B%20celebrazione%20alle%2019%3A00%20e%20benedizione%20del%20fuoco%3B%20iniziativa%20Nato%20a%20Sud%20alle%2019%3A30&location=Chiesa%20di%20Santa%20Teresa%2C%20Piazza%20Vittorio%20Emanuele%2C%20Molfetta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.molfettaviva.it/notizie/molfetta-celebra-la-madonna-di-loreto-due-giorni-di-appuntamenti-nella-chiesa-di-santa-teresa/"
       },
       {
         "title": "Matera Christmas Village",
