@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T01:12:43.000Z",
+  "lastModifiedDate": "2026-12-09T08:41:04.000Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-11-24T21:26:02.000Z",
@@ -327,7 +327,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T01:12:43.000Z",
+    "lastModifiedDate": "2026-12-09T08:41:04.000Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -436,168 +436,6 @@
     },
     "items": [
       {
-        "title": "Villaggio Enogastronomico di Alberobello",
-        "subtitle": "Lunedì 7 dicembre",
-        "dateTime": "2026-12-07T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Villaggio natalizio con prodotti enogastronomici e mercatini",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico%20di%20Alberobello&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Villaggio%20natalizio%20con%20prodotti%20enogastronomici%20e%20mercatini&location=Piazza%20del%20Popolo%2C%20Alberobello&dates=20261207%2F20261208&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://sagr.it/sagre/provincia/bari"
-      },
-      {
-        "title": "Villaggio del Gusto – Christmas Edition",
-        "subtitle": "Lunedì 7 dicembre",
-        "dateTime": "2026-12-07T00:00",
-        "text": "mercatino • Bari • Piazza Umberto I • Mercatini artigianali, prodotti tipici pugliesi e street food",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto%20%E2%80%93%20Christmas%20Edition&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Mercatini%20artigianali%2C%20prodotti%20tipici%20pugliesi%20e%20street%20food&location=Piazza%20Umberto%20I%2C%20Bari&dates=20261207%2F20261208&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://visitabari.com/natale-a-bari/"
-      },
-      {
-        "title": "Mercatini di Natale",
-        "subtitle": "Lunedì 7 dicembre",
-        "dateTime": "2026-12-07T00:00",
-        "text": "mercatino • Trani • Porto • Mercatini natalizi",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Trani%20%E2%80%A2%20Porto%20%E2%80%A2%20Mercatini%20natalizi&location=Porto%2C%20Trani&dates=20261207%2F20261208&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.regionepuglia.org/mercatini-natale-bat/"
-      },
-      {
-        "title": "Matera Christmas Village",
-        "subtitle": "Lunedì 7 dicembre",
-        "dateTime": "2026-12-07T00:00",
-        "text": "mercatino • Matera • Piazza Vittorio Veneto e via Luigi La Vista • Artigianato, prodotti tipici e tradizioni natalizie",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261207%2F20261208&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie&location=Piazza%20Vittorio%20Veneto%2C%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Fiera delle Pro Loco",
-        "subtitle": "Lunedì 7 dicembre, ore 10:00",
-        "dateTime": "2026-12-07T10:00",
-        "text": "evento tradizionale • Bari • Nuova Fiera del Levante • Tradizioni territoriali ed enogastronomia; dalle 10:00 alle 20:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiera%20delle%20Pro%20Loco&details=evento%20tradizionale%20%E2%80%A2%20Bari%20%E2%80%A2%20Nuova%20Fiera%20del%20Levante%20%E2%80%A2%20Tradizioni%20territoriali%20ed%20enogastronomia%3B%20dalle%2010%3A00%20alle%2020%3A30&location=Nuova%20Fiera%20del%20Levante%2C%20Bari&dates=20261207T100000%2F20261207T203000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://fieradelleproloco.it/"
-      },
-      {
-        "title": "Apulia for Christmas",
-        "subtitle": "Lunedì 7 dicembre • 16:00",
-        "dateTime": "2026-12-07T16:00",
-        "text": "mercatino • Monopoli • Tenuta Monacelle, Selva di Fasano • XII edizione, mercatini artigianali, degustazioni e tradizioni natalizie, dalle 16:00 alle 23:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Apulia%20for%20Christmas&details=mercatino%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Tenuta%20Monacelle%2C%20Selva%20di%20Fasano%20%E2%80%A2%20XII%20edizione%2C%20mercatini%20artigianali%2C%20degustazioni%20e%20tradizioni%20natalizie%2C%20dalle%2016%3A00%20alle%2023%3A00&location=Tenuta%20Monacelle%2C%20Selva%20di%20Fasano%2C%20Monopoli&dates=20261207T160000%2F20261207T230000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/335320.html"
-      },
-      {
-        "title": "Mercatini di Natale al Parco Belvedere",
-        "subtitle": "Lunedì 7 dicembre • 16:00",
-        "dateTime": "2026-12-07T16:00",
-        "text": "mercatino • Ruvo di Puglia • Parco Belvedere • Bancarelle natalizie e animazione; ingresso libero",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20al%20Parco%20Belvedere&details=mercatino%20%E2%80%A2%20Ruvo%20di%20Puglia%20%E2%80%A2%20Parco%20Belvedere%20%E2%80%A2%20Bancarelle%20natalizie%20e%20animazione%3B%20ingresso%20libero&location=Parco%20Belvedere%2C%20Ruvo%20di%20Puglia&dates=20261207T160000%2F20261207T220000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.ruvochannel.com/il-parco-belvedere-accende-il-natale-albero-fanfara-dei-bersaglieri-e-tre-giorni-di-mercatini/"
-      },
-      {
-        "title": "Mercatini di Natale",
-        "subtitle": "Lunedì 7 dicembre • 17:30",
-        "dateTime": "2026-12-07T17:30",
-        "text": "mercatino • Altamura • Piazza Repubblica • Artigianato; 17:30–21:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Altamura%20%E2%80%A2%20Piazza%20Repubblica%20%E2%80%A2%20Artigianato%3B%2017%3A30%E2%80%9321%3A30&location=Piazza%20Repubblica%2C%20Altamura&dates=20261207T173000%2F20261207T213000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://unmagiconatale.it/mercatini"
-      },
-      {
-        "title": "Pettole, vino e dolci natalizi in festa",
-        "subtitle": "Lunedì 7 dicembre, ore 18:00",
-        "dateTime": "2026-12-07T18:00",
-        "text": "sagra • Acquaviva delle Fonti • Piazza Vittorio Emanuele II • Pettole, vino e dolci natalizi, animazione e gastronomia a cura della Pro Loco Curtomartino; ingresso libero",
-        "logo": "SAGRA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pettole%2C%20vino%20e%20dolci%20natalizi%20in%20festa&details=sagra%20%E2%80%A2%20Acquaviva%20delle%20Fonti%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20%E2%80%A2%20Pettole%2C%20vino%20e%20dolci%20natalizi%2C%20animazione%20e%20gastronomia%20a%20cura%20della%20Pro%20Loco%20Curtomartino%3B%20ingresso%20libero&location=Piazza%20Vittorio%20Emanuele%20II%2C%20Acquaviva%20delle%20Fonti&dates=20261207T180000%2F20261207T180000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/337540.html"
-      },
-      {
-        "title": "A’ Fanov da Maculæt",
-        "subtitle": "Lunedì 7 dicembre • 18:30",
-        "dateTime": "2026-12-07T18:30",
-        "text": "evento tradizionale • Barletta • Lungomare Pietro Paolo Mennea • Intrattenimento e accensione del falò dell’Immacolata alle 20:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=A%E2%80%99%20Fanov%20da%20Macul%C3%A6t&details=evento%20tradizionale%20%E2%80%A2%20Barletta%20%E2%80%A2%20Lungomare%20Pietro%20Paolo%20Mennea%20%E2%80%A2%20Intrattenimento%20e%20accensione%20del%20fal%C3%B2%20dell%E2%80%99Immacolata%20alle%2020%3A30&location=Lungomare%20Pietro%20Paolo%20Mennea%2C%20Barletta&dates=20261207T183000%2F20261207T183000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://barlettaviva.it/notizie/la-fanov-da-macul-t-torna-anche-quest-anno-appuntamento-il-7-dicembre/"
-      },
-      {
-        "title": "Mercatini di Natale",
-        "subtitle": "Lunedì 7 dicembre • 19:00",
-        "dateTime": "2026-12-07T19:00",
-        "text": "mercatino • Giovinazzo • Istituto Vittorio Emanuele II • Artigianato, caldarroste e prodotti natalizi; Touring Juvenatium",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%20%E2%80%A2%20Artigianato%2C%20caldarroste%20e%20prodotti%20natalizi%3B%20Touring%20Juvenatium&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Giovinazzo&dates=20261207T190000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.giovinazzoviva.it/notizie/tornano-i-mercatini-di-natale-della-touring-juvenatium/"
-      },
-      {
-        "title": "La Fanoje – Mercatini di Natale",
-        "subtitle": "Lunedì 7 dicembre • 20:30",
-        "dateTime": "2026-12-07T20:30",
-        "text": "mercatino • Capurso • Villa comunale • Mercatini, artigianato e gastronomia; falò in Piazza Gramsci alle 20:45",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La%20Fanoje%20%E2%80%93%20Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Capurso%20%E2%80%A2%20Villa%20comunale%20%E2%80%A2%20Mercatini%2C%20artigianato%20e%20gastronomia%3B%20fal%C3%B2%20in%20Piazza%20Gramsci%20alle%2020%3A45&location=Villa%20comunale%2C%20Capurso&dates=20261207T203000%2F20261207T203000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://eventi-bari.it/fanoje-capurso-7-8-dicembre-2026/"
-      },
-      {
-        "title": "Matera Christmas Village",
-        "subtitle": "Martedì 8 dicembre",
-        "dateTime": "2026-12-08T00:00",
-        "text": "mercatino • Matera • Piazza Vittorio Veneto e via Luigi La Vista • Artigianato, prodotti tipici e tradizioni natalizie",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261208%2F20261209&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie&location=Piazza%20Vittorio%20Veneto%2C%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Fiera delle Pro Loco",
-        "subtitle": "Martedì 8 dicembre, ore 10:00",
-        "dateTime": "2026-12-08T10:00",
-        "text": "evento tradizionale • Bari • Nuova Fiera del Levante • Tradizioni territoriali ed enogastronomia; dalle 10:00 alle 20:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiera%20delle%20Pro%20Loco&details=evento%20tradizionale%20%E2%80%A2%20Bari%20%E2%80%A2%20Nuova%20Fiera%20del%20Levante%20%E2%80%A2%20Tradizioni%20territoriali%20ed%20enogastronomia%3B%20dalle%2010%3A00%20alle%2020%3A30&location=Nuova%20Fiera%20del%20Levante%2C%20Bari&dates=20261208T100000%2F20261208T203000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://fieradelleproloco.it/"
-      },
-      {
-        "title": "Apulia for Christmas",
-        "subtitle": "Martedì 8 dicembre, ore 10:00",
-        "dateTime": "2026-12-08T10:00",
-        "text": "mercatino • Monopoli • Tenuta Monacelle • Mercatini artigianali e gastronomia; ingresso libero; dalle 10:00 alle 22:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Apulia%20for%20Christmas&details=mercatino%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Tenuta%20Monacelle%20%E2%80%A2%20Mercatini%20artigianali%20e%20gastronomia%3B%20ingresso%20libero%3B%20dalle%2010%3A00%20alle%2022%3A00&location=Tenuta%20Monacelle%2C%20Monopoli&dates=20261208T100000%2F20261208T220000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.caminvattin.it/event/apulia-for-christmas-2026/"
-      },
-      {
-        "title": "Luci di Natale – Mercatini",
-        "subtitle": "Martedì 8 dicembre • 10:00",
-        "dateTime": "2026-12-08T10:00",
-        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Mercatini natalizi e luminarie a tema Pinocchio",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%20e%20luminarie%20a%20tema%20Pinocchio&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&dates=20261208T100000%2F20261208T220000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
-      },
-      {
-        "title": "Mercatini di Natale",
-        "subtitle": "Martedì 8 dicembre • 10:30",
-        "dateTime": "2026-12-08T10:30",
-        "text": "mercatino • Altamura • Piazza Repubblica • Artigianato; 10:30–13:00 e 17:30–21:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&details=mercatino%20%E2%80%A2%20Altamura%20%E2%80%A2%20Piazza%20Repubblica%20%E2%80%A2%20Artigianato%3B%2010%3A30%E2%80%9313%3A00%20e%2017%3A30%E2%80%9321%3A30&location=Piazza%20Repubblica%2C%20Altamura&dates=20261208T103000%2F20261208T130000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://unmagiconatale.it/mercatini"
-      },
-      {
-        "title": "Mercatini di Natale al Parco Belvedere",
-        "subtitle": "Martedì 8 dicembre • 16:00",
-        "dateTime": "2026-12-08T16:00",
-        "text": "mercatino • Ruvo di Puglia • Parco Belvedere • Bancarelle natalizie dalle 16:00 alle 22:00; ingresso libero",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20al%20Parco%20Belvedere&details=mercatino%20%E2%80%A2%20Ruvo%20di%20Puglia%20%E2%80%A2%20Parco%20Belvedere%20%E2%80%A2%20Bancarelle%20natalizie%20dalle%2016%3A00%20alle%2022%3A00%3B%20ingresso%20libero&location=Parco%20Belvedere%2C%20Ruvo%20di%20Puglia&dates=20261208T160000%2F20261208T220000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.ruvochannel.com/il-parco-belvedere-accende-il-natale-albero-fanfara-dei-bersaglieri-e-tre-giorni-di-mercatini/"
-      },
-      {
         "title": "Matera Christmas Village",
         "subtitle": "Mercoledì 9 dicembre",
         "dateTime": "2026-12-09T00:00",
@@ -634,6 +472,15 @@
         "linkDettagliEvento": "https://www.midnightpublive.com/event/litfiba-tribute-band/"
       },
       {
+        "title": "Luci di Natale – Mercatini",
+        "subtitle": "Sabato 12 dicembre, ore 10:00",
+        "dateTime": "2026-12-12T10:00",
+        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Mercatini natalizi, dalle 10:00 alle 22:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%2C%20dalle%2010%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&dates=20261212T100000%2F20261212T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
+      },
+      {
         "title": "Rammstein – Tribute Band",
         "subtitle": "Sabato 12 dicembre, ore 22:00",
         "dateTime": "2026-12-12T22:00",
@@ -641,6 +488,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rammstein%20%E2%80%93%20Tribute%20Band&dates=20261212T220000%2F20261212T220000&details=live%20%E2%80%A2%20Matera%20%E2%80%A2%20Midnight%20Pub%20Live%2C%20Via%20dell%E2%80%99Agricoltura%20%E2%80%A2%20Tributo%20dal%20vivo%20ai%20Rammstein&location=Midnight%20Pub%20Live%2C%20Via%20dell%E2%80%99Agricoltura%2C%20Matera&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.midnightpublive.com/event/rammstein-tribute-band/"
+      },
+      {
+        "title": "Luci di Natale – Mercatini",
+        "subtitle": "Domenica 13 dicembre, ore 10:00",
+        "dateTime": "2026-12-13T10:00",
+        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Mercatini natalizi, dalle 10:00 alle 22:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%2C%20dalle%2010%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&dates=20261213T100000%2F20261213T220000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://lucidinatalealocorotondo.it/info-utili"
       }
     ]
   }
