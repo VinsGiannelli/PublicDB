@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T11:38:44.000Z",
+  "lastModifiedDate": "2026-12-09T11:48:18.081Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T10:57:28.537Z",
@@ -315,7 +315,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T11:38:44.000Z",
+    "lastModifiedDate": "2026-12-09T11:48:18.081Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -438,7 +438,17 @@
         "dateTime": "2026-12-09T00:00",
         "text": "mercatino • Alberobello • Piazza del Popolo • Prodotti enogastronomici",
         "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261209%2F20261210&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Prodotti%20enogastronomici&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261209%2F20261210&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Prodotti%20enogastronomici&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
+      },
+      {
+        "title": "Mercatino Natalizio",
+        "subtitle": "Mercoledì 9 dicembre, ore 10:00",
+        "dateTime": "2026-12-09T10:00",
+        "text": "mercatino • Polignano a Mare • Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso • Casette di artigianato e prodotti enogastronomici, dalle 10:00 alle 24:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261209T100000%2F20261210T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%2C%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
         "title": "Luci di Natale – Mercatini",
