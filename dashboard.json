@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T12:10:22.302Z",
+  "lastModifiedDate": "2026-12-09T12:35:18.936Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T10:57:28.537Z",
@@ -315,7 +315,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T12:10:22.302Z",
+    "lastModifiedDate": "2026-12-09T12:35:18.936Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -411,8 +411,8 @@
       "Ennio Morricone"
     ],
     "sagreExecution": {
-      "lastCompletedStep": "D02",
-      "lastCompletedAt": "2026-12-09T12:10:22.302Z",
+      "lastCompletedStep": "D03",
+      "lastCompletedAt": "2026-12-09T12:35:18.936Z",
       "cycleDate": "2026-12-09",
       "watchlistHash": null
     },
@@ -784,6 +784,42 @@
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
       },
       {
+        "title": "Sagra delle Pettole e dei Dolci Natalizi",
+        "subtitle": "Sabato 12 dicembre",
+        "dateTime": "2026-12-12T00:00",
+        "text": "sagra • Bari-Palese • Piazza Magrini e Corso Vittorio Emanuele • XX edizione con pettole, dolci natalizi, bancarelle e intrattenimento",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sagra%20delle%20Pettole%20e%20dei%20Dolci%20Natalizi&dates=20261212%2F20261213&details=sagra%20%E2%80%A2%20Bari-Palese%20%E2%80%A2%20Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%20%E2%80%A2%20XX%20edizione%20con%20pettole%2C%20dolci%20natalizi%2C%20bancarelle%20e%20intrattenimento&location=Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%2C%20Bari-Palese&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.caminvattin.it/event/sagra-delle-pettole-e-dei-dolci-natalizi-palese/"
+      },
+      {
+        "title": "La pettue – U dolge de la vescigghje",
+        "subtitle": "Sabato 12 dicembre",
+        "dateTime": "2026-12-12T00:00",
+        "text": "sagra • Grumo Appula • Borgo antico • Prima edizione dedicata alla pettua, con musica, canti popolari e balli",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La%20pettue%20%E2%80%93%20U%20dolge%20de%20la%20vescigghje&dates=20261212%2F20261213&details=sagra%20%E2%80%A2%20Grumo%20Appula%20%E2%80%A2%20Borgo%20antico%20%E2%80%A2%20Prima%20edizione%20dedicata%20alla%20pettua%2C%20con%20musica%2C%20canti%20popolari%20e%20balli&location=Borgo%20antico%2C%20Grumo%20Appula&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.chesagra.it/puglia/ba/grumo-appula/sagra-la-pettue"
+      },
+      {
+        "title": "Festeggiamenti in onore di Santa Lucia",
+        "subtitle": "Sabato 12 dicembre",
+        "dateTime": "2026-12-12T00:00",
+        "text": "evento tradizionale • Turi • Centro abitato • Festeggiamenti religiosi promossi dalla Parrocchia Maria SS.ma Assunta",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festeggiamenti%20in%20onore%20di%20Santa%20Lucia&dates=20261212%2F20261213&details=evento%20tradizionale%20%E2%80%A2%20Turi%20%E2%80%A2%20Centro%20abitato%20%E2%80%A2%20Festeggiamenti%20religiosi%20promossi%20dalla%20Parrocchia%20Maria%20SS.ma%20Assunta&location=Centro%20abitato%2C%20Turi&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/turi/festeggiamenti-in-onore-di-santa-lucia-163109"
+      },
+      {
+        "title": "Presepe Vivente nei Sassi",
+        "subtitle": "Sabato 12 dicembre",
+        "dateTime": "2026-12-12T00:00",
+        "text": "evento tradizionale • Matera • Sasso Caveoso • XVI edizione “Vera Fratellanza”, percorso di 1,5 km con oltre 200 figuranti",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20nei%20Sassi&dates=20261212%2F20261213&details=evento%20tradizionale%20%E2%80%A2%20Matera%20%E2%80%A2%20Sasso%20Caveoso%20%E2%80%A2%20XVI%20edizione%20%E2%80%9CVera%20Fratellanza%E2%80%9D%2C%20percorso%20di%201%2C5%20km%20con%20oltre%20200%20figuranti&location=Sasso%20Caveoso%2C%20Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://events.materawelcome.it/events/view/teatro/8718/xvi_edizione_presepe_vivente_nei_sassi_di_matera?nav=1&sez=prossimi"
+      },
+      {
         "title": "Mercatino del fai da te e hobbismo artistico",
         "subtitle": "Sabato 12 dicembre, ore 08:00",
         "dateTime": "2026-12-12T08:00",
@@ -838,6 +874,24 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
+        "title": "Villaggio di Babbo Natale – Giardino Morvillo",
+        "subtitle": "Sabato 12 dicembre, ore 12:00",
+        "dateTime": "2026-12-12T12:00",
+        "text": "evento tradizionale • Bari • Giardino Morvillo • Prima giornata; dalle 12:00 alle 15:00 e dalle 16:00 alle 20:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20di%20Babbo%20Natale%20%E2%80%93%20Giardino%20Morvillo&dates=20261212T120000%2F20261212T200000&details=evento%20tradizionale%20%E2%80%A2%20Bari%20%E2%80%A2%20Giardino%20Morvillo%20%E2%80%A2%20Prima%20giornata%3B%20dalle%2012%3A00%20alle%2015%3A00%20e%20dalle%2016%3A00%20alle%2020%3A00&location=Giardino%20Morvillo%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=12"
+      },
+      {
+        "title": "Gravinae Nativitas",
+        "subtitle": "Sabato 12 dicembre, ore 15:30",
+        "dateTime": "2026-12-12T15:30",
+        "text": "evento tradizionale • Gravina in Puglia • Rione Piaggio • Presepe vivente con antichi mestieri; dalle 15:30 alle 20:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gravinae%20Nativitas&dates=20261212T153000%2F20261212T203000&details=evento%20tradizionale%20%E2%80%A2%20Gravina%20in%20Puglia%20%E2%80%A2%20Rione%20Piaggio%20%E2%80%A2%20Presepe%20vivente%20con%20antichi%20mestieri%3B%20dalle%2015%3A30%20alle%2020%3A30&location=Rione%20Piaggio%2C%20Gravina%20in%20Puglia&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://hub.sballando.it/evento/153"
+      },
+      {
         "title": "Presepe di Luce",
         "subtitle": "Sabato 12 dicembre, ore 16:00",
         "dateTime": "2026-12-12T16:00",
@@ -874,6 +928,33 @@
         "linkDettagliEvento": "https://www.giraitalia.com/sagra/puglia/spectacularis-terlizzi?da=lista"
       },
       {
+        "title": "Il Villaggio di Babbo Natale",
+        "subtitle": "Sabato 12 dicembre, ore 18:00",
+        "dateTime": "2026-12-12T18:00",
+        "text": "mercatino • Binetto • Borgo antico, Piazza Umberto I e Via Bitetto • Mercatini artigianali, food truck, animazione e spettacoli; dalle 18:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il%20Villaggio%20di%20Babbo%20Natale&dates=20261212T180000%2F20261213T000000&details=mercatino%20%E2%80%A2%20Binetto%20%E2%80%A2%20Borgo%20antico%2C%20Piazza%20Umberto%20I%20e%20Via%20Bitetto%20%E2%80%A2%20Mercatini%20artigianali%2C%20food%20truck%2C%20animazione%20e%20spettacoli%3B%20dalle%2018%3A00&location=Borgo%20antico%2C%20Piazza%20Umberto%20I%20e%20Via%20Bitetto%2C%20Binetto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.chesagra.it/puglia/ba/binetto/il-villaggio-di-babbo-natale"
+      },
+      {
+        "title": "Jò a Jò – Grande Falò di Santa Lucia",
+        "subtitle": "Sabato 12 dicembre, ore 18:00",
+        "dateTime": "2026-12-12T18:00",
+        "text": "evento tradizionale • Corato • Piazza Cesare Battisti • Santa Messa e fiaccolata, accensione del falò alle 19:30, stand enogastronomici e musica",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=J%C3%B2%20a%20J%C3%B2%20%E2%80%93%20Grande%20Fal%C3%B2%20di%20Santa%20Lucia&dates=20261212T180000%2F20261213T000000&details=evento%20tradizionale%20%E2%80%A2%20Corato%20%E2%80%A2%20Piazza%20Cesare%20Battisti%20%E2%80%A2%20Santa%20Messa%20e%20fiaccolata%2C%20accensione%20del%20fal%C3%B2%20alle%2019%3A30%2C%20stand%20enogastronomici%20e%20musica&location=Piazza%20Cesare%20Battisti%2C%20Corato&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.coratoviva.it/notizie/a-corato-torna-il-grande-falo-tradizionale-di-santa-lucia-54-edizione-j-a-j/"
+      },
+      {
+        "title": "I Falò di Santa Lucia",
+        "subtitle": "Sabato 12 dicembre, ore 19:00",
+        "dateTime": "2026-12-12T19:00",
+        "text": "evento tradizionale • Putignano • Largo Porta Nuova e Porta Barsento • Accensione dei falò con tradizioni popolari e iniziative nelle vie cittadine; dalle 19:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Fal%C3%B2%20di%20Santa%20Lucia&dates=20261212T190000%2F20261213T000000&details=evento%20tradizionale%20%E2%80%A2%20Putignano%20%E2%80%A2%20Largo%20Porta%20Nuova%20e%20Porta%20Barsento%20%E2%80%A2%20Accensione%20dei%20fal%C3%B2%20con%20tradizioni%20popolari%20e%20iniziative%20nelle%20vie%20cittadine%3B%20dalle%2019%3A00&location=Largo%20Porta%20Nuova%20e%20Porta%20Barsento%2C%20Putignano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.giornaledipuglia.com/2026/12/putignano-il-natale-si-accende-il-6.html"
+      },
+      {
         "title": "Rammstein – Tribute Band",
         "subtitle": "Sabato 12 dicembre, ore 22:00",
         "dateTime": "2026-12-12T22:00",
@@ -901,6 +982,33 @@
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
       },
       {
+        "title": "Sagra delle Pettole e dei Dolci Natalizi",
+        "subtitle": "Domenica 13 dicembre",
+        "dateTime": "2026-12-13T00:00",
+        "text": "sagra • Bari-Palese • Piazza Magrini e Corso Vittorio Emanuele • XX edizione con pettole, dolci natalizi, bancarelle e intrattenimento",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sagra%20delle%20Pettole%20e%20dei%20Dolci%20Natalizi&dates=20261213%2F20261214&details=sagra%20%E2%80%A2%20Bari-Palese%20%E2%80%A2%20Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%20%E2%80%A2%20XX%20edizione%20con%20pettole%2C%20dolci%20natalizi%2C%20bancarelle%20e%20intrattenimento&location=Piazza%20Magrini%20e%20Corso%20Vittorio%20Emanuele%2C%20Bari-Palese&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.caminvattin.it/event/sagra-delle-pettole-e-dei-dolci-natalizi-palese/"
+      },
+      {
+        "title": "Festeggiamenti in onore di Santa Lucia",
+        "subtitle": "Domenica 13 dicembre",
+        "dateTime": "2026-12-13T00:00",
+        "text": "evento tradizionale • Turi • Centro abitato • Festeggiamenti religiosi promossi dalla Parrocchia Maria SS.ma Assunta",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festeggiamenti%20in%20onore%20di%20Santa%20Lucia&dates=20261213%2F20261214&details=evento%20tradizionale%20%E2%80%A2%20Turi%20%E2%80%A2%20Centro%20abitato%20%E2%80%A2%20Festeggiamenti%20religiosi%20promossi%20dalla%20Parrocchia%20Maria%20SS.ma%20Assunta&location=Centro%20abitato%2C%20Turi&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/turi/festeggiamenti-in-onore-di-santa-lucia-163109"
+      },
+      {
+        "title": "Presepe Vivente nei Sassi",
+        "subtitle": "Domenica 13 dicembre",
+        "dateTime": "2026-12-13T00:00",
+        "text": "evento tradizionale • Matera • Sasso Caveoso • XVI edizione “Vera Fratellanza”, percorso di 1,5 km con oltre 200 figuranti",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20nei%20Sassi&dates=20261213%2F20261214&details=evento%20tradizionale%20%E2%80%A2%20Matera%20%E2%80%A2%20Sasso%20Caveoso%20%E2%80%A2%20XVI%20edizione%20%E2%80%9CVera%20Fratellanza%E2%80%9D%2C%20percorso%20di%201%2C5%20km%20con%20oltre%20200%20figuranti&location=Sasso%20Caveoso%2C%20Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://events.materawelcome.it/events/view/teatro/8718/xvi_edizione_presepe_vivente_nei_sassi_di_matera?nav=1&sez=prossimi"
+      },
+      {
         "title": "Mercatini d’Inverno",
         "subtitle": "Domenica 13 dicembre, ore 08:00",
         "dateTime": "2026-12-13T08:00",
@@ -926,6 +1034,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261213T090000%2F20261213T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
+      },
+      {
+        "title": "Jò a Jò – Grande Falò di Santa Lucia",
+        "subtitle": "Domenica 13 dicembre, ore 09:30",
+        "dateTime": "2026-12-13T09:30",
+        "text": "evento tradizionale • Corato • Piazza Cesare Battisti • Poesie e canti attorno al falò dalle 09:30, stand enogastronomici e festa serale dalle 19:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=J%C3%B2%20a%20J%C3%B2%20%E2%80%93%20Grande%20Fal%C3%B2%20di%20Santa%20Lucia&dates=20261213T093000%2F20261214T000000&details=evento%20tradizionale%20%E2%80%A2%20Corato%20%E2%80%A2%20Piazza%20Cesare%20Battisti%20%E2%80%A2%20Poesie%20e%20canti%20attorno%20al%20fal%C3%B2%20dalle%2009%3A30%2C%20stand%20enogastronomici%20e%20festa%20serale%20dalle%2019%3A30&location=Piazza%20Cesare%20Battisti%2C%20Corato&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.coratoviva.it/notizie/a-corato-torna-il-grande-falo-tradizionale-di-santa-lucia-54-edizione-j-a-j/"
       },
       {
         "title": "Luci di Natale – Mercatini",
@@ -964,6 +1081,15 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
       },
       {
+        "title": "Villaggio di Babbo Natale – Giardino Morvillo",
+        "subtitle": "Domenica 13 dicembre, ore 10:00",
+        "dateTime": "2026-12-13T10:00",
+        "text": "evento tradizionale • Bari • Giardino Morvillo • Seconda giornata e Domenica dei Piccoli, con consegna delle letterine; dalle 10:00 alle 13:00 e dalle 16:00 alle 20:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20di%20Babbo%20Natale%20%E2%80%93%20Giardino%20Morvillo&dates=20261213T100000%2F20261213T200000&details=evento%20tradizionale%20%E2%80%A2%20Bari%20%E2%80%A2%20Giardino%20Morvillo%20%E2%80%A2%20Seconda%20giornata%20e%20Domenica%20dei%20Piccoli%2C%20con%20consegna%20delle%20letterine%3B%20dalle%2010%3A00%20alle%2013%3A00%20e%20dalle%2016%3A00%20alle%2020%3A00&location=Giardino%20Morvillo%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=12"
+      },
+      {
         "title": "Spectacularis",
         "subtitle": "Domenica 13 dicembre, ore 11:30",
         "dateTime": "2026-12-13T11:30",
@@ -971,6 +1097,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Spectacularis&dates=20261213T113000%2F20261213T170000&details=evento%20tradizionale%20%E2%80%A2%20Terlizzi%20%E2%80%A2%20S.E.R.R.E.%2C%20Contrada%20Parco%2C%20SP%20Terlizzi%E2%80%93Ruvo%20%E2%80%A2%20Villaggio%20di%20Natale%20con%20mercatino%20delle%20tipicit%C3%A0%20e%20fal%C3%B2%3B%20dalle%2011%3A30%20alle%2017%3A00&location=S.E.R.R.E.%2C%20Contrada%20Parco%2C%20SP%20Terlizzi%E2%80%93Ruvo%2C%20Terlizzi&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.giraitalia.com/sagra/puglia/spectacularis-terlizzi?da=lista"
+      },
+      {
+        "title": "Gravinae Nativitas",
+        "subtitle": "Domenica 13 dicembre, ore 15:30",
+        "dateTime": "2026-12-13T15:30",
+        "text": "evento tradizionale • Gravina in Puglia • Rione Piaggio • Presepe vivente con antichi mestieri; dalle 15:30 alle 20:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gravinae%20Nativitas&dates=20261213T153000%2F20261213T203000&details=evento%20tradizionale%20%E2%80%A2%20Gravina%20in%20Puglia%20%E2%80%A2%20Rione%20Piaggio%20%E2%80%A2%20Presepe%20vivente%20con%20antichi%20mestieri%3B%20dalle%2015%3A30%20alle%2020%3A30&location=Rione%20Piaggio%2C%20Gravina%20in%20Puglia&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://hub.sballando.it/evento/153"
       },
       {
         "title": "Presepe di Luce",
@@ -1432,6 +1567,15 @@
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
       },
       {
+        "title": "Presepe Vivente nei Sassi",
+        "subtitle": "Sabato 19 dicembre",
+        "dateTime": "2026-12-19T00:00",
+        "text": "evento tradizionale • Matera • Sasso Caveoso • XVI edizione “Vera Fratellanza”, percorso di 1,5 km con oltre 200 figuranti",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20nei%20Sassi&dates=20261219%2F20261220&details=evento%20tradizionale%20%E2%80%A2%20Matera%20%E2%80%A2%20Sasso%20Caveoso%20%E2%80%A2%20XVI%20edizione%20%E2%80%9CVera%20Fratellanza%E2%80%9D%2C%20percorso%20di%201%2C5%20km%20con%20oltre%20200%20figuranti&location=Sasso%20Caveoso%2C%20Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://events.materawelcome.it/events/view/teatro/8718/xvi_edizione_presepe_vivente_nei_sassi_di_matera?nav=1&sez=prossimi"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "Sabato 19 dicembre, ore 09:00",
         "dateTime": "2026-12-19T09:00",
@@ -1475,6 +1619,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261219T100000%2F20261219T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2010%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
+      },
+      {
+        "title": "Gravinae Nativitas",
+        "subtitle": "Sabato 19 dicembre, ore 15:30",
+        "dateTime": "2026-12-19T15:30",
+        "text": "evento tradizionale • Gravina in Puglia • Rione Piaggio • Presepe vivente con antichi mestieri; dalle 15:30 alle 20:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gravinae%20Nativitas&dates=20261219T153000%2F20261219T203000&details=evento%20tradizionale%20%E2%80%A2%20Gravina%20in%20Puglia%20%E2%80%A2%20Rione%20Piaggio%20%E2%80%A2%20Presepe%20vivente%20con%20antichi%20mestieri%3B%20dalle%2015%3A30%20alle%2020%3A30&location=Rione%20Piaggio%2C%20Gravina%20in%20Puglia&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://hub.sballando.it/evento/153"
       },
       {
         "title": "Presepe di Luce",
@@ -1522,6 +1675,15 @@
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
       },
       {
+        "title": "Presepe Vivente nei Sassi",
+        "subtitle": "Domenica 20 dicembre",
+        "dateTime": "2026-12-20T00:00",
+        "text": "evento tradizionale • Matera • Sasso Caveoso • XVI edizione “Vera Fratellanza”, percorso di 1,5 km con oltre 200 figuranti",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20nei%20Sassi&dates=20261220%2F20261221&details=evento%20tradizionale%20%E2%80%A2%20Matera%20%E2%80%A2%20Sasso%20Caveoso%20%E2%80%A2%20XVI%20edizione%20%E2%80%9CVera%20Fratellanza%E2%80%9D%2C%20percorso%20di%201%2C5%20km%20con%20oltre%20200%20figuranti&location=Sasso%20Caveoso%2C%20Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://events.materawelcome.it/events/view/teatro/8718/xvi_edizione_presepe_vivente_nei_sassi_di_matera?nav=1&sez=prossimi"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "Domenica 20 dicembre, ore 09:00",
         "dateTime": "2026-12-20T09:00",
@@ -1565,6 +1727,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261220T100000%2F20261220T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2010%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
+      },
+      {
+        "title": "Gravinae Nativitas",
+        "subtitle": "Domenica 20 dicembre, ore 15:30",
+        "dateTime": "2026-12-20T15:30",
+        "text": "evento tradizionale • Gravina in Puglia • Rione Piaggio • Presepe vivente con antichi mestieri; dalle 15:30 alle 20:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gravinae%20Nativitas&dates=20261220T153000%2F20261220T203000&details=evento%20tradizionale%20%E2%80%A2%20Gravina%20in%20Puglia%20%E2%80%A2%20Rione%20Piaggio%20%E2%80%A2%20Presepe%20vivente%20con%20antichi%20mestieri%3B%20dalle%2015%3A30%20alle%2020%3A30&location=Rione%20Piaggio%2C%20Gravina%20in%20Puglia&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://hub.sballando.it/evento/153"
       },
       {
         "title": "Presepe di Luce",
