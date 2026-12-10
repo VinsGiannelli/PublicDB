@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-09T21:21:42.124Z",
+  "lastModifiedDate": "2026-12-10T09:21:53.057Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T21:21:42.124Z",
@@ -258,7 +258,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-09T17:13:34.363Z",
+    "lastModifiedDate": "2026-12-10T09:21:53.057Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -355,8 +355,8 @@
       "Coro"
     ],
     "sagreExecution": {
-      "lastCompletedStep": "O2",
-      "lastCompletedAt": "2026-12-09T17:06:01.247Z",
+      "lastCompletedStep": "O3",
+      "lastCompletedAt": "2026-12-10T09:21:53.057Z",
       "cycleDate": "2026-12-09",
       "watchlistHash": null
     },
@@ -367,105 +367,6 @@
       "watchlistHash": null
     },
     "items": [
-      {
-        "title": "Illuminandia – Le Avventure di Pinocchio",
-        "subtitle": "Mercoledì 9 dicembre",
-        "dateTime": "2026-12-09T00:00",
-        "text": "evento tradizionale • Monopoli • Piazza Vittorio Emanuele II e centro storico • Percorso di luminarie natalizie; dall’imbrunire fino alle 24:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261209%2F20261210&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
-      },
-      {
-        "title": "Mercatino di Natale",
-        "subtitle": "Mercoledì 9 dicembre",
-        "dateTime": "2026-12-09T00:00",
-        "text": "mercatino • Conversano • Piazza Aldo Moro • Sei casette in legno, prodotti e idee regalo",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20Natale&dates=20261209%2F20261210&details=mercatino%20%E2%80%A2%20Conversano%20%E2%80%A2%20Piazza%20Aldo%20Moro%20%E2%80%A2%20Sei%20casette%20in%20legno%2C%20prodotti%20e%20idee%20regalo&location=Piazza%20Aldo%20Moro%2C%20Conversano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790"
-      },
-      {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Mercoledì 9 dicembre",
-        "dateTime": "2026-12-09T00:00",
-        "text": "mercatino • Alberobello • Piazza del Popolo • Prodotti enogastronomici",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261209%2F20261210&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Prodotti%20enogastronomici&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
-      },
-      {
-        "title": "Villaggio del Gusto",
-        "subtitle": "Mercoledì 9 dicembre, ore 09:00",
-        "dateTime": "2026-12-09T09:00",
-        "text": "mercatino • Bari • Piazza Umberto I • Stand gastronomici, artigianato e prodotti tipici; dalle 09:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261209T090000%2F20261209T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
-      },
-      {
-        "title": "Matera Christmas Village",
-        "subtitle": "Mercoledì 9 dicembre, ore 10:00",
-        "dateTime": "2026-12-09T10:00",
-        "text": "mercatino • Matera • Piazza Vittorio Veneto e via Luigi La Vista • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261209T100000%2F20261210T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Mercatini di Natale sulla Muraglia",
-        "subtitle": "Mercoledì 9 dicembre, ore 10:00",
-        "dateTime": "2026-12-09T10:00",
-        "text": "mercatino • Bari • Via Venezia, Bari Vecchia • 22 casette dedicate ad artigianato, idee regalo e specialità natalizie; dalle 10:00 alle 22:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261209T100000%2F20261209T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%2022%20casette%20dedicate%20ad%20artigianato%2C%20idee%20regalo%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/bari/mercatino-natalizio-2026-127906"
-      },
-      {
-        "title": "Mercatino Natalizio",
-        "subtitle": "Mercoledì 9 dicembre, ore 10:00",
-        "dateTime": "2026-12-09T10:00",
-        "text": "mercatino • Polignano a Mare • Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso • Casette di artigianato e prodotti enogastronomici, dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261209T100000%2F20261210T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%2C%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
-      },
-      {
-        "title": "Luci di Natale – Mercatini",
-        "subtitle": "Mercoledì 9 dicembre, ore 16:00",
-        "dateTime": "2026-12-09T16:00",
-        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Mercatini natalizi, dalle 16:00 alle 22:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%2C%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&dates=20261209T160000%2F20261209T220000&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://giraitalia.com/fiera/puglia/luci-natale-locorotondo-mercatini-avventure-pinocchio-17"
-      },
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "Mercoledì 9 dicembre, ore 16:00",
-        "dateTime": "2026-12-09T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261209T160000%2F20261209T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.dabetlemmeagerusalemme.it/presepe-vivente-e-presepe-di-luce-2026/"
-      },
-      {
-        "title": "Festa della Venuta – Madonna di Loreto",
-        "subtitle": "Mercoledì 9 dicembre, ore 17:30",
-        "dateTime": "2026-12-09T17:30",
-        "text": "evento tradizionale • Molfetta • Chiesa di Santa Teresa, Piazza Vittorio Emanuele • Rievocazione dei falò alle 17:30; celebrazione alle 19:00 e benedizione del fuoco; iniziativa Nato a Sud alle 19:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festa%20della%20Venuta%20%E2%80%93%20Madonna%20di%20Loreto&dates=20261209T173000%2F20261209T173000&details=evento%20tradizionale%20%E2%80%A2%20Molfetta%20%E2%80%A2%20Chiesa%20di%20Santa%20Teresa%2C%20Piazza%20Vittorio%20Emanuele%20%E2%80%A2%20Rievocazione%20dei%20fal%C3%B2%20alle%2017%3A30%3B%20celebrazione%20alle%2019%3A00%20e%20benedizione%20del%20fuoco%3B%20iniziativa%20Nato%20a%20Sud%20alle%2019%3A30&location=Chiesa%20di%20Santa%20Teresa%2C%20Piazza%20Vittorio%20Emanuele%2C%20Molfetta&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.molfettaviva.it/notizie/molfetta-celebra-la-madonna-di-loreto-due-giorni-di-appuntamenti-nella-chiesa-di-santa-teresa/"
-      },
-      {
-        "title": "I Presepi del Chiostro",
-        "subtitle": "Mercoledì 9 dicembre, ore 18:00",
-        "dateTime": "2026-12-09T18:00",
-        "text": "evento tradizionale • Fasano • Università del Tempo Libero (Portici) • Mostra internazionale di presepi, XIII edizione; dalle 18:00 alle 20:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261209T180000%2F20261209T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
-      },
       {
         "title": "Gospel Singers",
         "subtitle": "Mercoledì 9 dicembre, ore 19:30",
@@ -998,6 +899,15 @@
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=2"
       },
       {
+        "title": "Mercatino di Natale",
+        "subtitle": "Sabato 12 dicembre, ore 19:00",
+        "dateTime": "2026-12-12T19:00",
+        "text": "mercatino • Giovinazzo • Istituto Vittorio Emanuele II, Sala Marano e sale adiacenti • Manufatti artigianali, idee regalo, caffetteria, cioccolateria e caldarroste; dalle 19:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20Natale&dates=20261212T190000%2F20261212T190000&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%2C%20Sala%20Marano%20e%20sale%20adiacenti%20%E2%80%A2%20Manufatti%20artigianali%2C%20idee%20regalo%2C%20caffetteria%2C%20cioccolateria%20e%20caldarroste%3B%20dalle%2019%3A00&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Piazza%20Vittorio%20Emanuele%20II%2058%2C%20Giovinazzo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://apulica.it/eventi/mercatino-di-natale-giovinazzo-2026/"
+      },
+      {
         "title": "Black and Blues – Concerto di Natale",
         "subtitle": "Sabato 12 dicembre, ore 20:00",
         "dateTime": "2026-12-12T20:00",
@@ -1311,6 +1221,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=L%E2%80%99Inizio+%E2%80%93+Biagio+Antonacci+Tribute+Band&dates=20261213T1900%2F20261213T1900&details=live+%E2%80%A2+Bari+%E2%80%A2+Casa+delle+Culture%2C+Via+Barisano+da+Trani+15+%E2%80%A2+Cover+di+Stelle+con+tributo+dal+vivo+a+Biagio+Antonacci&location=Casa+delle+Culture%2C+Via+Barisano+da+Trani+15%2C+Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.eventivicino.it/evento/la-rassegna-cover-di-stelle-approda-al-teatro-della-casa-delle-culture-cover-band-l-inizio-biagio-antonacci-tribute-band-segue-cabaret-de-la-paranza-con-gli-attori-nino-marena-elvira-leone-5e7d86fd"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Domenica 13 dicembre, ore 19:00",
+        "dateTime": "2026-12-13T19:00",
+        "text": "mercatino • Giovinazzo • Istituto Vittorio Emanuele II, Sala Marano e sale adiacenti • Manufatti artigianali, idee regalo, caffetteria, cioccolateria e caldarroste; dalle 19:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20Natale&dates=20261213T190000%2F20261213T190000&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%2C%20Sala%20Marano%20e%20sale%20adiacenti%20%E2%80%A2%20Manufatti%20artigianali%2C%20idee%20regalo%2C%20caffetteria%2C%20cioccolateria%20e%20caldarroste%3B%20dalle%2019%3A00&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Piazza%20Vittorio%20Emanuele%20II%2058%2C%20Giovinazzo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://apulica.it/eventi/mercatino-di-natale-giovinazzo-2026/"
       },
       {
         "title": "Sing Noel",
@@ -2069,6 +1988,15 @@
         "linkDettagliEvento": "https://www.midnightpublive.com/event/rock-80s/"
       },
       {
+        "title": "Dolce Natale",
+        "subtitle": "Sabato 19 dicembre",
+        "dateTime": "2026-12-19T00:00",
+        "text": "sagra • Acquaviva delle Fonti • Piazza dei Martiri del 1799 • Serata enogastronomica organizzata dalla Pro Loco Curtomartino",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dolce%20Natale&dates=20261219%2F20261220&details=sagra%20%E2%80%A2%20Acquaviva%20delle%20Fonti%20%E2%80%A2%20Piazza%20dei%20Martiri%20del%201799%20%E2%80%A2%20Serata%20enogastronomica%20organizzata%20dalla%20Pro%20Loco%20Curtomartino&location=Piazza%20dei%20Martiri%20del%201799%2C%20Acquaviva%20delle%20Fonti&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.acquaviva.ba.it/area_letturaNotizia/639925/pagsistema.html"
+      },
+      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Sabato 19 dicembre",
         "dateTime": "2026-12-19T00:00",
@@ -2078,6 +2006,15 @@
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
       },
       {
+        "title": "Mercatini di Natale",
+        "subtitle": "Sabato 19 dicembre",
+        "dateTime": "2026-12-19T00:00",
+        "text": "mercatino • Bari • Parrocchia San Giuseppe, Largo Monsignor Curi • Mercatini di Natale a cura della Parrocchia",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&dates=20261219%2F20261220&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Parrocchia%20San%20Giuseppe%2C%20Largo%20Monsignor%20Curi%20%E2%80%A2%20Mercatini%20di%20Natale%20a%20cura%20della%20Parrocchia&location=Parrocchia%20San%20Giuseppe%2C%20Largo%20Monsignor%20Curi%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.nataleabari.it/eventi/mercatini-di-natale/"
+      },
+      {
         "title": "Mercatino di Natale",
         "subtitle": "Sabato 19 dicembre",
         "dateTime": "2026-12-19T00:00",
@@ -2085,6 +2022,15 @@
         "logo": "MERCATINO",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261219T00%3A00%2F20261220&ctz=Europe%2FRome"
+      },
+      {
+        "title": "O’Presepio",
+        "subtitle": "Sabato 19 dicembre",
+        "dateTime": "2026-12-19T00:00",
+        "text": "evento tradizionale • Altamura • Giardini della Parrocchia Maria Madre della Chiesa, Carmine Nuovo • Presepe vivente napoletano con mercatini, spettacoli e area food",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=O%E2%80%99Presepio&dates=20261219%2F20261220&details=evento%20tradizionale%20%E2%80%A2%20Altamura%20%E2%80%A2%20Giardini%20della%20Parrocchia%20Maria%20Madre%20della%20Chiesa%2C%20Carmine%20Nuovo%20%E2%80%A2%20Presepe%20vivente%20napoletano%20con%20mercatini%2C%20spettacoli%20e%20area%20food&location=Giardini%20della%20Parrocchia%20Maria%20Madre%20della%20Chiesa%2C%20Carmine%20Nuovo%2C%20Altamura&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://trovasagre.com/evento/opresepio-il-presepe-vivente-napoletano-di-altamura-altamura-ba-2026"
       },
       {
         "title": "Presepe Vivente nei Sassi",
@@ -2103,6 +2049,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261219%2F20261220&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+      },
+      {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Sabato 19 dicembre, ore 09:00",
+        "dateTime": "2026-12-19T09:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio della Confartigianato; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261219T090000%2F20261219T210000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20della%20Confartigianato%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
       },
       {
         "title": "Villaggio del Gusto",
@@ -2177,6 +2132,15 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
+        "title": "Dolce Puglia",
+        "subtitle": "Sabato 19 dicembre, ore 17:00",
+        "dateTime": "2026-12-19T17:00",
+        "text": "sagra • Gioia del Colle • 36° Stormo Caccia • XX edizione dedicata a vini dolci ed eccellenze agroalimentari; talk show alle 17:00 e degustazioni dalle 20:00; accesso con accredito",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dolce%20Puglia&dates=20261219T170000%2F20261219T170000&details=sagra%20%E2%80%A2%20Gioia%20del%20Colle%20%E2%80%A2%2036%C2%B0%20Stormo%20Caccia%20%E2%80%A2%20XX%20edizione%20dedicata%20a%20vini%20dolci%20ed%20eccellenze%20agroalimentari%3B%20talk%20show%20alle%2017%3A00%20e%20degustazioni%20dalle%2020%3A00%3B%20accesso%20con%20accredito&location=36%C2%B0%20Stormo%20Caccia%2C%20Gioia%20del%20Colle&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sommelierpuglia.it/dolcepuglia26/"
+      },
+      {
         "title": "Borgo del Natale",
         "subtitle": "Sabato 19 dicembre, ore 17:30",
         "dateTime": "2026-12-19T17:30",
@@ -2204,6 +2168,15 @@
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=2"
       },
       {
+        "title": "Mercatino di Natale",
+        "subtitle": "Sabato 19 dicembre, ore 19:00",
+        "dateTime": "2026-12-19T19:00",
+        "text": "mercatino • Giovinazzo • Istituto Vittorio Emanuele II, Sala Marano e sale adiacenti • Manufatti artigianali, idee regalo, caffetteria, cioccolateria e caldarroste; dalle 19:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20Natale&dates=20261219T190000%2F20261219T190000&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%2C%20Sala%20Marano%20e%20sale%20adiacenti%20%E2%80%A2%20Manufatti%20artigianali%2C%20idee%20regalo%2C%20caffetteria%2C%20cioccolateria%20e%20caldarroste%3B%20dalle%2019%3A00&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Piazza%20Vittorio%20Emanuele%20II%2058%2C%20Giovinazzo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://apulica.it/eventi/mercatino-di-natale-giovinazzo-2026/"
+      },
+      {
         "title": "Facciamo la pace – Canzoni contro la guerra",
         "subtitle": "Sabato 19 dicembre, ore 19:30",
         "dateTime": "2026-12-19T19:30",
@@ -2211,6 +2184,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Facciamo%20la%20pace%20%E2%80%93%20Canzoni%20contro%20la%20guerra&dates=20261219T1930%2F20261219T1930&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Auditorium%20della%20Biblioteca%20Nazionale%20%E2%80%A2%20Concerto%20di%20Natale%20con%20EurOrchestra%20da%20Camera%20di%20Bari&location=Auditorium%20della%20Biblioteca%20Nazionale%2C%20Via%20Pietro%20Oreste%2045%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://bibliotecanazionalebari.cultura.gov.it/images/2026/Concerti_in_Biblioteca/locandina%20-%20agg%2020260529.pdf#page=1"
+      },
+      {
+        "title": "Presepe Vivente di Palombaio",
+        "subtitle": "Sabato 19 dicembre, ore 20:00",
+        "dateTime": "2026-12-19T20:00",
+        "text": "evento tradizionale • Bitonto • Parco Vacca, Palombaio • Presepe vivente organizzato dall’ANSPI San Gaspare Bertoni",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20di%20Palombaio&dates=20261219T200000%2F20261219T200000&details=evento%20tradizionale%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Parco%20Vacca%2C%20Palombaio%20%E2%80%A2%20Presepe%20vivente%20organizzato%20dall%E2%80%99ANSPI%20San%20Gaspare%20Bertoni&location=Parco%20Vacca%2C%20Palombaio%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
       },
       {
         "title": "Danno & DJ Craim",
@@ -2258,6 +2240,15 @@
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261220T00%3A00%2F20261221&ctz=Europe%2FRome"
       },
       {
+        "title": "O’Presepio",
+        "subtitle": "Domenica 20 dicembre",
+        "dateTime": "2026-12-20T00:00",
+        "text": "evento tradizionale • Altamura • Giardini della Parrocchia Maria Madre della Chiesa, Carmine Nuovo • Presepe vivente napoletano con mercatini, spettacoli e area food",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=O%E2%80%99Presepio&dates=20261220%2F20261221&details=evento%20tradizionale%20%E2%80%A2%20Altamura%20%E2%80%A2%20Giardini%20della%20Parrocchia%20Maria%20Madre%20della%20Chiesa%2C%20Carmine%20Nuovo%20%E2%80%A2%20Presepe%20vivente%20napoletano%20con%20mercatini%2C%20spettacoli%20e%20area%20food&location=Giardini%20della%20Parrocchia%20Maria%20Madre%20della%20Chiesa%2C%20Carmine%20Nuovo%2C%20Altamura&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://trovasagre.com/evento/opresepio-il-presepe-vivente-napoletano-di-altamura-altamura-ba-2026"
+      },
+      {
         "title": "Presepe Vivente nei Sassi",
         "subtitle": "Domenica 20 dicembre",
         "dateTime": "2026-12-20T00:00",
@@ -2274,6 +2265,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261220%2F20261221&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+      },
+      {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Domenica 20 dicembre, ore 09:00",
+        "dateTime": "2026-12-20T09:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio della Confartigianato; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261220T090000%2F20261220T210000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20della%20Confartigianato%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
       },
       {
         "title": "Villaggio del Gusto",
@@ -2384,6 +2384,33 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
+        "title": "Mercato della Terra Slow Food",
+        "subtitle": "Domenica 20 dicembre, ore 18:00",
+        "dateTime": "2026-12-20T18:00",
+        "text": "mercatino • Bitonto • Piazza San Pio • Mercato della Terra Slow Food organizzato dall’Assessorato all’Agricoltura",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercato%20della%20Terra%20Slow%20Food&dates=20261220T180000%2F20261220T180000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Piazza%20San%20Pio%20%E2%80%A2%20Mercato%20della%20Terra%20Slow%20Food%20organizzato%20dall%E2%80%99Assessorato%20all%E2%80%99Agricoltura&location=Piazza%20San%20Pio%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
+      },
+      {
+        "title": "Presepe Vivente di Palombaio",
+        "subtitle": "Domenica 20 dicembre, ore 18:00",
+        "dateTime": "2026-12-20T18:00",
+        "text": "evento tradizionale • Bitonto • Parco Vacca, Palombaio • Presepe vivente organizzato dall’ANSPI San Gaspare Bertoni",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20di%20Palombaio&dates=20261220T180000%2F20261220T180000&details=evento%20tradizionale%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Parco%20Vacca%2C%20Palombaio%20%E2%80%A2%20Presepe%20vivente%20organizzato%20dall%E2%80%99ANSPI%20San%20Gaspare%20Bertoni&location=Parco%20Vacca%2C%20Palombaio%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
+      },
+      {
+        "title": "Mercatino di Natale",
+        "subtitle": "Domenica 20 dicembre, ore 19:00",
+        "dateTime": "2026-12-20T19:00",
+        "text": "mercatino • Giovinazzo • Istituto Vittorio Emanuele II, Sala Marano e sale adiacenti • Manufatti artigianali, idee regalo, caffetteria, cioccolateria e caldarroste; dalle 19:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20Natale&dates=20261220T190000%2F20261220T190000&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%2C%20Sala%20Marano%20e%20sale%20adiacenti%20%E2%80%A2%20Manufatti%20artigianali%2C%20idee%20regalo%2C%20caffetteria%2C%20cioccolateria%20e%20caldarroste%3B%20dalle%2019%3A00&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Piazza%20Vittorio%20Emanuele%20II%2058%2C%20Giovinazzo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://apulica.it/eventi/mercatino-di-natale-giovinazzo-2026/"
+      },
+      {
         "title": "Cantautori a Natale",
         "subtitle": "Domenica 20 dicembre, ore 20:30",
         "dateTime": "2026-12-20T20:30",
@@ -2418,6 +2445,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261221%2F20261222&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+      },
+      {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Lunedì 21 dicembre, ore 09:00",
+        "dateTime": "2026-12-21T09:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio della Confartigianato; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261221T090000%2F20261221T210000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20della%20Confartigianato%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
       },
       {
         "title": "Villaggio del Gusto",
@@ -2483,6 +2519,15 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
+        "title": "Mercatino di Natale",
+        "subtitle": "Lunedì 21 dicembre, ore 19:00",
+        "dateTime": "2026-12-21T19:00",
+        "text": "mercatino • Giovinazzo • Istituto Vittorio Emanuele II, Sala Marano e sale adiacenti • Manufatti artigianali, idee regalo, caffetteria, cioccolateria e caldarroste; dalle 19:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20Natale&dates=20261221T190000%2F20261221T190000&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%2C%20Sala%20Marano%20e%20sale%20adiacenti%20%E2%80%A2%20Manufatti%20artigianali%2C%20idee%20regalo%2C%20caffetteria%2C%20cioccolateria%20e%20caldarroste%3B%20dalle%2019%3A00&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Piazza%20Vittorio%20Emanuele%20II%2058%2C%20Giovinazzo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://apulica.it/eventi/mercatino-di-natale-giovinazzo-2026/"
+      },
+      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Martedì 22 dicembre",
         "dateTime": "2026-12-22T00:00",
@@ -2508,6 +2553,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261222%2F20261223&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+      },
+      {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Martedì 22 dicembre, ore 09:00",
+        "dateTime": "2026-12-22T09:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio della Confartigianato; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261222T090000%2F20261222T210000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20della%20Confartigianato%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
       },
       {
         "title": "Villaggio del Gusto",
@@ -2618,6 +2672,15 @@
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=7"
       },
       {
+        "title": "Tradizioni sotto l’albero",
+        "subtitle": "Mercoledì 23 dicembre",
+        "dateTime": "2026-12-23T00:00",
+        "text": "mercatino • Bari • Piazzetta dei Papi • Mercatino e animazione",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tradizioni%20sotto%20l%E2%80%99albero&dates=20261223%2F20261224&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazzetta%20dei%20Papi%20%E2%80%A2%20Mercatino%20e%20animazione&location=Piazzetta%20dei%20Papi%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.nataleabari.it/eventi/tradizioni-sotto-lalbero/"
+      },
+      {
         "title": "Villaggio Enogastronomico",
         "subtitle": "Mercoledì 23 dicembre",
         "dateTime": "2026-12-23T00:00",
@@ -2625,6 +2688,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261223%2F20261224&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
+      },
+      {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Mercoledì 23 dicembre, ore 09:00",
+        "dateTime": "2026-12-23T09:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio della Confartigianato; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261223T090000%2F20261223T210000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20della%20Confartigianato%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
       },
       {
         "title": "Villaggio del Gusto",
@@ -2688,6 +2760,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261223T160000%2F20261223T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
+      },
+      {
+        "title": "Botteghe delle Mani",
+        "subtitle": "Giovedì 24 dicembre, ore 09:00",
+        "dateTime": "2026-12-24T09:00",
+        "text": "mercatino • Bitonto • Villa Comunale • Mercatino artigianale natalizio della Confartigianato; dalle 09:00 alle 13:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261224T090000%2F20261224T130000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20della%20Confartigianato%3B%20dalle%2009%3A00%20alle%2013%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
       }
     ]
   }
