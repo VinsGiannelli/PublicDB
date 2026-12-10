@@ -1,5 +1,5 @@
 {
-    "lastModifiedDate":  "2026-12-10T12:20:59.248Z",
+    "lastModifiedDate":  "2026-12-10T16:54:21.752Z",
     "timezone":  "Europe/Rome",
     "games":  {
                   "lastModifiedDate":  "2026-12-09T21:21:42.124Z",
@@ -258,7 +258,7 @@
                             ]
               },
     "eventi":  {
-                   "lastModifiedDate":  "2026-12-10T12:20:59.248Z",
+                   "lastModifiedDate":  "2026-12-10T16:54:21.752Z",
                    "watchlist":  [
                                      "Midnight Pub Live — Matera",
                                      "Chorìa - Note di Puglia — Bari",
@@ -359,8 +359,8 @@
                                      "Coro"
                                  ],
                    "sagreExecution":  {
-                                          "lastCompletedStep":  "O1",
-                                          "lastCompletedAt":  "2026-12-10T12:13:21.835Z",
+                                          "lastCompletedStep":  "O2",
+                                          "lastCompletedAt":  "2026-12-10T16:54:21.752Z",
                                           "cycleDate":  "2026-12-10",
                                           "watchlistHash":  null
                                       },
@@ -2235,6 +2235,15 @@
                                      "linkDettagliEvento":  "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=13"
                                  },
                                  {
+                                     "title":  "Mercatini di Natale",
+                                     "subtitle":  "Sabato 19 dicembre, ore 15:00",
+                                     "dateTime":  "2026-12-19T15:00",
+                                     "text":  "mercatino • Mola di Bari • Tenuta Pinto, Via Chiancarelle 13 • Mercatini natalizi; ingresso intero online €6, gratuito fino a 9 anni",
+                                     "logo":  "MERCATINO",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE\u0026text=Mercatini%20di%20Natale\u0026dates=20261219T150000%2F20261219T150000\u0026details=mercatino%20%E2%80%A2%20Mola%20di%20Bari%20%E2%80%A2%20Tenuta%20Pinto%2C%20Via%20Chiancarelle%2013%20%E2%80%A2%20Mercatini%20natalizi%3B%20ingresso%20intero%20online%20%E2%82%AC6%2C%20gratuito%20fino%20a%209%20anni\u0026location=Tenuta%20Pinto%2C%20Via%20Chiancarelle%2013%2C%20Mola%20di%20Bari\u0026ctz=Europe%2FRome",
+                                     "linkDettagliEvento":  "https://www.apuliaticket.it/evento/mola-di-bari/mercatini-di-natale-2026/111"
+                                 },
+                                 {
                                      "title":  "Gravinae Nativitas",
                                      "subtitle":  "Sabato 19 dicembre, ore 15:30",
                                      "dateTime":  "2026-12-19T15:30",
@@ -2287,6 +2296,15 @@
                                      "logo":  "LIVE",
                                      "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE\u0026text=Gli%20Amici%20di%20Carletto\u0026dates=20261219T1900%2F20261219T1900\u0026details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Garibaldi%20%E2%80%A2%20Music%20live%20al%20Villaggio%20di%20Natale\u0026location=Piazza%20Garibaldi%2C%20Bari\u0026ctz=Europe%2FRome",
                                      "linkDettagliEvento":  "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=2"
+                                 },
+                                 {
+                                     "title":  "La via delle Propaggini – Il Cammino di San Ceppone",
+                                     "subtitle":  "Sabato 19 dicembre, ore 19:00",
+                                     "dateTime":  "2026-12-19T19:00",
+                                     "text":  "evento tradizionale • Putignano • centro storico, da Porta Nuova a Piazza Plebiscito • Percorso teatrale itinerante sulle origini e il significato delle Propaggini; sessioni 19:00–21:15 e 21:30–23:30",
+                                     "logo":  "TRADIZIONE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE\u0026text=La%20via%20delle%20Propaggini%20%E2%80%93%20Il%20Cammino%20di%20San%20Ceppone\u0026dates=20261219T190000%2F20261219T233000\u0026details=evento%20tradizionale%20%E2%80%A2%20Putignano%20%E2%80%A2%20centro%20storico%2C%20da%20Porta%20Nuova%20a%20Piazza%20Plebiscito%20%E2%80%A2%20Percorso%20teatrale%20itinerante%20sulle%20origini%20e%20il%20significato%20delle%20Propaggini%3B%20sessioni%2019%3A00%E2%80%9321%3A15%20e%2021%3A30%E2%80%9323%3A30\u0026location=Centro%20storico%2C%20Putignano\u0026ctz=Europe%2FRome",
+                                     "linkDettagliEvento":  "https://www.comune.putignano.ba.it/anteprima/novita_3430.html"
                                  },
                                  {
                                      "title":  "Mercatino di Natale",
@@ -2496,6 +2514,15 @@
                                      "linkDettagliEvento":  "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=11"
                                  },
                                  {
+                                     "title":  "Mercatini di Natale",
+                                     "subtitle":  "Domenica 20 dicembre, ore 11:00",
+                                     "dateTime":  "2026-12-20T11:00",
+                                     "text":  "mercatino • Mola di Bari • Tenuta Pinto, Via Chiancarelle 13 • Mercatini natalizi; ingresso intero online €6, gratuito fino a 9 anni",
+                                     "logo":  "MERCATINO",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE\u0026text=Mercatini%20di%20Natale\u0026dates=20261220T110000%2F20261220T110000\u0026details=mercatino%20%E2%80%A2%20Mola%20di%20Bari%20%E2%80%A2%20Tenuta%20Pinto%2C%20Via%20Chiancarelle%2013%20%E2%80%A2%20Mercatini%20natalizi%3B%20ingresso%20intero%20online%20%E2%82%AC6%2C%20gratuito%20fino%20a%209%20anni\u0026location=Tenuta%20Pinto%2C%20Via%20Chiancarelle%2013%2C%20Mola%20di%20Bari\u0026ctz=Europe%2FRome",
+                                     "linkDettagliEvento":  "https://www.apuliaticket.it/evento/mola-di-bari/mercatini-di-natale-2026/111"
+                                 },
+                                 {
                                      "title":  "Concerto musicale natalizio",
                                      "subtitle":  "Domenica 20 dicembre, ore 11:30",
                                      "dateTime":  "2026-12-20T11:30",
@@ -2566,6 +2593,15 @@
                                      "logo":  "TRADIZIONE",
                                      "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE\u0026text=Presepe%20Vivente%20di%20Palombaio\u0026dates=20261220T180000%2F20261220T180000\u0026details=evento%20tradizionale%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Parco%20Vacca%2C%20Palombaio%20%E2%80%A2%20Presepe%20vivente%20organizzato%20dall%E2%80%99ANSPI%20San%20Gaspare%20Bertoni\u0026location=Parco%20Vacca%2C%20Palombaio%2C%20Bitonto\u0026ctz=Europe%2FRome",
                                      "linkDettagliEvento":  "https://iltaccodibacco.it/puglia/eventi/340095.html"
+                                 },
+                                 {
+                                     "title":  "La via delle Propaggini – Il Cammino di San Ceppone",
+                                     "subtitle":  "Domenica 20 dicembre, ore 19:00",
+                                     "dateTime":  "2026-12-20T19:00",
+                                     "text":  "evento tradizionale • Putignano • centro storico, da Porta Nuova a Piazza Plebiscito • Percorso teatrale itinerante sulle origini e il significato delle Propaggini; dalle 19:00 alle 21:30",
+                                     "logo":  "TRADIZIONE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE\u0026text=La%20via%20delle%20Propaggini%20%E2%80%93%20Il%20Cammino%20di%20San%20Ceppone\u0026dates=20261220T190000%2F20261220T213000\u0026details=evento%20tradizionale%20%E2%80%A2%20Putignano%20%E2%80%A2%20centro%20storico%2C%20da%20Porta%20Nuova%20a%20Piazza%20Plebiscito%20%E2%80%A2%20Percorso%20teatrale%20itinerante%20sulle%20origini%20e%20il%20significato%20delle%20Propaggini%3B%20dalle%2019%3A00%20alle%2021%3A30\u0026location=Centro%20storico%2C%20Putignano\u0026ctz=Europe%2FRome",
+                                     "linkDettagliEvento":  "https://www.comune.putignano.ba.it/anteprima/novita_3430.html"
                                  },
                                  {
                                      "title":  "Mercatino di Natale",
