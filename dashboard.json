@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-10T09:30:02.220Z",
+  "lastModifiedDate": "2026-12-10T12:13:21.835Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T21:21:42.124Z",
@@ -258,7 +258,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-10T09:30:02.220Z",
+    "lastModifiedDate": "2026-12-10T12:13:21.835Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -355,9 +355,9 @@
       "Coro"
     ],
     "sagreExecution": {
-      "lastCompletedStep": "O3",
-      "lastCompletedAt": "2026-12-10T09:21:53.057Z",
-      "cycleDate": "2026-12-09",
+      "lastCompletedStep": "O1",
+      "lastCompletedAt": "2026-12-10T12:13:21.835Z",
+      "cycleDate": "2026-12-10",
       "watchlistHash": null
     },
     "concertiExecution": {
@@ -1302,6 +1302,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20Natale&dates=20261213T190000%2F20261213T190000&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%2C%20Sala%20Marano%20e%20sale%20adiacenti%20%E2%80%A2%20Manufatti%20artigianali%2C%20idee%20regalo%2C%20caffetteria%2C%20cioccolateria%20e%20caldarroste%3B%20dalle%2019%3A00&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Piazza%20Vittorio%20Emanuele%20II%2058%2C%20Giovinazzo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://apulica.it/eventi/mercatino-di-natale-giovinazzo-2026/"
+      },
+      {
+        "title": "XXIV Sagra degli Occhietti di Santa Lucia",
+        "subtitle": "Domenica 13 dicembre, ore 19:30",
+        "dateTime": "2026-12-13T19:30",
+        "text": "sagra • Triggiano • Borgo antico • Degustazione degli occhietti glassati e specialità della cucina tipica triggianese; dalle 19:30",
+        "logo": "SAGRA",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=XXIV+Sagra+degli+Occhietti+di+Santa+Lucia&details=sagra+%E2%80%A2+Triggiano+%E2%80%A2+Borgo+antico+%E2%80%A2+Degustazione+degli+occhietti+glassati+e+specialit%C3%A0+della+cucina+tipica+triggianese%3B+dalle+19%3A30&location=Borgo+antico%2C+Triggiano&dates=20261213T193000%2F20261213T193000&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.caminvattin.it/event/la-sagra-degli-occhietti-di-santa-lucia-torna-a-triggiano-una-serata-tra-sapori-musica-radici-e-tradizioni/"
       },
       {
         "title": "Sing Noel",
