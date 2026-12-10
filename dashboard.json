@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-10T09:21:53.057Z",
+  "lastModifiedDate": "2026-12-10T09:30:02.220Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T21:21:42.124Z",
@@ -258,7 +258,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-10T09:21:53.057Z",
+    "lastModifiedDate": "2026-12-10T09:30:02.220Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -361,21 +361,12 @@
       "watchlistHash": null
     },
     "concertiExecution": {
-      "lastCompletedStep": "O3",
-      "lastCompletedAt": "2026-12-09T17:13:34.363Z",
-      "cycleDate": "2026-12-09",
+      "lastCompletedStep": "O1",
+      "lastCompletedAt": "2026-12-10T09:30:02.220Z",
+      "cycleDate": "2026-12-10",
       "watchlistHash": null
     },
     "items": [
-      {
-        "title": "Gospel Singers",
-        "subtitle": "Mercoledì 9 dicembre, ore 19:30",
-        "dateTime": "2026-12-09T19:30",
-        "text": "live • Bari • Chiesa San Paolo, quartiere San Paolo • Concerto di musica gospel",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gospel+Singers&dates=20261209T1930%2F20261209T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+San+Paolo%2C+quartiere+San+Paolo+%E2%80%A2+Concerto+di+musica+gospel&location=Chiesa+San+Paolo%2C+quartiere+San+Paolo%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
-      },
       {
         "title": "Festa di Santa Lucia",
         "subtitle": "Giovedì 10 dicembre",
@@ -521,6 +512,15 @@
         "linkDettagliEvento": "https://www.comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
       },
       {
+        "title": "Bach 'n' Roll",
+        "subtitle": "Giovedì 10 dicembre, ore 20:00",
+        "dateTime": "2026-12-10T20:00",
+        "text": "live • Giovinazzo • Teatro Odeion, Fondazione Defeo Trapani • Racconto musicale sul rock progressivo con musica dal vivo",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bach+%27n%27+Roll&dates=20261210T2000%2F20261210T2200&details=live+%E2%80%A2+Giovinazzo+%E2%80%A2+Teatro+Odeion%2C+Fondazione+Defeo+Trapani+%E2%80%A2+Racconto+musicale+sul+rock+progressivo+con+musica+dal+vivo&location=Teatro+Odeion%2C+Via+delle+Filatrici+32%2C+Giovinazzo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/336204.html"
+      },
+      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "Venerdì 11 dicembre",
         "dateTime": "2026-12-11T00:00",
@@ -629,6 +629,15 @@
         "linkDettagliEvento": "https://www.giraitalia.com/sagra/puglia/spectacularis-terlizzi?da=lista"
       },
       {
+        "title": "Apulia Folk Ensemble",
+        "subtitle": "Venerdì 11 dicembre, ore 19:00",
+        "dateTime": "2026-12-11T19:00",
+        "text": "live • Bitonto • Parco Vacca, Palombaio • Concerto folk durante il Falò di Santa Lucia",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Apulia+Folk+Ensemble&dates=20261211T1900%2F20261211T1900&details=live+%E2%80%A2+Bitonto+%E2%80%A2+Parco+Vacca%2C+Palombaio+%E2%80%A2+Concerto+folk+durante+il+Fal%C3%B2+di+Santa+Lucia&location=Parco+Vacca%2C+Palombaio%2C+Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
+      },
+      {
         "title": "Olio Buono",
         "subtitle": "Venerdì 11 dicembre, ore 19:00",
         "dateTime": "2026-12-11T19:00",
@@ -656,6 +665,33 @@
         "linkDettagliEvento": "https://www.sassilive.it/events/concerto-mirabile-costellazione-con-il-trio-de-la-toscanini-prospettive-music-festival-di-lams-e-associazione-rocco-dambrosio-palazzo-viceconte-matera/"
       },
       {
+        "title": "Daniel Roth all’organo",
+        "subtitle": "Venerdì 11 dicembre, ore 20:30",
+        "dateTime": "2026-12-11T20:30",
+        "text": "live • Monopoli • Basilica Cattedrale Maria SS. della Madia • Concerto d’organo del festival Sit Laus Plena",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Daniel+Roth+all%E2%80%99organo&dates=20261211T2030%2F20261211T2231&details=live+%E2%80%A2+Monopoli+%E2%80%A2+Basilica+Cattedrale+Maria+SS.+della+Madia+%E2%80%A2+Concerto+d%E2%80%99organo+del+festival+Sit+Laus+Plena&location=Basilica+Cattedrale+Maria+SS.+della+Madia%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Vivere-il-Comune/Eventi/Il-Festival-Sit-Laus-Plena-ospita-il-maestro-Daniel-Roth-eccellenza-mondiale-dell-organo"
+      },
+      {
+        "title": "L’arte del Quartetto",
+        "subtitle": "Venerdì 11 dicembre, ore 20:30",
+        "dateTime": "2026-12-11T20:30",
+        "text": "live • Bari • Teatro Kursaal Santalucia • Quartetto Eos con musiche di Schumann e Bartók",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=L%E2%80%99arte+del+Quartetto&dates=20261211T2030%2F20261211T2030&details=live+%E2%80%A2+Bari+%E2%80%A2+Teatro+Kursaal+Santalucia+%E2%80%A2+Quartetto+Eos+con+musiche+di+Schumann+e+Bart%C3%B3k&location=Teatro+Kursaal+Santalucia%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.pugliaplanet.com/2026/12/07/venerdi-11-dicembre-al-teatro-kursaal-santalucia-il-quartetto-eos-per-larte-del-quartetto/"
+      },
+      {
+        "title": "La donna è mobile – Simona Molinari",
+        "subtitle": "Venerdì 11 dicembre, ore 20:30",
+        "dateTime": "2026-12-11T20:30",
+        "text": "live • Matera • Auditorium Gervasio • Spettacolo musicale con Simona Molinari e band",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La+donna+%C3%A8+mobile+%E2%80%93+Simona+Molinari&dates=20261211T2030%2F20261211T2030&details=live+%E2%80%A2+Matera+%E2%80%A2+Auditorium+Gervasio+%E2%80%A2+Spettacolo+musicale+con+Simona+Molinari+e+band&location=Auditorium+Gervasio%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sassilive.it/events/la-donna-e-mobile-spettacolo-musicale-e-teatrale-con-simona-molinari-auditorium-gervasio-matera/"
+      },
+      {
         "title": "Appuntamento senza fine",
         "subtitle": "Venerdì 11 dicembre, ore 21:00",
         "dateTime": "2026-12-11T21:00",
@@ -681,6 +717,24 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sherocks90s+%E2%80%93+Christmas+90+Night&dates=20261211T2100%2F20261211T2100&details=live+%E2%80%A2+Bari+%E2%80%A2+Phoenix+American+Bar+%26+Kitchen%2C+Via+Giulio+Petroni+104+%E2%80%A2+Tributo+live+alle+voci+femminili+degli+anni+Novanta&location=Phoenix+American+Bar+%26+Kitchen%2C+Via+Giulio+Petroni+104%2C+Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/339601.html"
+      },
+      {
+        "title": "Spaghetti Brothers",
+        "subtitle": "Venerdì 11 dicembre, ore 21:00",
+        "dateTime": "2026-12-11T21:00",
+        "text": "live • Bitonto • Via Lazzati, zona artigianale • Concerto nel programma We Christmas",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Spaghetti+Brothers&dates=20261211T2100%2F20261211T2100&details=live+%E2%80%A2+Bitonto+%E2%80%A2+Via+Lazzati%2C+zona+artigianale+%E2%80%A2+Concerto+nel+programma+We+Christmas&location=Via+Lazzati%2C+zona+artigianale%2C+Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
+      },
+      {
+        "title": "HaT in the Garret",
+        "subtitle": "Venerdì 11 dicembre, ore 21:30",
+        "dateTime": "2026-12-11T21:30",
+        "text": "live • Trani • Santo Graal, Via San Giorgio • Blues, country, folk e rock’n’roll dal vivo",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=HaT+in+the+Garret&dates=20261211T2130%2F20261211T2130&details=live+%E2%80%A2+Trani+%E2%80%A2+Santo+Graal%2C+Via+San+Giorgio+%E2%80%A2+Blues%2C+country%2C+folk+e+rock%E2%80%99n%E2%80%99roll+dal+vivo&location=Santo+Graal%2C+Via+San+Giorgio%2C+Trani&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/339590.html"
       },
       {
         "title": "Litfiba – Tribute Band",
@@ -926,6 +980,15 @@
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=6"
       },
       {
+        "title": "Dolcissime radici",
+        "subtitle": "Sabato 12 dicembre, ore 21:00",
+        "dateTime": "2026-12-12T21:00",
+        "text": "live • Mola di Bari • Palazzo Pesce, Sala Etrusca • Giovanna Carone, Leo Gadaleta e Vince Abbracciante tra musica antica e canzone italiana",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dolcissime+radici&dates=20261212T2100%2F20261212T2300&details=live+%E2%80%A2+Mola+di+Bari+%E2%80%A2+Palazzo+Pesce%2C+Sala+Etrusca+%E2%80%A2+Giovanna+Carone%2C+Leo+Gadaleta+e+Vince+Abbracciante+tra+musica+antica+e+canzone+italiana&location=Palazzo+Pesce%2C+Via+Van+Westerhout+24%2C+Mola+di+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://palazzopescelocationeventi.com/2026/10/08/12-dicembre-2026-dolcissime-radici-frescobaldi-tenco-landini-mina-cavalli-bovio-gazze/"
+      },
+      {
         "title": "Loveplay – Coldplay Tribute Band",
         "subtitle": "Sabato 12 dicembre, ore 21:00",
         "dateTime": "2026-12-12T21:00",
@@ -933,6 +996,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Loveplay+%E2%80%93+Coldplay+Tribute+Band&dates=20261212T2100%2F20261212T2100&details=live+%E2%80%A2+Bari+%E2%80%A2+Fix+It+Culture%2C+Viale+Luigi+Einaudi+60+%E2%80%A2+Tributo+dal+vivo+ai+Coldplay&location=Fix+It+Culture%2C+Viale+Luigi+Einaudi+60%2C+Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/339427.html"
+      },
+      {
+        "title": "Pink Floyd Experience",
+        "subtitle": "Sabato 12 dicembre, ore 21:00",
+        "dateTime": "2026-12-12T21:00",
+        "text": "live • Modugno • Grand Bistrot, Via X Marzo 82 • Eclipse of the Moon, cover band dei Pink Floyd",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pink+Floyd+Experience&dates=20261212T2100%2F20261213T0100&details=live+%E2%80%A2+Modugno+%E2%80%A2+Grand+Bistrot%2C+Via+X+Marzo+82+%E2%80%A2+Eclipse+of+the+Moon%2C+cover+band+dei+Pink+Floyd&location=Grand+Bistrot%2C+Via+X+Marzo+82%2C+Modugno&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338790.html"
       },
       {
         "title": "Quelli del secondo piano",
@@ -1248,6 +1320,24 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Massimo+Varini+Trio&dates=20261213T2030%2F20261213T2030&details=live+%E2%80%A2+Bari+%E2%80%A2+MAST+University%2C+Via+Edmondo+De+Amicis+31+%E2%80%A2+Concerto+con+Massimo+Varini%2C+Giuseppe+Grondona+e+Mario+Guarini&location=MAST+University%2C+Via+Edmondo+De+Amicis+31%2C+Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.rockol.it/concerto-massimo-varini-mast-university-via-edmondo-de-amicis-31-bari-ba-13-dicembre-2026-c-norogy97wd3"
+      },
+      {
+        "title": "Morfologie – Arching Sky + Simone Memè",
+        "subtitle": "Domenica 13 dicembre, ore 21:00",
+        "dateTime": "2026-12-13T21:00",
+        "text": "live • Conversano • Casa delle Arti • Performance audiovisiva con pianoforte, sassofono, batteria e visual dal vivo",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Morfologie+%E2%80%93+Arching+Sky+%2B+Simone+Mem%C3%A8&dates=20261213T2100%2F20261213T2300&details=live+%E2%80%A2+Conversano+%E2%80%A2+Casa+delle+Arti+%E2%80%A2+Performance+audiovisiva+con+pianoforte%2C+sassofono%2C+batteria+e+visual+dal+vivo&location=Casa+delle+Arti%2C+Vico+I+Donato+Jaia+14%2C+Conversano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.evients.com/events/morfologie-arching-sky-simone-meme/f8ba2db07bcb46268330bd95f16b97f5"
+      },
+      {
+        "title": "Superclassifica Sciò",
+        "subtitle": "Domenica 13 dicembre, ore 21:00",
+        "dateTime": "2026-12-13T21:00",
+        "text": "live • Bitonto • Piazza Cavour • Concerto nel programma Iconico Natale",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Superclassifica+Sci%C3%B2&dates=20261213T2100%2F20261213T2100&details=live+%E2%80%A2+Bitonto+%E2%80%A2+Piazza+Cavour+%E2%80%A2+Concerto+nel+programma+Iconico+Natale&location=Piazza+Cavour%2C+Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
