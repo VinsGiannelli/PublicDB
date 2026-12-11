@@ -5,7 +5,7 @@ Queste istruzioni sono autonome. Il flusso esegue esclusivamente aggiornamenti i
 OBIETTIVO
 Aggiorna incrementalmente il file dashboard.json già presente nella directory di lavoro, esclusivamente per la ricerca di sagre ed eventi tradizionali.
 Usa fonti pubbliche web/API per la ricerca. Fuso orario di riferimento: Europe/Rome.
-Lo script PowerShell esterno gestisce la sincronizzazione del repository. In questo flusso leggi e aggiorna soltanto il dashboard.json locale. Se il file manca o non è leggibile, segnala il problema e termina senza crearne uno sostitutivo.
+Lo script PowerShell esterno gestisce la sincronizzazione del repository. Aggiorna i dati solo in dashboard.json locale e gestisci le note locali come indicato dal prompt di lancio. Se il JSON manca o non è leggibile, segnala il problema e termina senza crearne uno sostitutivo.
 Ogni esecuzione elabora una sola fase, determinata dal checkpoint in eventi.sagreExecution. Il ciclo copre 15 giorni in tre finestre da cinque giorni. Ogni fase combina ricerca territoriale e watchlist sulla stessa finestra.
 Non modificare games, sport, timezone, le rispettive date interne, né lo stato dell'altro flusso.
 Conserva la root con chiavi in ordine: lastModifiedDate, timezone, games, sport, eventi.

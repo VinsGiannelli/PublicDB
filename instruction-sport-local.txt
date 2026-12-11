@@ -1,7 +1,7 @@
 ISTRUZIONI OPERATIVE LOCALI (WINDOWS) — SPORT
 
 OBIETTIVO
-Aggiorna la sezione sport di dashboard.json nella directory di lavoro, usando fonti pubbliche web/API. Lo script PowerShell esterno gestisce la sincronizzazione del repository. Leggi il JSON locale come UTF-8 e mantieni il documento completo nello strumento locale, senza stamparlo nel contesto. Se il file manca, non è leggibile o ha una struttura non valida, segnala il problema e termina.
+Aggiorna la sezione sport di dashboard.json nella directory di lavoro, usando fonti pubbliche web/API. Lo script PowerShell esterno gestisce la sincronizzazione del repository. Leggi il JSON locale come UTF-8 e mantieni il documento completo nello strumento locale, senza stamparlo nel contesto. Se il file manca, non è leggibile o ha una struttura non valida, segnala il problema e termina. Per le note locali usa le regole del prompt di lancio.
 
 RICERCA
 - Calcola in Europe/Rome l'intervallo inclusivo da oggi a oggi+14. Ricostruisci sport.items sull'intera finestra in una sola esecuzione. Gli item precedenti servono solo per il confronto, non come fonti.
