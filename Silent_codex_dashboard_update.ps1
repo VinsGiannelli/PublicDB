@@ -306,7 +306,7 @@ try {
     # Esecuzione a catena: 1) Sagre -> 2) Concerti -> 3) Sport
     $esitiIncompleti = @(
         Esegui-FlussoCodex -NomeFlusso "Sagre" -FileIstruzioni "instruction-sagre-local.txt" -CodexExe $codexExe
-        Esegui-FlussoCodex -NomeFlusso "Concerti" -FileIstruzioni "instruction-concerti-local.txt" -CodexExe $codexExe
+        Esegui-FlussoCodex -NomeFlusso "Concerti" -FileIstruzioni "instruction-concerti-local.txt" -CodexExe $codexExe -ReasoningEffort low
         Esegui-FlussoCodex -NomeFlusso "Sport" -FileIstruzioni "instruction-sport-local.txt" -CodexExe $codexExe -ReasoningEffort low
     )
 
