@@ -1,9 +1,21 @@
 {
-  "lastModifiedDate": "2026-12-11T12:19:28.791Z",
+  "lastModifiedDate": "2026-12-11T21:21:58.000Z",
   "timezone": "Europe/Rome",
   "games": {
-    "lastModifiedDate": "2026-12-09T21:21:42.124Z",
+    "lastModifiedDate": "2026-12-11T21:21:58.000Z",
     "items": [
+      {
+        "title": "ABRISS - Build to Destroy",
+        "subtitle": "Epic Games Store",
+        "text": "Puzzle fisico di costruzione e distruzione in scenari futuristici brutalisti: combina componenti, propulsori e altri dispositivi per abbattere strutture bersaglio attraverso soluzioni creative. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "createdDate": "2026-12-10",
+        "giveaway": false,
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671480/header.jpg",
+        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
+        "steamRating": "82%",
+        "steamPrice": null,
+        "steamUrl": "https://store.steampowered.com/app/1671480/"
+      },
       {
         "title": "Adventure Time: Pirates of the Enchiridion",
         "subtitle": "Amazon Luna Standard",
@@ -53,18 +65,6 @@
         "steamUrl": "https://store.steampowered.com/app/2747550/"
       },
       {
-        "title": "Call of Juarez: Gunslinger",
-        "subtitle": "Steam",
-        "text": "Sparatutto western in prima persona nei panni di un cacciatore di taglie, con duelli, scontri a fuoco, narrazione dinamica e incontri con celebri fuorilegge del Far West. Riscattabile gratuitamente e conservabile su Steam fino all'11 dicembre 2026 alle 19:00.",
-        "createdDate": "2026-12-09",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg",
-        "link": "https://store.steampowered.com/app/204450/",
-        "steamRating": "93%",
-        "steamPrice": "Gratis",
-        "steamUrl": "https://store.steampowered.com/app/204450/"
-      },
-      {
         "title": "Caravan SandWitch",
         "subtitle": "Amazon Games App",
         "text": "Avventura esplorativa fantascientifica su un pianeta desertico: guida un furgone, attraversa insediamenti e rovine, aiuta gli abitanti e cerca una persona scomparsa. Riscattabile con Amazon Prime tramite Amazon Games App fino al 16 dicembre 2026.",
@@ -99,6 +99,18 @@
         "steamRating": "84%",
         "steamPrice": "15,79€",
         "steamUrl": "https://store.steampowered.com/app/1861440/"
+      },
+      {
+        "title": "Crisis Line: London",
+        "subtitle": "Amazon Luna Standard",
+        "text": "Dramma interattivo con attori reali in cui interpreti un operatore delle emergenze londinesi, gestisci chiamate durante tre turni critici e prendi decisioni che influenzano le vicende. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-10",
+        "giveaway": false,
+        "imageUrl": "https://placehold.co/460x215?text=Crisis%20Line%3A%20London",
+        "link": "https://luna.amazon.com/",
+        "steamRating": null,
+        "steamPrice": null,
+        "steamUrl": null
       },
       {
         "title": "Dog Man: Bark in Action",
@@ -149,6 +161,18 @@
         "steamUrl": "https://store.steampowered.com/app/2416450/"
       },
       {
+        "title": "Pink Panther: Diamond Heist",
+        "subtitle": "Amazon Luna Standard",
+        "text": "Party game competitivo in cui lanci personaggi animali attraverso scenari colorati, sfrutti abilità speciali e gareggi con gli amici per conquistare diamanti e raggiungere il furgone. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-10",
+        "giveaway": false,
+        "imageUrl": "https://placehold.co/460x215?text=Pink%20Panther%3A%20Diamond%20Heist",
+        "link": "https://luna.amazon.com/",
+        "steamRating": null,
+        "steamPrice": null,
+        "steamUrl": null
+      },
+      {
         "title": "Radiolight",
         "subtitle": "Epic Games Store",
         "text": "Thriller investigativo ambientato nel 1985: nei panni di un poliziotto esplora un parco nazionale, segui misteriose trasmissioni radio e indaga sulla scomparsa di un bambino. Riscattabile con Amazon Prime tramite Epic Games Store fino al 16 dicembre 2026.",
@@ -161,16 +185,16 @@
         "steamUrl": "https://store.steampowered.com/app/1342690/"
       },
       {
-        "title": "Strange Antiquities",
+        "title": "Skull and Bones Deluxe Edition",
         "subtitle": "Epic Games Store",
-        "text": "Avventura enigmistica ambientata nella cittadina di Undermere, dove gestisci una bottega di oggetti occulti, identifichi manufatti misteriosi e aiuti gli abitanti a risolvere problemi soprannaturali. Riscattabile gratuitamente su Epic Games Store fino al 10 dicembre 2026 alle 17:00.",
-        "createdDate": "2026-12-03",
+        "text": "Avventura navale ambientata nell'Oceano Indiano, in cui costruisci e personalizzi navi pirata, affronti battaglie marittime, commerci e completi contratti per accrescere la tua reputazione. Riscattabile gratuitamente su Epic Games Store fino al 17 dicembre 2026 alle 17:00.",
+        "createdDate": "2026-12-10",
         "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/header.jpg",
+        "imageUrl": "https://placehold.co/460x215?text=Skull%20and%20Bones%20Deluxe%20Edition",
         "link": "https://store.epicgames.com/en-US/free-games",
-        "steamRating": "95%",
+        "steamRating": null,
         "steamPrice": null,
-        "steamUrl": "https://store.steampowered.com/app/2885870/"
+        "steamUrl": null
       },
       {
         "title": "The Man with the Bag – Naughty or Nice",
