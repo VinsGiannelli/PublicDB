@@ -1,5 +1,5 @@
 ISTRUZIONI OPERATIVE LOCALI (WINDOWS) — CONCERTI E MUSICA LIVE
-VERSIONE: 1.8 | 2026-12-11
+VERSIONE: 1.9 | 2026-12-11
 Queste istruzioni sono autonome. Il flusso esegue esclusivamente aggiornamenti incrementali e preserva gli eventi già pubblicati secondo le regole qui definite.
 
 OBIETTIVO
@@ -59,8 +59,8 @@ Non inserire immagini o URL di logo. Non inventare date, luoghi, fonti o durate.
 
 BLACKLIST E TERRITORIO
 La blacklist prevale su watchlist e risultati. Normalizza maiuscole, accenti e segni e usa corrispondenze inequivocabili per venue, artisti, generi, organizzatori, titoli e fonti.
-Prima delle query, scarta dalla ricerca le venue e le keyword interamente escluse. In WL considera queste voci fuori copertura richiesta. Se non resta alcuna voce eleggibile, completa la fase senza consultare il web.
-In ogni fase, filtra titoli, estratti e URL dei risultati prima di aprirli. Se identificano con certezza una fonte vietata o un evento escluso, salta il risultato: evita aperture, approfondimenti e fallback per quel risultato. Se un calendario misto contiene anche eventi ammessi, verifica solo quelli. Un termine ambiguo o una corrispondenza parziale non basta per escludere un risultato.
+Prima delle query, scarta le venue e le keyword interamente escluse. In tutte le fasi, per una venue in blacklist sono vietate le query dedicate, le aperture di pagine dedicate (sito, profilo, calendario o scheda di un evento ospitato lì), gli approfondimenti e i fallback. In WL queste voci sono fuori copertura richiesta. Se non resta alcuna voce eleggibile, completa WL senza consultare il web.
+Filtra titoli, estratti e URL prima di aprire i risultati. Scarta subito le fonti e gli eventi identificati con certezza come esclusi. Puoi consultare una sola volta un calendario misto utile per eventi ammessi: scarta le schede vietate prima di aprire qualsiasi dettaglio. Una citazione incidentale o un nome ambiguo non esclude l'intera fonte.
 Prima del salvataggio, ricontrolla solo gli item aggiunti o aggiornati sulla blacklist più recente. Conserva la blacklist e gli item invariati. Duke Jazz Club e i concerti prevalentemente jazz rimangono esclusi secondo blacklist.
 Territorio: Bari, comuni entro circa 60 km, e Matera. Orizzonte di 15 giorni per la ricerca territoriale e di 15 giorni per WL. Ogni ricerca generale o mirata resta limitata alle date valide della finestra assegnata. Non includere eventi fuori territorio o data.
 
@@ -68,9 +68,10 @@ CLASSIFICATORE LOGO
 Applica il classificatore seguente solo agli item da inserire o aggiornare. Conserva il logo degli item invariati.
 
 RICERCA SPECIFICA — CONCERTI
-Parti da calendari e programmi che coprono più date, eventi o voci della watchlist. Consulta ciascuna pagina o documento una volta per esecuzione e riusa i dati già estratti per tutte le verifiche pertinenti. Cerca una fonte aggiuntiva solo se quella già consultata è inaccessibile, non copre la finestra, lascia un dato necessario non verificato o contiene una discordanza.
+Parti da calendari e programmi che coprono più date, eventi o voci della watchlist. Prima di aprire le fonti, accorpa i riferimenti allo stesso documento identificato dall'URL di base. Per esempio, collegamenti allo stesso PDF con #page diversi sono una sola fonte. Consulta ciascun documento una volta per esecuzione e riusa i dati già estratti. Se manca un dato obbligatorio nella fonte già aperta, cerca il passaggio mirato nel documento, senza riaprire tutti i riferimenti. Usa un'altra fonte solo se la prima è inaccessibile, non copre la finestra, lascia un dato necessario non verificato o contiene una discordanza.
+Per tutte le chiamate web usa response_length: "short" come impostazione predefinita, se il tool la supporta. Accorpa in una chiamata le query o aperture indipendenti compatibili con i limiti del tool. Passa a "medium" solo se manca un dato necessario e una richiesta mirata breve non basta. Riserva "long" ai casi in cui anche "medium" non consente una verifica obbligatoria. Evita di riportare risultati integrali quando bastano data, artista, luogo e riferimento alla fonte.
 In O1, O2 e O3 cerca musica dal vivo, concerti, cover band e tribute/tributi, rock e altri live idonei, in luoghi e città del territorio. Usa poche query territoriali limitate alla finestra assegnata, poi approfondisci i candidati attendibili di quella finestra.
-In WL cerca la programmazione testuale ufficiale o social accessibile di ogni venue, con locale+comune+finestra come alternativa. Cerca le keyword come artista, tributo o cover nel territorio e nella finestra assegnata. Usa una seconda fonte quando serve a verificare dati obbligatori.
+In WL cerca la programmazione testuale ufficiale o social accessibile di ogni venue eleggibile, con locale+comune+finestra come alternativa. Cerca le keyword eleggibili come artista, tributo o cover nel territorio e nella finestra assegnata. Usa una seconda fonte quando serve a verificare dati obbligatori.
 Applica tutte le esclusioni musicali della blacklist: jazz prevalente, locali vietati e artisti esclusi. Non includere DJ-set generici, spettacoli senza musica dal vivo, né appuntamenti la cui natura live non sia verificata.
 Gestisci esclusivamente item "live •" e includi anche i live nei programmi di manifestazioni quando artista e data sono certi. Se un evento ricorre su più giorni, elabora un item distinto per ogni occorrenza confermata nelle date valide della finestra assegnata.
 
