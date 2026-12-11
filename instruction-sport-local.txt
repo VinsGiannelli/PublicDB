@@ -8,7 +8,7 @@ RICERCA
 - SSC Bari: tutte le partite ufficiali. Consulta club o organizzatore della competizione. Logo BA.
 - Nazionale italiana maschile senior: gare ufficiali e amichevoli. Consulta FIGC, UEFA o FIFA. Logo ITA.
 - Formula 1: tutte le sessioni ufficiali del weekend secondo il formato effettivo (FP1, FP2, FP3, Sprint Qualifying, Sprint, Qualifiche e Gara). Consulta Formula 1. Logo F1.
-- Cerca il calendario di ogni ambito con poche query, senza una ricerca separata per ogni evento. Usa una seconda fonte se la prima è inaccessibile o se devi chiarire date, orari o formato. Converti gli orari in Europe/Rome, considerando ora legale e solare.
+- Cerca per ogni ambito un calendario che copra più date e sessioni. Consulta ciascuna pagina o documento una volta per esecuzione e riusa i dati già estratti. Usa una seconda fonte solo se la prima è inaccessibile, non copre l'intervallo, lascia un dato necessario non verificato o contiene una discordanza. Converti gli orari in Europe/Rome, considerando ora legale e solare.
 - Escludi altri sport, appuntamenti non confermati ed eventi fuori intervallo. Una lista vuota è valida se i calendari di tutti e tre gli ambiti confermano che non ci sono eventi nel periodo. Se un calendario non è verificabile o la ricerca è incompleta, conserva la sezione sport esistente e segnala l'ambito mancante.
 
 SCHEMA E FORMATO
@@ -24,4 +24,5 @@ VALIDAZIONE E SALVATAGGIO LOCALE
 2. Ordina sport.items per dateTime crescente. Se gli item risultano identici a quelli già presenti, lascia invariato il file. Se ci sono modifiche, usa lo stesso timestamp UTC ISO-8601 per lastModifiedDate della root e sport.lastModifiedDate.
 3. Esegui programmaticamente i controlli sul documento finale serializzato. Verifica che il JSON sia parseabile con root e schema sport esatti, che tutti i campi obbligatori siano stringhe non vuote, che date e orari siano validi e nell'intervallo, che i loghi siano ammessi e i link Calendar coerenti. Verifica la corrispondenza con i calendari consultati e l'assenza di doppioni. Se una verifica obbligatoria fallisce, lascia invariato il file.
 4. Scrivi il documento validato e indentato in UTF-8 in un file temporaneo nella stessa directory. Se l'originale è cambiato dopo la rilettura, interrompi il salvataggio. Altrimenti sostituisci dashboard.json atomicamente. Rileggi il risultato e verifica che sia parseabile e che i dati sport e i timestamp attesi siano presenti.
-5. Resoconto in una riga con finestra, numero di item e stato: salvato, invariato o non salvato. Aggiungi dettagli in caso di errore o ricerca incompleta.
+5. Esegui gli strumenti direttamente senza messaggi di avanzamento, riepiloghi o elenchi. Se la ricerca e le verifiche sono complete, anche quando il file resta invariato, restituisci soltanto la riga esatta: Operazione completata
+6. Se la ricerca è incompleta o si verifica un errore, restituisci soltanto una riga nel formato: Operazione incompleta: motivo breve

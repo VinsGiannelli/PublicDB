@@ -2,7 +2,6 @@ $DEBUG_MODE = $false
 
 $repoPath = "C:\Vincenzo\Others Workspace\git-dashboard"
 $logFile = "$PSScriptRoot\dashboard_codex_log.txt"
-$script:haErrori = $false
 
 if ($DEBUG_MODE) {
     Start-Transcript -Path $logFile -Append
@@ -15,36 +14,36 @@ function Esegui-FlussoCodex {
         [string]$CodexExe
     )
 
-    Write-Host "`n==========================================" -ForegroundColor Cyan
-    Write-Host "AVVIO FLUSSO: $NomeFlusso ($FileIstruzioni)" -ForegroundColor Cyan
-    Write-Host "==========================================" -ForegroundColor Cyan
-
     if (-not (Test-Path $FileIstruzioni)) {
         throw "File istruzioni non trovato nella cartella del repository: $FileIstruzioni"
     }
 
     # 1. Allinea il repository locale prima del singolo flusso
-    git fetch origin main
-    if ($LASTEXITCODE -ne 0) { throw "Errore durante git fetch origin main ($NomeFlusso)" }
-    git reset --hard origin/main
-    if ($LASTEXITCODE -ne 0) { throw "Errore durante git reset --hard ($NomeFlusso)" }
+    $gitOutput = git fetch origin main 2>&1
+    if ($LASTEXITCODE -ne 0) { throw "Errore durante git fetch origin main ($NomeFlusso): $gitOutput" }
+    $gitOutput = git reset --hard origin/main 2>&1
+    if ($LASTEXITCODE -ne 0) { throw "Errore durante git reset --hard ($NomeFlusso): $gitOutput" }
 
     # 2. Lancia Codex CLI ignorando brain/contesti esterni ed eseguendo solo il file di istruzioni
     $prompt = @"
 IGNORA COMPLETAMENTE qualsiasi brain, memoria persistente, file AGENTS.md, istruzioni globali o regole esterne presenti nel workspace o nelle sottocartelle.
 Leggi integralmente ed esegui UNICAMENTE e DIRETTAMENTE le istruzioni contenute nel file '$FileIstruzioni' nella cartella corrente per aggiornare 'dashboard.json' in locale.
+Evita messaggi intermedi. Usa soltanto la riga finale di esito prevista dal file di istruzioni.
 "@
 
-    & $CodexExe exec `
-      -c 'approval_policy="never"' `
-      -c 'sandbox_mode="workspace-write"' `
-      -c 'model_reasoning_effort="medium"' `
-      -c 'web_search="live"' `
-      $prompt
+    $codexArgs = @('exec', '-c', 'approval_policy="never"', '-c', 'sandbox_mode="workspace-write"',
+        '-c', 'model_reasoning_effort="medium"', '-c', 'web_search="live"', $prompt)
+    if ($DEBUG_MODE) {
+        $codexOutput = & $CodexExe @codexArgs
+    } else {
+        $codexOutput = & $CodexExe @codexArgs 2>$null
+    }
 
     if ($LASTEXITCODE -ne 0) {
         throw "Codex CLI ha restituito un codice di uscita anomalo ($LASTEXITCODE) durante il flusso $NomeFlusso."
     }
+    $esito = ($codexOutput -join "`n").Trim()
+    if ($DEBUG_MODE) { Write-Host "[$NomeFlusso] $esito" }
 
     # 3. Se dashboard.json è stato modificato, esegue commit e push con retry
     $modifiche = git status --porcelain dashboard.json
@@ -57,28 +56,37 @@ Leggi integralmente ed esegui UNICAMENTE e DIRETTAMENTE le istruzioni contenute 
             $romeTime = [System.TimeZoneInfo]::ConvertTimeFromUtc((Get-Date).ToUniversalTime(), $romeTz)
             $commitMsg = "Aggiornamento Schedulato $NomeFlusso - " + $romeTime.ToString("dd/MM/yyyy - HH:mm") + " (Europe/Rome)"
 
-            git add dashboard.json
-            git commit -m "$commitMsg"
+            $gitOutput = git add dashboard.json 2>&1
+            if ($LASTEXITCODE -ne 0) { throw "Errore durante git add ($NomeFlusso): $gitOutput" }
+            $gitOutput = git commit -m "$commitMsg" 2>&1
+            if ($LASTEXITCODE -ne 0) { throw "Errore durante git commit ($NomeFlusso): $gitOutput" }
 
-            git push origin main
+            $gitOutput = git push origin main 2>&1
             if ($LASTEXITCODE -eq 0) {
                 $pubblicato = $true
-                Write-Output "[$NomeFlusso] PUBBLICATO con successo: $commitMsg"
                 break
             } else {
-                Write-Warning "[$NomeFlusso] Conflitto Git al tentativo $i. Riprovo sincronizzazione..."
-                git reset --soft HEAD~1
-                git stash push -m "temp_$NomeFlusso" dashboard.json
-                git pull --rebase origin main
-                git stash pop
+                if ($DEBUG_MODE) { Write-Warning "[$NomeFlusso] Push fallito al tentativo ${i}: $gitOutput" }
+                $retryOutput = git reset --soft HEAD~1 2>&1
+                if ($LASTEXITCODE -ne 0) { throw "Errore durante git reset --soft ($NomeFlusso): $retryOutput" }
+                $retryOutput = git stash push -m "temp_$NomeFlusso" dashboard.json 2>&1
+                if ($LASTEXITCODE -ne 0) { throw "Errore durante git stash push ($NomeFlusso): $retryOutput" }
+                $retryOutput = git pull --rebase origin main 2>&1
+                if ($LASTEXITCODE -ne 0) { throw "Errore durante git pull --rebase ($NomeFlusso): $retryOutput" }
+                $retryOutput = git stash pop 2>&1
+                if ($LASTEXITCODE -ne 0) { throw "Errore durante git stash pop ($NomeFlusso): $retryOutput" }
             }
         }
 
         if (-not $pubblicato) {
-            throw "[$NomeFlusso] NON PUBBLICATO dopo $maxTentativi tentativi di push."
+            throw "[$NomeFlusso] NON PUBBLICATO dopo $maxTentativi tentativi di push: $gitOutput"
         }
-    } else {
-        Write-Output "[$NomeFlusso] Nessuna modifica su dashboard.json da pubblicare."
+    }
+
+    if ($esito -match '^Operazione incompleta: ([^\r\n]+)$') {
+        "${NomeFlusso}: $($Matches[1])"
+    } elseif ($esito -ne 'Operazione completata') {
+        "${NomeFlusso}: esito non confermato da Codex"
     }
 }
 
@@ -101,22 +109,21 @@ try {
     Set-Location -Path $repoPath
 
     # Esecuzione a catena: 1) Sagre -> 2) Concerti -> 3) Sport
-    Esegui-FlussoCodex -NomeFlusso "Sagre" -FileIstruzioni "instruction-sagre-local.txt" -CodexExe $codexExe
-    Esegui-FlussoCodex -NomeFlusso "Concerti" -FileIstruzioni "instruction-concerti-local.txt" -CodexExe $codexExe
-    Esegui-FlussoCodex -NomeFlusso "Sport" -FileIstruzioni "instruction-sport-local.txt" -CodexExe $codexExe
+    $esitiIncompleti = @(
+        Esegui-FlussoCodex -NomeFlusso "Sagre" -FileIstruzioni "instruction-sagre-local.txt" -CodexExe $codexExe
+        Esegui-FlussoCodex -NomeFlusso "Concerti" -FileIstruzioni "instruction-concerti-local.txt" -CodexExe $codexExe
+        Esegui-FlussoCodex -NomeFlusso "Sport" -FileIstruzioni "instruction-sport-local.txt" -CodexExe $codexExe
+    )
 
-    Write-Host "`nTutti i flussi completati correttamente." -ForegroundColor Green
+    if ($esitiIncompleti.Count -gt 0) { throw ($esitiIncompleti -join ' | ') }
+    Write-Output 'Operazione completata'
 }
 catch {
-    $script:haErrori = $true
-    Write-Error "ERRORE CRITICO NELLO SCRIPT: $_"
+    [Console]::Error.WriteLine("Operazione incompleta: $($_.Exception.Message -replace '\s+', ' ')")
+    exit 1
 }
 finally {
     if ($DEBUG_MODE) {
         Stop-Transcript
-    }
-    if ($script:haErrori) {
-        Write-Host "`n--- ATTENZIONE: SI E' VERIFICATO UN ERRORE ---" -ForegroundColor Red
-        Read-Host "Premi INVIO per chiudere"
     }
 }

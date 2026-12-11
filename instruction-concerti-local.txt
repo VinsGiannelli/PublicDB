@@ -1,5 +1,5 @@
 ISTRUZIONI OPERATIVE LOCALI (WINDOWS) — CONCERTI E MUSICA LIVE
-VERSIONE: 1.5 | 2026-12-09
+VERSIONE: 1.6 | 2026-12-10
 Queste istruzioni sono autonome. Il flusso esegue esclusivamente aggiornamenti incrementali e preserva gli eventi già pubblicati secondo le regole qui definite.
 
 OBIETTIVO
@@ -31,12 +31,12 @@ L'ordine è O1 → O2 → O3, una fase per esecuzione. Dopo O3 riparti da O1 con
 All'avvio di un nuovo ciclo usa oggi in Europe/Rome come cycleDate. O2 e O3 riusano quella data anche oltre la mezzanotte. Interseca la finestra con oggi..oggi+14, salta le date trascorse senza dichiararle verificate e salta le fasi con finestra vuota. Se il ciclo non ha più fasi eleggibili, riparti da O1 con la data corrente. Il salvataggio è limitato alla finestra valida della fase.
 
 WATCHLIST IN OGNI FASE
-In O1, O2 e O3 elabora tutte le venue e le keyword eleggibili della watchlist del flusso sulle date valide della finestra assegnata. Se la watchlist è vuota, è sufficiente la ricerca territoriale. Riusa le fonti della ricerca territoriale quando coprono in modo verificabile una voce per la finestra. Cerca in modo mirato le voci ancora da coprire. Conta le voci elaborate e segnala quelle incomplete. Una ricerca o un fallback necessario rimasto da fare rende incompleta la fase.
+In O1, O2 e O3 controlla tutte le venue e le keyword eleggibili sulle date valide della finestra. Cerca in modo mirato solo le voci che i calendari già consultati non coprono. Se la watchlist è vuota basta la ricerca territoriale. Una verifica necessaria rimasta da fare rende incompleta la fase.
 
 REGOLA DI AVANZAMENTO / FALLIMENTI
 Una fase è completa quando la ricerca territoriale e il controllo della watchlist eleggibile sono conclusi e il salvataggio locale è confermato. Zero risultati è un esito valido se la ricerca è stata eseguita.
 Se una fonte è inaccessibile, cerca almeno un'alternativa pertinente e cambia query/fonte; non interpretare "nessun risultato" come annullamento. Se il run raggiunge un limite tecnico, effettua un salvataggio locale parziale solo per gli eventi verificati della finestra assegnata e lascia invariato il checkpoint. Alla successiva esecuzione oraria riprova la stessa fase finché la finestra contiene date valide; se è vuota, salta alla prima fase ancora eleggibile. Finché O1 non viene completata in un nuovo ciclo, ricalcola la data di inizio da oggi a ogni tentativo.
-Non promettere prosecuzioni oltre il tempo consentito dall'ambiente. Ogni run termina con un report dello stato reale; la schedulazione successiva fa il retry automatico leggendo il checkpoint persistente.
+La schedulazione successiva ritenta leggendo il checkpoint persistente.
 Al termine di una fase completa, salva atomicamente il checkpoint nello stesso aggiornamento dei dati.
 Ogni run riparte esclusivamente dal checkpoint letto nel dashboard.json locale, non da memoria della chat.
 
@@ -65,6 +65,7 @@ CLASSIFICATORE LOGO
 Applica il classificatore seguente solo agli item da inserire o aggiornare. Conserva il logo degli item invariati.
 
 RICERCA SPECIFICA — CONCERTI
+Parti da calendari e programmi che coprono più date, eventi o voci della watchlist. Consulta ciascuna pagina o documento una volta per esecuzione e riusa i dati già estratti per tutte le verifiche pertinenti. Cerca una fonte aggiuntiva solo se quella già consultata è inaccessibile, non copre la finestra, lascia un dato necessario non verificato o contiene una discordanza.
 In O1, O2 e O3 cerca musica dal vivo, concerti, cover band e tribute/tributi, rock e altri live idonei, in luoghi e città del territorio. Usa poche query territoriali limitate alla finestra assegnata, poi approfondisci i candidati attendibili di quella finestra.
 Per le voci della watchlist da approfondire, cerca la programmazione testuale ufficiale o social accessibile di ogni venue, con locale+comune+finestra come alternativa. Cerca le keyword come artista, tributo o cover nel territorio e nella finestra assegnata. Usa una seconda fonte quando serve a verificare dati obbligatori.
 Applica tutte le esclusioni musicali della blacklist: jazz prevalente, locali vietati e artisti esclusi. Non includere DJ-set generici, spettacoli senza musica dal vivo, né appuntamenti la cui natura live non sia verificata.
@@ -98,4 +99,5 @@ LISTA DI CONTROLLO FINALE
 - Controlla i duplicati dei candidati contro tutti gli item e tra loro. Ordina eventi.items per dateTime crescente. Conserva dati e loghi degli item invariati.
 - A fase completa, scrivi lastCompletedStep con il codice eseguito, lastCompletedAt con l'istante UTC corrente, cycleDate con l'inizio del ciclo e watchlistHash con null. Su salvataggio parziale conserva il checkpoint precedente.
 - Prima della sostituzione atomica verifica che il documento temporaneo sia JSON valido. Dopo, rileggi dashboard.json e controlla solo che sia parseabile e che il checkpoint abbia il valore atteso. In caso di salvataggio parziale conserva anche l'eventuale assenza del checkpoint.
-- Resoconto in una riga: fase, finestra, aggiunti/aggiornati/rimossi, esito e fase successiva. Includi il conteggio delle voci elaborate se la watchlist contiene elementi eleggibili. Aggiungi dettagli solo per ripartenze, errori o ricerche incomplete.
+- Esegui gli strumenti direttamente senza messaggi di avanzamento, riepiloghi o elenchi. A fase completa restituisci soltanto la riga esatta: Operazione completata
+- Se la fase è incompleta, il salvataggio è parziale o si verifica un errore, restituisci soltanto una riga nel formato: Operazione incompleta: motivo breve
