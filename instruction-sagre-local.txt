@@ -1,12 +1,12 @@
 ISTRUZIONI OPERATIVE LOCALI (WINDOWS) — SAGRE, FESTE PATRONALI, MERCATINI E TRADIZIONI
-VERSIONE: 1.7 | 2026-12-10
+VERSIONE: 1.8 | 2026-12-11
 Queste istruzioni sono autonome. Il flusso esegue esclusivamente aggiornamenti incrementali e preserva gli eventi già pubblicati secondo le regole qui definite.
 
 OBIETTIVO
 Aggiorna incrementalmente il file dashboard.json già presente nella directory di lavoro, esclusivamente per la ricerca di sagre ed eventi tradizionali.
 Usa fonti pubbliche web/API per la ricerca. Fuso orario di riferimento: Europe/Rome.
 Lo script PowerShell esterno gestisce la sincronizzazione del repository. Aggiorna i dati solo in dashboard.json locale e gestisci le note locali come indicato dal prompt di lancio. Se il JSON manca o non è leggibile, segnala il problema e termina senza crearne uno sostitutivo.
-Ogni esecuzione elabora una sola fase, determinata dal checkpoint in eventi.sagreExecution. Il ciclo copre 15 giorni in tre finestre da cinque giorni. Ogni fase combina ricerca territoriale e watchlist sulla stessa finestra.
+Ogni esecuzione elabora una sola fase, determinata dal checkpoint in eventi.sagreExecution. Il ciclo comprende tre ricerche territoriali da cinque giorni e una sola ricerca dedicata alla watchlist sull'intero orizzonte dei prossimi 15 giorni.
 Non modificare games, sport, timezone, le rispettive date interne, né lo stato dell'altro flusso.
 Conserva la root con chiavi in ordine: lastModifiedDate, timezone, games, sport, eventi.
 
@@ -19,7 +19,7 @@ Non usare i campi dell'altro processo come input della tua watchlist.
 
 SCHEMA STATO
 L'oggetto stato del processo contiene esattamente: lastCompletedStep, lastCompletedAt, cycleDate e watchlistHash. I quattro campi a null rappresentano lo stato iniziale.
-Un checkpoint di avanzamento è utilizzabile se il codice è O1, O2 o O3, lastCompletedAt è un timestamp ISO-8601 UTC valido e non futuro, e cycleDate è una data di calendario YYYY-MM-DD in Europe/Rome, non futura né successiva alla data locale di completamento. Mantieni watchlistHash a null per compatibilità con il formato condiviso.
+Un checkpoint di avanzamento è utilizzabile se il codice è O1, O2, O3 o WL, lastCompletedAt è un timestamp ISO-8601 UTC valido e non futuro, e cycleDate è una data di calendario YYYY-MM-DD in Europe/Rome, non futura né successiva alla data locale di completamento. Mantieni watchlistHash a null per compatibilità con il formato condiviso.
 Se il checkpoint è assente, nullo o non rispetta le regole sopra, usa oggi in Europe/Rome come cycleDate ed esegui O1 subito, nello stesso run. Salva il nuovo checkpoint insieme ai dati solo quando O1 è completata.
 
 CICLO DI RICERCA
@@ -27,15 +27,15 @@ Finestre di ricerca (offset in giorni di calendario da cycleDate, estremi inclus
 - O1: giorni 0–4.
 - O2: giorni 5–9.
 - O3: giorni 10–14.
-L'ordine è O1 → O2 → O3, una fase per esecuzione. Dopo O3 riparti da O1 con un nuovo ciclo.
-All'avvio di un nuovo ciclo usa oggi in Europe/Rome come cycleDate. O2 e O3 riusano quella data anche oltre la mezzanotte. Interseca la finestra con oggi..oggi+14, salta le date trascorse senza dichiararle verificate e salta le fasi con finestra vuota. Se il ciclo non ha più fasi eleggibili, riparti da O1 con la data corrente. Il salvataggio è limitato alla finestra valida della fase, salvo le occorrenze confermate degli eventi su più giorni previste dalla regola MULTIGIORNO. Inserire in anticipo queste occorrenze non completa le altre fasi.
+L'ordine è O1 → O2 → O3 → WL → O1, una fase per esecuzione. O1, O2 e O3 eseguono solo la ricerca territoriale. Dopo WL riparti da O1 con un nuovo ciclo.
+All'avvio di un nuovo ciclo usa oggi in Europe/Rome come cycleDate. O2 e O3 riusano quella data anche oltre la mezzanotte. Per le fasi territoriali interseca la finestra con oggi..oggi+14, salta le date trascorse senza dichiararle verificate e salta le fasi territoriali con finestra vuota. WL resta eseguibile anche se le finestre territoriali residue sono scadute. Il salvataggio è limitato alla finestra valida della fase, salvo le occorrenze confermate degli eventi su più giorni previste dalla regola MULTIGIORNO. Inserire in anticipo queste occorrenze non completa le altre fasi.
 
-WATCHLIST IN OGNI FASE
-In O1, O2 e O3 controlla tutte le venue e le keyword eleggibili sulle date valide della finestra. Cerca in modo mirato solo le voci che i calendari già consultati non coprono. Se la watchlist è vuota basta la ricerca territoriale. Una verifica necessaria rimasta da fare rende incompleta la fase.
+FASE WATCHLIST
+In WL controlla tutte le venue e le keyword eleggibili in un'unica esecuzione, senza batch né ricerca territoriale generale. La finestra è da oggi a oggi+14 inclusi in Europe/Rome, calcolata all'inizio della singola esecuzione WL e indipendente da cycleDate. Riusa i calendari consultati per tutte le voci e le date effettivamente coperte dalla fonte. Se non ci sono voci eleggibili, completa WL con il solo aggiornamento del checkpoint, senza ricerche web. Una verifica necessaria rimasta da fare rende incompleta la fase.
 
 REGOLA DI AVANZAMENTO / FALLIMENTI
-Una fase è completa quando la ricerca territoriale e il controllo della watchlist eleggibile sono conclusi e il salvataggio locale è confermato. Zero risultati è un esito valido se la ricerca è stata eseguita.
-Se una fonte è inaccessibile, cerca almeno un'alternativa pertinente e cambia query/fonte; non interpretare "nessun risultato" come annullamento. Se il run raggiunge un limite tecnico, effettua un salvataggio locale parziale solo per gli eventi verificati della finestra assegnata e per le loro occorrenze multigiorno già confermate secondo la regola MULTIGIORNO, e lascia invariato il checkpoint. Alla successiva esecuzione oraria riprova la stessa fase finché la finestra contiene date valide; se è vuota, salta alla prima fase ancora eleggibile. Finché O1 non viene completata in un nuovo ciclo, ricalcola la data di inizio da oggi a ogni tentativo.
+Una fase è completa quando tutte le verifiche previste per quella fase sono concluse e il salvataggio locale è confermato. Zero risultati è un esito valido se i controlli previsti sono stati eseguiti.
+Se una fonte è inaccessibile, cerca almeno un'alternativa pertinente e cambia query/fonte; non interpretare "nessun risultato" come annullamento. Se il run raggiunge un limite tecnico, effettua un salvataggio locale parziale solo per gli eventi verificati della finestra assegnata e per le loro occorrenze multigiorno già confermate secondo la regola MULTIGIORNO, e lascia invariato il checkpoint. Al prossimo run ritenta WL con la finestra aggiornata, oppure ritenta la fase territoriale finché contiene date valide. Salta le finestre territoriali vuote. Finché O1 non viene completata in un nuovo ciclo, ricalcola la data di inizio da oggi a ogni tentativo.
 La schedulazione successiva ritenta leggendo il checkpoint persistente.
 Al termine di una fase completa, salva atomicamente il checkpoint nello stesso aggiornamento dei dati.
 Ogni run riparte esclusivamente dal checkpoint letto nel dashboard.json locale, non da memoria della chat.
@@ -47,7 +47,7 @@ POLITICA INCREMENTALE E INTEGRITÀ
 4. Aggiungi eventi nuovi e aggiorna quelli esistenti della finestra assegnata e le occorrenze multigiorno confermate secondo la regola MULTIGIORNO soltanto con informazioni nuove e affidabili. Rimuovi gli eventi delle sagre scaduti (data locale precedente a oggi) e quelli della finestra assegnata annullati con prova attendibile. Conserva tutti gli altri eventi validi e quelli dell'altro flusso. La mancata verifica o il mancato ritrovamento di un evento non giustificano una rimozione.
 5. Il flusso concerti gestisce gli item la cui categoria testuale inizia con "live •"; il flusso sagre gestisce "sagra •", "festa patronale •", "mercatino •", "evento tradizionale •". Un eventuale live con artista certo trovato nel programma di una sagra può essere AGGIUNTO dal flusso sagre come eccezione, ma non deve modificare/rimuovere altri live già pubblicati; il flusso concerti ne assume poi l'aggiornamento. Deduplica trasversale obbligatoria.
 6. Le altre sezioni e l'altro stato di esecuzione devono restare IDENTICI all'ultima versione locale riletta prima del salvataggio. Non alterare liste manuali o blacklist (a meno che l'utente abbia chiesto espressamente modifiche).
-7. Rileggi dashboard.json locale subito prima di salvare e applica le modifiche a quella versione. Ricalcola le date valide della finestra assegnata in oggi..oggi+14. Se la finestra non contiene più date valide, se il checkpoint delle sagre è cambiato o se la watchlist eleggibile del flusso è cambiata rispetto all'inizio della fase, termina senza modificare il file e lascia il ricalcolo al prossimo run. Escludi gli aggiornamenti di occorrenze ormai fuori da oggi..oggi+14, incluse quelle multigiorno.
+7. Rileggi dashboard.json locale subito prima di salvare e applica le modifiche a quella versione. Ricalcola le date valide della finestra assegnata in oggi..oggi+14. Se la finestra non contiene più date valide, se il checkpoint delle sagre è cambiato o se in WL sono cambiate le voci eleggibili rispetto all'inizio della fase, termina senza modificare il file e lascia il ricalcolo al prossimo run. Escludi gli aggiornamenti di occorrenze ormai fuori da oggi..oggi+14, incluse quelle multigiorno.
 8. Conserva la forma della root: lastModifiedDate, timezone, games, sport, eventi. Nella sezione eventi: lastModifiedDate, watchlist, watchlistKeywords, sagreWatchlist, sagreWatchlistKeywords, blacklist, sagreExecution, concertiExecution, items. Aggiorna lastModifiedDate root ed eventi allo stesso timestamp UTC quando salvi il file locale.
 9. Applica la lista di controllo finale. Scrivi il documento completo in UTF-8 in un file temporaneo nella stessa directory. Se l'originale è cambiato dalla rilettura, interrompi il salvataggio. Altrimenti sostituisci atomicamente dashboard.json dopo che il file temporaneo è stato validato.
 10. Per ogni evento i soli campi permessi sono: title, subtitle, dateTime, text, logo, link; linkDettagliEvento facoltativo. Non aggiungere category, city, id, source, parentEvent o altri campi ai singoli item.
@@ -59,7 +59,7 @@ Non inserire immagini o URL di logo. Non inventare date, luoghi, fonti o durate.
 
 BLACKLIST E TERRITORIO
 La blacklist di eventi.blacklist prevale su ogni risultato: escludi venue, artisti, generi, organizzatori, titoli o fonti espressamente vietati, dopo normalizzazione di maiuscole, accenti e segni. Controlla solo gli item inseriti o aggiornati. Duke Jazz Club e i concerti prevalentemente jazz rimangono esclusi secondo blacklist. Non eliminare o riscrivere la blacklist.
-Territorio: Bari, comuni entro circa 60 km, e Matera. Orizzonte per ogni ciclo 15 giorni inclusi (giorni 0..14). Ogni ricerca generale o mirata resta limitata alle date valide della finestra assegnata. Non includere eventi fuori territorio o data.
+Territorio: Bari, comuni entro circa 60 km, e Matera. Orizzonte di 15 giorni per la ricerca territoriale e di 15 giorni per WL. Ogni ricerca generale o mirata resta limitata alle date valide della finestra assegnata. Non includere eventi fuori territorio o data.
 
 CLASSIFICATORE LOGO
 Applica il classificatore seguente solo agli item da inserire o aggiornare. Conserva il logo degli item invariati.
@@ -67,7 +67,7 @@ Applica il classificatore seguente solo agli item da inserire o aggiornare. Cons
 RICERCA SPECIFICA — SAGRE/TRADIZIONI
 Parti da calendari e programmi che coprono più date, eventi o voci della watchlist. Consulta ciascuna pagina o documento una volta per esecuzione e riusa i dati già estratti per tutte le verifiche pertinenti. Cerca una fonte aggiuntiva solo se quella già consultata è inaccessibile, non copre la finestra, lascia un dato necessario non verificato o contiene una discordanza.
 In O1, O2 e O3 effettua la ricerca territoriale per singoli comuni/aree limitata alla finestra assegnata, con termini sagra, festa patronale, mercatino, fiera tradizionale/annuale, manifestazione gastronomica e tradizioni. Privilegia Comune, Pro Loco/comitati/organizzatori, programmi ufficiali e cronaca locale affidabile.
-Per le voci della watchlist da approfondire, cerca il calendario di ogni venue/organizzatore per nome e comune, oppure la keyword come tema di un evento (es. cardoncello), sempre nel territorio e nella finestra assegnata.
+In WL cerca il calendario di ogni venue/organizzatore per nome e comune, oppure la keyword come tema di un evento (es. cardoncello), sempre nel territorio e nella finestra assegnata.
 Categorie ammesse nel text: "sagra", "festa patronale", "mercatino", "evento tradizionale". Le fiere rilevanti con bancarelle/commercio tradizionale sono "mercatino"; escludi convegni, normali appuntamenti commerciali senza carattere di manifestazione e attività non riconducibili alle categorie. Per manifestazioni su più giorni applica obbligatoriamente la seguente regola MULTIGIORNO.
 
 REGOLA MULTIGIORNO — INSERIMENTO IMMEDIATO DI TUTTE LE OCCORRENZE
@@ -106,7 +106,7 @@ function applyLogoRules(changedItems){
 LISTA DI CONTROLLO FINALE
 - In un'unica passata, valida sugli item inseriti o aggiornati campi, date, blacklist e URL. Il link Calendar deve corrispondere al giorno e all'ora dell'item e l'eventuale linkDettagliEvento deve puntare alla fonte specifica. Esegui applyLogoRules solo su questi item. Se una verifica obbligatoria fallisce, interrompi il salvataggio.
 - Controlla i duplicati dei candidati contro tutti gli item e tra loro. Ordina eventi.items per dateTime crescente. Conserva dati e loghi degli item invariati.
-- A fase completa, scrivi lastCompletedStep con il codice eseguito, lastCompletedAt con l'istante UTC corrente, cycleDate con l'inizio del ciclo e watchlistHash con null. Su salvataggio parziale conserva il checkpoint precedente.
+- A fase completa, scrivi lastCompletedStep con il codice eseguito, lastCompletedAt con l'istante UTC corrente, cycleDate con l'inizio del ciclo territoriale (anche in WL) e watchlistHash con null. Su salvataggio parziale conserva il checkpoint precedente.
 - Prima della sostituzione atomica verifica che il documento temporaneo sia JSON valido. Dopo, rileggi dashboard.json e controlla solo che sia parseabile e che il checkpoint abbia il valore atteso. In caso di salvataggio parziale conserva anche l'eventuale assenza del checkpoint.
 - Esegui gli strumenti direttamente senza messaggi di avanzamento, riepiloghi o elenchi. A fase completa restituisci soltanto la riga esatta: Operazione completata
 - Se la fase è incompleta, il salvataggio è parziale o si verifica un errore, restituisci soltanto una riga nel formato: Operazione incompleta: motivo breve
