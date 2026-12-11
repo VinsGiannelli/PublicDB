@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-11T12:12:37.618Z",
+  "lastModifiedDate": "2026-12-11T12:19:28.791Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T21:21:42.124Z",
@@ -258,7 +258,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-11T12:12:37.618Z",
+    "lastModifiedDate": "2026-12-11T12:19:28.791Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -361,8 +361,8 @@
       "watchlistHash": null
     },
     "concertiExecution": {
-      "lastCompletedStep": "O1",
-      "lastCompletedAt": "2026-12-11T09:18:57.385Z",
+      "lastCompletedStep": "O2",
+      "lastCompletedAt": "2026-12-11T12:19:28.791Z",
       "cycleDate": "2026-12-11",
       "watchlistHash": null
     },
@@ -1934,6 +1934,15 @@
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Natale-a-Monopoli-tra-tradizione-cultura-e-spettacolo"
       },
       {
+        "title": "MyES Christmas Music Show",
+        "subtitle": "venerdì 18 dicembre • 19:00",
+        "dateTime": "2026-12-18T19:00",
+        "text": "live • Bari • My English School Bari Poggiofranco, Via Aurelio Carrante 1I • Live music con Julian Laurence Ward & The American Blues Collective",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MyES+Christmas+Music+Show&dates=20261218T1900%2F20261218T2230&details=live+%E2%80%A2+Bari+%E2%80%A2+My+English+School+Bari+Poggiofranco%2C+Via+Aurelio+Carrante+1I+%E2%80%A2+Live+music+con+Julian+Laurence+Ward+%26+The+American+Blues+Collective&location=My+English+School+Bari+Poggiofranco%2C+Via+Aurelio+Carrante+1I%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://stayhappening.com/e/myes-christmas-music-show-E118SB8J8LQKC"
+      },
+      {
         "title": "88TRIB3 – Max Pezzali e 883 Tribute",
         "subtitle": "venerdì 18 dicembre • 19:30",
         "dateTime": "2026-12-18T19:30",
@@ -1977,6 +1986,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wanted+Chorus+%E2%80%93+The+Sound+of+Christmas&dates=20261218T2100%2F20261218T2100&details=live+%E2%80%A2+Bari+%E2%80%A2+Nuovo+Teatro+Abeliano%2C+Via+Padre+Massimiliano+Kolbe+3+%E2%80%A2+Concerto+gospel+diretto+da+Vincenzo+Schettini&location=Nuovo+Teatro+Abeliano%2C+Via+Padre+Massimiliano+Kolbe+3%2C+Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://visitabari.com/eventi/concerto-gospel-del-wanted-chorus-al-nuovo-teatro-abeliano/"
+      },
+      {
+        "title": "The Wall Return – Pink Zone",
+        "subtitle": "venerdì 18 dicembre • 21:00",
+        "dateTime": "2026-12-18T21:00",
+        "text": "live • Andria • Teatrino San Francesco • Spettacolo TeaRock ispirato a The Wall dei Pink Floyd",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Wall+Return+%E2%80%93+Pink+Zone&dates=20261218T2100%2F20261218T2100&details=live+%E2%80%A2+Andria+%E2%80%A2+Teatrino+San+Francesco+%E2%80%A2+Spettacolo+TeaRock+ispirato+a+The+Wall+dei+Pink+Floyd&location=Teatrino+San+Francesco%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://stayhappening.com/e/the-wall-return-teatro-musica-pink-zone-E2IT01XDH7D"
       },
       {
         "title": "Stars 2.0 – Simply Red Tribute",
@@ -2283,6 +2301,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Depeche+Mode+Experience&dates=20261219T2130%2F20261219T2130&details=live+%E2%80%A2+Torre+a+Mare+%E2%80%A2+MoMon%2C+Via+Duca+degli+Abruzzi+%E2%80%A2+Tribute+show+dal+vivo+dedicato+ai+Depeche+Mode&location=MoMon%2C+Via+Duca+degli+Abruzzi%2C+Torre+a+Mare&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/322400.html"
+      },
+      {
+        "title": "Gemelli Diversi",
+        "subtitle": "sabato 19 dicembre • 21:30",
+        "dateTime": "2026-12-19T21:30",
+        "text": "live • Bisceglie • Divine Club - Invernale, Viale Ponte Lama 9 • Live pop-rap con i Gemelli Diversi",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gemelli+Diversi&dates=20261219T2130%2F20261219T2130&details=live+%E2%80%A2+Bisceglie+%E2%80%A2+Divine+Club+-+Invernale%2C+Viale+Ponte+Lama+9+%E2%80%A2+Live+pop-rap+con+i+Gemelli+Diversi&location=Divine+Club+-+Invernale%2C+Viale+Ponte+Lama+9%2C+Bisceglie&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.ticketsms.it/it/event/Gemelli-Diversi--A-Clark--Vinny-Bisceglie-Divine-Club-Invernale-19-12-2026"
       },
       {
         "title": "International Rock Cover Band",
