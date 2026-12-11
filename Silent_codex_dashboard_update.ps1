@@ -2,9 +2,120 @@ $DEBUG_MODE = $false
 
 $repoPath = "C:\Vincenzo\Others Workspace\git-dashboard"
 $logFile = "$PSScriptRoot\dashboard_codex_log.txt"
+$usageLogFile = Join-Path $PSScriptRoot 'dashboard_codex_usage.jsonl'
+$runId = [Guid]::NewGuid().ToString('N')
+$romeTz = [System.TimeZoneInfo]::FindSystemTimeZoneById('W. Europe Standard Time')
 
 if ($DEBUG_MODE) {
     Start-Transcript -Path $logFile -Append
+}
+
+function Write-UsageLog {
+    param([string]$Evento, [hashtable]$Dati = @{})
+
+    $record = [ordered]@{
+        timestamp = [System.TimeZoneInfo]::ConvertTime([DateTimeOffset]::UtcNow, $romeTz).ToString('o')
+        runId = $runId
+        evento = $Evento
+    }
+    foreach ($key in $Dati.Keys) { $record[$key] = $Dati[$key] }
+    try {
+        $line = $record | ConvertTo-Json -Compress -Depth 10
+        [System.IO.File]::AppendAllText($usageLogFile, $line + [Environment]::NewLine)
+    } catch {
+        Write-Warning "Log Codex non scrivibile: $($_.Exception.Message)"
+    }
+}
+
+function Get-CodexQuota {
+    param([string]$CodexExe)
+
+    $server = $null
+    try {
+        $launcher = (Get-Command $CodexExe -ErrorAction Stop).Source
+        $binary = $launcher
+        if ([System.IO.Path]::GetExtension($launcher) -ne '.exe') {
+            $npmRoot = Join-Path (Split-Path -Parent $launcher) 'node_modules'
+            $paths = @(
+                (Join-Path $npmRoot '@openai\codex\node_modules\@openai\codex-win32-*\vendor\*-pc-windows-msvc\bin\codex.exe')
+                (Join-Path $npmRoot '@openai\codex-win32-*\vendor\*-pc-windows-msvc\bin\codex.exe')
+                (Join-Path $npmRoot '@openai\codex\vendor\*-pc-windows-msvc\bin\codex.exe')
+            )
+            $binary = Get-Item -Path $paths -ErrorAction SilentlyContinue |
+                Select-Object -First 1 -ExpandProperty FullName
+        }
+        if (-not $binary) { return @{ stato = 'non_disponibile'; motivo = 'eseguibile app-server non individuato' } }
+
+        $server = New-Object System.Diagnostics.Process
+        $server.StartInfo.FileName = $binary
+        $server.StartInfo.Arguments = 'app-server --listen stdio://'
+        $server.StartInfo.WorkingDirectory = $repoPath
+        $server.StartInfo.UseShellExecute = $false
+        $server.StartInfo.CreateNoWindow = $true
+        $server.StartInfo.RedirectStandardInput = $true
+        $server.StartInfo.RedirectStandardOutput = $true
+        $server.StartInfo.RedirectStandardError = $true
+        [void]$server.Start()
+        [void]$server.StandardError.ReadToEndAsync()
+        $timer = [System.Diagnostics.Stopwatch]::StartNew()
+        $server.StandardInput.WriteLine('{"id":1,"method":"initialize","params":{"clientInfo":{"name":"dashboard_usage","version":"1.0"}}}')
+
+        while ($timer.ElapsedMilliseconds -lt 10000) {
+            $read = $server.StandardOutput.ReadLineAsync()
+            if (-not $read.Wait([Math]::Max(1, 10000 - [int]$timer.ElapsedMilliseconds)) -or $null -eq $read.Result) { break }
+            $message = $read.Result | ConvertFrom-Json -ErrorAction Stop
+            if ($message.id -eq 1 -and $message.result) {
+                $server.StandardInput.WriteLine('{"method":"initialized"}')
+                $server.StandardInput.WriteLine('{"id":2,"method":"account/rateLimits/read"}')
+            } elseif ($message.id -eq 2 -and $message.result.rateLimits) {
+                $limits = $message.result.rateLimits
+                return @{
+                    stato = 'disponibile'
+                    limitId = $limits.limitId
+                    primaria = $limits.primary
+                    secondaria = $limits.secondary
+                    saldoCrediti = $limits.credits.balance
+                }
+            } elseif ($message.id -in 1, 2 -and $message.error) {
+                if ($message.error.message -match 'authentication required') {
+                    return @{ stato = 'non_disponibile'; motivo = 'account CLI non autenticato per la lettura quota' }
+                }
+                return @{ stato = 'non_disponibile'; motivo = "richiesta quota rifiutata ($($message.error.code))" }
+            }
+        }
+        return @{ stato = 'non_disponibile'; motivo = 'nessuna risposta alla richiesta quota' }
+    } catch {
+        return @{ stato = 'non_disponibile'; motivo = $_.Exception.GetType().Name }
+    } finally {
+        if ($server) {
+            try {
+                if (-not $server.HasExited) {
+                    $server.StandardInput.Close()
+                    if (-not $server.WaitForExit(500)) { $server.Kill() }
+                }
+            } catch {
+                Write-Verbose 'App-server gia terminato o non avviato.'
+            }
+            $server.Dispose()
+        }
+    }
+}
+
+function Compare-CodexQuota {
+    param([hashtable]$Prima, [hashtable]$Dopo)
+
+    $delta = @{ primariaPunti = $null; secondariaPunti = $null }
+    if ($Prima.stato -ne 'disponibile' -or $Dopo.stato -ne 'disponibile' -or $Prima.limitId -ne $Dopo.limitId) { return $delta }
+    foreach ($finestra in 'primaria', 'secondaria') {
+        $inizio = $Prima[$finestra]
+        $fine = $Dopo[$finestra]
+        if ($null -ne $inizio.usedPercent -and $null -ne $fine.usedPercent -and
+            $null -ne $inizio.resetsAt -and $inizio.resetsAt -eq $fine.resetsAt -and
+            $inizio.windowDurationMins -eq $fine.windowDurationMins) {
+            $delta["${finestra}Punti"] = $fine.usedPercent - $inizio.usedPercent
+        }
+    }
+    return $delta
 }
 
 function Esegui-FlussoCodex {
@@ -13,6 +124,10 @@ function Esegui-FlussoCodex {
         [string]$FileIstruzioni,
         [string]$CodexExe
     )
+
+    Write-Host "[$NomeFlusso] Avvio flusso ($FileIstruzioni)." -ForegroundColor Cyan
+    $flowTimer = [System.Diagnostics.Stopwatch]::StartNew()
+    Write-UsageLog 'flusso.avvio' @{ flusso = $NomeFlusso }
 
     if (-not (Test-Path $FileIstruzioni)) {
         throw "File istruzioni non trovato nella cartella del repository: $FileIstruzioni"
@@ -31,18 +146,42 @@ Leggi integralmente ed esegui UNICAMENTE e DIRETTAMENTE le istruzioni contenute 
 Evita messaggi intermedi. Usa soltanto la riga finale di esito prevista dal file di istruzioni.
 "@
 
-    $codexArgs = @('exec', '-c', 'approval_policy="never"', '-c', 'sandbox_mode="workspace-write"',
+    $codexArgs = @('exec', '--json', '-c', 'approval_policy="never"', '-c', 'sandbox_mode="workspace-write"',
         '-c', 'model_reasoning_effort="medium"', '-c', 'web_search="live"', $prompt)
-    if ($DEBUG_MODE) {
-        $codexOutput = & $CodexExe @codexArgs
-    } else {
-        $codexOutput = & $CodexExe @codexArgs 2>$null
+    $esito = ''
+    $usage = $null
+    $threadId = $null
+    $erroreCodex = $null
+    $codexTimer = [System.Diagnostics.Stopwatch]::StartNew()
+    Write-UsageLog 'codex.avvio' @{ flusso = $NomeFlusso }
+    & $CodexExe @codexArgs 2>&1 | ForEach-Object {
+        if ($_ -is [System.Management.Automation.ErrorRecord]) {
+            if ($DEBUG_MODE) { Write-Host $_ }
+        } elseif ($_ -match '"type"\s*:\s*"(thread\.started|item\.completed|turn\.completed|turn\.failed|error)"') {
+            $event = $_ | ConvertFrom-Json -ErrorAction SilentlyContinue
+            switch ($event.type) {
+                'thread.started' { $threadId = $event.thread_id }
+                'item.completed' {
+                    if ($event.item.type -eq 'agent_message') { $esito = ([string]$event.item.text).Trim() }
+                }
+                'turn.completed' { $usage = $event.usage }
+                'turn.failed' { $erroreCodex = 'turno fallito' }
+            }
+        }
     }
-
-    if ($LASTEXITCODE -ne 0) {
-        throw "Codex CLI ha restituito un codice di uscita anomalo ($LASTEXITCODE) durante il flusso $NomeFlusso."
+    $codexExit = $LASTEXITCODE
+    $codexTimer.Stop()
+    Write-UsageLog 'codex.fine' @{
+        flusso = $NomeFlusso
+        secondi = [Math]::Round($codexTimer.Elapsed.TotalSeconds, 2)
+        exitCode = $codexExit
+        threadId = $threadId
+        token = $usage
+        stato = if ($codexExit -ne 0 -or $erroreCodex) { 'errore' } elseif ($esito -eq 'Operazione completata') { 'completo' } else { 'incompleto' }
     }
-    $esito = ($codexOutput -join "`n").Trim()
+    if ($codexExit -ne 0 -or $erroreCodex) {
+        throw "Codex CLI non ha completato il flusso $NomeFlusso (exit code $codexExit)."
+    }
     if ($DEBUG_MODE) { Write-Host "[$NomeFlusso] $esito" }
 
     # 3. Se dashboard.json è stato modificato, esegue commit e push con retry
@@ -52,7 +191,6 @@ Evita messaggi intermedi. Usa soltanto la riga finale di esito prevista dal file
         $pubblicato = $false
 
         for ($i = 1; $i -le $maxTentativi; $i++) {
-            $romeTz = [System.TimeZoneInfo]::FindSystemTimeZoneById("W. Europe Standard Time")
             $romeTime = [System.TimeZoneInfo]::ConvertTimeFromUtc((Get-Date).ToUniversalTime(), $romeTz)
             $commitMsg = "Aggiornamento Schedulato $NomeFlusso - " + $romeTime.ToString("dd/MM/yyyy - HH:mm") + " (Europe/Rome)"
 
@@ -60,13 +198,16 @@ Evita messaggi intermedi. Usa soltanto la riga finale di esito prevista dal file
             if ($LASTEXITCODE -ne 0) { throw "Errore durante git add ($NomeFlusso): $gitOutput" }
             $gitOutput = git commit -m "$commitMsg" 2>&1
             if ($LASTEXITCODE -ne 0) { throw "Errore durante git commit ($NomeFlusso): $gitOutput" }
+            Write-UsageLog 'git.commit' @{ flusso = $NomeFlusso; tentativo = $i }
 
             $gitOutput = git push origin main 2>&1
             if ($LASTEXITCODE -eq 0) {
                 $pubblicato = $true
+                Write-UsageLog 'git.pubblicato' @{ flusso = $NomeFlusso; tentativo = $i }
+                Write-Host "[$NomeFlusso] Modifiche pubblicate." -ForegroundColor Green
                 break
             } else {
-                if ($DEBUG_MODE) { Write-Warning "[$NomeFlusso] Push fallito al tentativo ${i}: $gitOutput" }
+                Write-Warning "[$NomeFlusso] Push fallito al tentativo ${i}: $gitOutput"
                 $retryOutput = git reset --soft HEAD~1 2>&1
                 if ($LASTEXITCODE -ne 0) { throw "Errore durante git reset --soft ($NomeFlusso): $retryOutput" }
                 $retryOutput = git stash push -m "temp_$NomeFlusso" dashboard.json 2>&1
@@ -81,8 +222,15 @@ Evita messaggi intermedi. Usa soltanto la riga finale di esito prevista dal file
         if (-not $pubblicato) {
             throw "[$NomeFlusso] NON PUBBLICATO dopo $maxTentativi tentativi di push: $gitOutput"
         }
+    } else {
+        Write-Host "[$NomeFlusso] Nessuna modifica da pubblicare."
     }
 
+    Write-UsageLog 'flusso.fine' @{
+        flusso = $NomeFlusso
+        secondi = [Math]::Round($flowTimer.Elapsed.TotalSeconds, 2)
+        stato = if ($esito -eq 'Operazione completata') { 'completo' } else { 'incompleto' }
+    }
     if ($esito -match '^Operazione incompleta: ([^\r\n]+)$') {
         "${NomeFlusso}: $($Matches[1])"
     } elseif ($esito -ne 'Operazione completata') {
@@ -90,6 +238,10 @@ Evita messaggi intermedi. Usa soltanto la riga finale di esito prevista dal file
     }
 }
 
+$runTimer = [System.Diagnostics.Stopwatch]::StartNew()
+$quotaPrima = $null
+$runEsito = 'incompleto'
+Write-UsageLog 'run.avvio'
 try {
     # Rileva automaticamente l'eseguibile di Codex (PATH, npm globale o estensione VS Code)
     $codexExe = $null
@@ -107,6 +259,8 @@ try {
     }
 
     Set-Location -Path $repoPath
+    $quotaPrima = Get-CodexQuota -CodexExe $codexExe
+    Write-UsageLog 'quota.prima' @{ quota = $quotaPrima }
 
     # Esecuzione a catena: 1) Sagre -> 2) Concerti -> 3) Sport
     $esitiIncompleti = @(
@@ -116,13 +270,20 @@ try {
     )
 
     if ($esitiIncompleti.Count -gt 0) { throw ($esitiIncompleti -join ' | ') }
+    $runEsito = 'completo'
     Write-Output 'Operazione completata'
 }
 catch {
+    Write-UsageLog 'run.errore' @{ motivo = $_.Exception.Message }
     [Console]::Error.WriteLine("Operazione incompleta: $($_.Exception.Message -replace '\s+', ' ')")
     exit 1
 }
 finally {
+    if ($quotaPrima) {
+        $quotaDopo = Get-CodexQuota -CodexExe $codexExe
+        Write-UsageLog 'quota.dopo' @{ quota = $quotaDopo; variazioneQuota = (Compare-CodexQuota $quotaPrima $quotaDopo) }
+    }
+    Write-UsageLog 'run.fine' @{ stato = $runEsito; secondi = [Math]::Round($runTimer.Elapsed.TotalSeconds, 2) }
     if ($DEBUG_MODE) {
         Stop-Transcript
     }
