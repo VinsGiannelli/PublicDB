@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-11T09:18:57.385Z",
+  "lastModifiedDate": "2026-12-11T12:12:37.618Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-09T21:21:42.124Z",
@@ -258,7 +258,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-11T09:18:57.385Z",
+    "lastModifiedDate": "2026-12-11T12:12:37.618Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -355,8 +355,8 @@
       "Coro"
     ],
     "sagreExecution": {
-      "lastCompletedStep": "O3",
-      "lastCompletedAt": "2026-12-11T09:11:39.913Z",
+      "lastCompletedStep": "WL",
+      "lastCompletedAt": "2026-12-11T12:12:37.618Z",
       "cycleDate": "2026-12-10",
       "watchlistHash": null
     },
