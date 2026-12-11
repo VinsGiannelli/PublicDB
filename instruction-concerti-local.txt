@@ -1,5 +1,5 @@
 ISTRUZIONI OPERATIVE LOCALI (WINDOWS) — CONCERTI E MUSICA LIVE
-VERSIONE: 1.7 | 2026-12-11
+VERSIONE: 1.8 | 2026-12-11
 Queste istruzioni sono autonome. Il flusso esegue esclusivamente aggiornamenti incrementali e preserva gli eventi già pubblicati secondo le regole qui definite.
 
 OBIETTIVO
@@ -14,7 +14,7 @@ CAMPI DI INPUT DEL FLUSSO
 - venues: eventi.watchlist (lista attuale dei locali live)
 - keywords: eventi.watchlistKeywords (lista attuale delle parole chiave musicali)
 - stato: eventi.concertiExecution
-La blacklist condivisa si trova in eventi.blacklist e prevale sempre. Le watchlist sono liste di input manuali: non eliminarne, rinominarne o riordinarne le voci; non convertirne le keyword in luoghi. Se una voce è in blacklist, escludila soltanto dall'elaborazione.
+Carica eventi.blacklist prima di preparare qualsiasi ricerca web. Applica la sezione BLACKLIST E TERRITORIO in tutte le fasi. Conserva le watchlist manuali con voci, ordine e grafia invariati.
 Non usare i campi dell'altro processo come input della tua watchlist.
 
 SCHEMA STATO
@@ -58,7 +58,10 @@ link = URL Google Calendar precompilato (action=TEMPLATE), con titolo, descrizio
 Non inserire immagini o URL di logo. Non inventare date, luoghi, fonti o durate.
 
 BLACKLIST E TERRITORIO
-La blacklist di eventi.blacklist prevale su ogni risultato: escludi venue, artisti, generi, organizzatori, titoli o fonti espressamente vietati, dopo normalizzazione di maiuscole, accenti e segni. Controlla solo gli item inseriti o aggiornati. Duke Jazz Club e i concerti prevalentemente jazz rimangono esclusi secondo blacklist. Non eliminare o riscrivere la blacklist.
+La blacklist prevale su watchlist e risultati. Normalizza maiuscole, accenti e segni e usa corrispondenze inequivocabili per venue, artisti, generi, organizzatori, titoli e fonti.
+Prima delle query, scarta dalla ricerca le venue e le keyword interamente escluse. In WL considera queste voci fuori copertura richiesta. Se non resta alcuna voce eleggibile, completa la fase senza consultare il web.
+In ogni fase, filtra titoli, estratti e URL dei risultati prima di aprirli. Se identificano con certezza una fonte vietata o un evento escluso, salta il risultato: evita aperture, approfondimenti e fallback per quel risultato. Se un calendario misto contiene anche eventi ammessi, verifica solo quelli. Un termine ambiguo o una corrispondenza parziale non basta per escludere un risultato.
+Prima del salvataggio, ricontrolla solo gli item aggiunti o aggiornati sulla blacklist più recente. Conserva la blacklist e gli item invariati. Duke Jazz Club e i concerti prevalentemente jazz rimangono esclusi secondo blacklist.
 Territorio: Bari, comuni entro circa 60 km, e Matera. Orizzonte di 15 giorni per la ricerca territoriale e di 15 giorni per WL. Ogni ricerca generale o mirata resta limitata alle date valide della finestra assegnata. Non includere eventi fuori territorio o data.
 
 CLASSIFICATORE LOGO
