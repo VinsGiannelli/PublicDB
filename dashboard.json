@@ -1,5 +1,5 @@
 {
-    "lastModifiedDate":  "2026-12-13T12:15:29.826Z",
+    "lastModifiedDate":  "2026-12-13T12:19:30.000Z",
     "timezone":  "Europe/Rome",
     "games":  {
                   "lastModifiedDate":  "2026-12-12T21:40:49.000Z",
@@ -282,7 +282,7 @@
                             ]
               },
     "eventi":  {
-                   "lastModifiedDate":  "2026-12-13T12:15:29.826Z",
+                   "lastModifiedDate":  "2026-12-13T12:19:30.000Z",
                    "watchlist":  [
                                      "Midnight Pub Live â€” Matera",
                                      "ChorÃ¬a - Note di Puglia â€” Bari",
@@ -389,8 +389,8 @@
                                           "watchlistHash":  null
                                       },
                    "concertiExecution":  {
-                                             "lastCompletedStep":  "O2",
-                                             "lastCompletedAt":  "2026-12-13T10:27:41.130Z",
+                                             "lastCompletedStep":  "O3",
+                                             "lastCompletedAt":  "2026-12-13T12:19:30.000Z",
                                              "cycleDate":  "2026-12-12",
                                              "watchlistHash":  null
                                          },
@@ -2842,6 +2842,15 @@
                                      "logo":  "MERCATINO",
                                      "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE\u0026text=Mercatino%20Natalizio\u0026dates=20261225T100000%2F20261226T000000\u0026details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%3B%20dalle%2010%3A00%20alle%2024%3A00\u0026location=Centro%20storico%2C%20Polignano%20a%20Mare\u0026ctz=Europe%2FRome",
                                      "linkDettagliEvento":  "https://www.comune.polignanoamare.ba.it/Novita/Avvisi/Polignano-a-Mare-i-grandi-eventi-dell-anno-dall-estate-al-Natale-2026"
+                                 },
+                                 {
+                                     "title":  "Christmas Gospel Show",
+                                     "subtitle":  "Venerdì 25 dicembre, ore 11:30",
+                                     "dateTime":  "2026-12-25T11:30",
+                                     "text":  "live • Mola di Bari • Piazza XX Settembre • David Gulley & The Cleveland Chorale in concerto gospel",
+                                     "logo":  "LIVE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas%20Gospel%20Show&dates=20261225T113000%2F20261225T113000&details=live%20%E2%80%A2%20Mola%20di%20Bari%20%E2%80%A2%20Piazza%20XX%20Settembre%20%E2%80%A2%20David%20Gulley%20%26%20The%20Cleveland%20Chorale%20in%20concerto%20gospel&location=Piazza%20XX%20Settembre%2C%20Mola%20di%20Bari&ctz=Europe%2FRome",
+                                     "linkDettagliEvento":  "https://www.associazionepadovano.it/eventi/christmas-gospel-show-2026/"
                                  },
                                  {
                                      "title":  "Presepe di Luce",
