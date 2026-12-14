@@ -1,5 +1,5 @@
 {
-    "lastModifiedDate":  "2026-12-14T08:12:10.420Z",
+    "lastModifiedDate":  "2026-12-14T08:14:55.432Z",
     "timezone":  "Europe/Rome",
     "games":  {
                   "lastModifiedDate":  "2026-12-13T21:44:00.000Z",
@@ -319,17 +319,8 @@
                             ]
               },
     "sport":  {
-                  "lastModifiedDate":  "2026-12-12T12:20:38.131Z",
+                  "lastModifiedDate":  "2026-12-14T08:14:55.432Z",
                   "items":  [
-                                {
-                                    "title":  "Bariâ€“Monopoli",
-                                    "subtitle":  "Domenica 13 dicembre 2026, ore 17:30",
-                                    "dateTime":  "2026-12-13T17:30",
-                                    "text":  "Serie C Girone C â€¢ Partita",
-                                    "logo":  "BA",
-                                    "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE\u0026text=Bari%E2%80%93Monopoli\u0026dates=20261213T163000Z%2F20261213T183000Z\u0026details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita\u0026location=Stadio%20San%20Nicola%2C%20Bari\u0026ctz=Europe%2FRome",
-                                    "linkDettagliEvento":  "https://www.monopolicalcio.it/1966/bari-monopoli-info-stadio-per-settore-ospiti/"
-                                },
                                 {
                                     "title":  "Audace Cerignolaâ€“Bari",
                                     "subtitle":  "Sabato 19 dicembre 2026, ore 17:30",
