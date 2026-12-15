@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-15T09:55:03.902Z",
+  "lastModifiedDate": "2026-12-15T09:58:14.745Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-14T21:50:16.000Z",
@@ -309,7 +309,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-15T09:55:03.902Z",
+    "lastModifiedDate": "2026-12-15T09:58:14.745Z",
     "watchlist": [
       "Midnight Pub Live â€” Matera",
       "ChorÃ¬a - Note di Puglia â€” Bari",
@@ -412,30 +412,12 @@
       "watchlistHash": null
     },
     "concertiExecution": {
-      "lastCompletedStep": "WL",
-      "lastCompletedAt": "2026-12-14T08:12:10.420Z",
-      "cycleDate": "2026-12-12",
+      "lastCompletedStep": "O1",
+      "lastCompletedAt": "2026-12-15T09:58:14.745Z",
+      "cycleDate": "2026-12-15",
       "watchlistHash": null
     },
     "items": [
-      {
-        "title": "Christmas Street Artist",
-        "subtitle": "lunedÃ¬ 14 dicembre â€¢ 17:30",
-        "dateTime": "2026-12-14T17:30",
-        "text": "live â€¢ Bari â€¢ itinerante da Via Pavoncelli a Corso Benedetto Croce â€¢ Musicisti e giocolieri",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas+Street+Artist&dates=20261214T1730%2F20261214T1730&details=live+%E2%80%A2+Bari+%E2%80%A2+itinerante+da+Via+Pavoncelli+a+Corso+Benedetto+Croce+%E2%80%A2+Musicisti+e+giocolieri&location=Via+Pavoncelli%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
-      },
-      {
-        "title": "Coro Amedeo dâ€™Aosta",
-        "subtitle": "lunedÃ¬ 14 dicembre â€¢ 18:00",
-        "dateTime": "2026-12-14T18:00",
-        "text": "live â€¢ Bari â€¢ Chiesa di San Giuseppe â€¢ Concerto corale natalizio",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Coro+Amedeo+d%E2%80%99Aosta&dates=20261214T1800%2F20261214T1800&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+di+San+Giuseppe+%E2%80%A2+Concerto+corale+natalizio&location=Chiesa+di+San+Giuseppe%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://madonnellarepublic.com/2026/12/06/mercatini-natale-bari-madonnella/"
-      },
       {
         "title": "Illuminandia â€“ Le Avventure di Pinocchio",
         "subtitle": "MartedÃ¬ 15 dicembre",
@@ -696,6 +678,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gospel+Singers&dates=20261216T1930%2F20261216T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+Santa+Famiglia%2C+Villaggio+dei+Lavoratori+%E2%80%A2+Concerto+di+musica+gospel&location=Chiesa+Santa+Famiglia%2C+Villaggio+dei+Lavoratori%2C+Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
+      },
+      {
+        "title": "Viva la Vida – da Napoli a Buenos Aires",
+        "subtitle": "mercoledì 16 dicembre • 20:00",
+        "dateTime": "2026-12-16T20:00",
+        "text": "live • Bari • Casa del Mutilato, Via Murat 1 • Viaggio musicale dalla canzone napoletana al tango argentino con voce, fisarmonica e violoncello",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Viva%20la%20Vida%20%E2%80%93%20da%20Napoli%20a%20Buenos%20Aires&dates=20261216T200000%2F20261216T200000&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Casa%20del%20Mutilato%2C%20Via%20Murat%201%20%E2%80%A2%20Viaggio%20musicale%20dalla%20canzone%20napoletana%20al%20tango%20argentino%20con%20voce%2C%20fisarmonica%20e%20violoncello&location=Casa%20del%20Mutilato%2C%20Via%20Murat%201%2C%20Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340726.html"
       },
       {
         "title": "Lord Byron Has Got Talent",
