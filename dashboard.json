@@ -1,8 +1,8 @@
 {
-  "lastModifiedDate": "2026-12-15T09:58:14.745Z",
+  "lastModifiedDate": "2026-12-15T21:20:59.000Z",
   "timezone": "Europe/Rome",
   "games": {
-    "lastModifiedDate": "2026-12-14T21:50:16.000Z",
+    "lastModifiedDate": "2026-12-15T21:20:59.000Z",
     "items": [
       {
         "title": "ABRISS - Build to Destroy",
@@ -13,7 +13,7 @@
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671480/header.jpg",
         "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
         "steamRating": "82%",
-        "steamPrice": null,
+        "steamPrice": "14,99€",
         "steamUrl": "https://store.steampowered.com/app/1671480/"
       },
       {
@@ -25,7 +25,7 @@
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728240/header.jpg",
         "link": "https://luna.amazon.com/",
         "steamRating": "91%",
-        "steamPrice": null,
+        "steamPrice": "24,99€",
         "steamUrl": "https://store.steampowered.com/app/728240/"
       },
       {
@@ -61,7 +61,7 @@
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2747550/header.jpg",
         "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
         "steamRating": "84%",
-        "steamPrice": null,
+        "steamPrice": "1,55€",
         "steamUrl": "https://store.steampowered.com/app/2747550/"
       },
       {
@@ -120,8 +120,8 @@
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4782240/header.jpg",
         "link": "https://luna.amazon.com/",
-        "steamRating": null,
-        "steamPrice": null,
+        "steamRating": "75%",
+        "steamPrice": "39,99€",
         "steamUrl": "https://store.steampowered.com/app/4782240/"
       },
       {
@@ -132,7 +132,7 @@
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4901850/header.jpg",
         "link": "https://store.steampowered.com/app/4901850/",
-        "steamRating": "77%",
+        "steamRating": "65%",
         "steamPrice": "Gratis",
         "steamUrl": "https://store.steampowered.com/app/4901850/"
       },
@@ -157,7 +157,7 @@
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg",
         "link": "https://luna.amazon.com/",
         "steamRating": "89%",
-        "steamPrice": null,
+        "steamPrice": "49,99€",
         "steamUrl": "https://store.steampowered.com/app/920210/"
       },
       {
@@ -169,7 +169,7 @@
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/header.jpg",
         "link": "https://luna.amazon.com/",
         "steamRating": "94%",
-        "steamPrice": null,
+        "steamPrice": "29,99€",
         "steamUrl": "https://store.steampowered.com/app/2416450/"
       },
       {
@@ -252,8 +252,8 @@
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3169520/header.jpg",
         "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
-        "steamRating": null,
-        "steamPrice": null,
+        "steamRating": "57%",
+        "steamPrice": "39,99€",
         "steamUrl": "https://store.steampowered.com/app/3169520/"
       },
       {
@@ -265,7 +265,7 @@
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
         "link": "https://luna.amazon.com/",
         "steamRating": "86%",
-        "steamPrice": null,
+        "steamPrice": "59,99€",
         "steamUrl": "https://store.steampowered.com/app/2183900/"
       },
       {
