@@ -1,8 +1,8 @@
 {
-  "lastModifiedDate": "2026-12-15T21:20:59.000Z",
+  "lastModifiedDate": "2026-12-17T21:51:47.000Z",
   "timezone": "Europe/Rome",
   "games": {
-    "lastModifiedDate": "2026-12-15T21:20:59.000Z",
+    "lastModifiedDate": "2026-12-17T21:51:47.000Z",
     "items": [
       {
         "title": "ABRISS - Build to Destroy",
@@ -65,18 +65,6 @@
         "steamUrl": "https://store.steampowered.com/app/2747550/"
       },
       {
-        "title": "Caravan SandWitch",
-        "subtitle": "Amazon Games App",
-        "text": "Avventura esplorativa fantascientifica su un pianeta desertico: guida un furgone, attraversa insediamenti e rovine, aiuta gli abitanti e cerca una persona scomparsa. Riscattabile con Amazon Prime tramite Amazon Games App fino al 16 dicembre 2026.",
-        "createdDate": "2026-10-15",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1582650/header.jpg",
-        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
-        "steamRating": "83%",
-        "steamPrice": "24,99€",
-        "steamUrl": "https://store.steampowered.com/app/1582650/"
-      },
-      {
         "title": "CATAN",
         "subtitle": "Amazon Luna Standard",
         "text": "Adattamento digitale del gioco da tavolo strategico, in cui raccogli e scambi risorse, costruisci strade e insediamenti e competi con amici o avversari controllati dal computer. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
@@ -137,18 +125,6 @@
         "steamUrl": "https://store.steampowered.com/app/4901850/"
       },
       {
-        "title": "Jurassic World Evolution 2",
-        "subtitle": "Epic Games Store",
-        "text": "Gestionale di parchi preistorici ispirato ai film Jurassic World: costruisci habitat, alleva dinosauri, gestisci sicurezza, visitatori e ricerca scientifica affrontando campagne e scenari alternativi. Riscattabile con Amazon Prime tramite Epic Games Store fino al 16 dicembre 2026.",
-        "createdDate": "2026-11-12",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg",
-        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
-        "steamRating": "90%",
-        "steamPrice": "59,99€",
-        "steamUrl": "https://store.steampowered.com/app/1244460/"
-      },
-      {
         "title": "LEGO Star Wars: The Skywalker Saga",
         "subtitle": "Amazon Luna Standard",
         "text": "Avventura LEGO che ripercorre i nove film della saga Skywalker, con esplorazione di pianeti, combattimenti, rompicapi e numerosi personaggi giocabili in una galassia ricca di umorismo. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
@@ -171,6 +147,18 @@
         "steamRating": "94%",
         "steamPrice": "29,99€",
         "steamUrl": "https://store.steampowered.com/app/2416450/"
+      },
+      {
+        "title": "My Time at Sandrock",
+        "subtitle": "Epic Games Store",
+        "text": "Simulazione di vita e gioco di ruolo in una cittadina desertica: raccogli risorse, costruisci macchinari, sviluppa la tua officina e stringi rapporti con gli abitanti. Riscattabile gratuitamente fino al 18 dicembre 2026 alle 17:00.",
+        "createdDate": "2026-12-17",
+        "giveaway": false,
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg",
+        "link": "https://store.epicgames.com/en-US/free-games",
+        "steamRating": "88%",
+        "steamPrice": "34,99€",
+        "steamUrl": "https://store.steampowered.com/app/1084600/"
       },
       {
         "title": "Pink Panther: Diamond Heist",
@@ -197,28 +185,16 @@
         "steamUrl": null
       },
       {
-        "title": "Radiolight",
+        "title": "The Coma 2B: Catacomb",
         "subtitle": "Epic Games Store",
-        "text": "Thriller investigativo ambientato nel 1985: nei panni di un poliziotto esplora un parco nazionale, segui misteriose trasmissioni radio e indaga sulla scomparsa di un bambino. Riscattabile con Amazon Prime tramite Epic Games Store fino al 16 dicembre 2026.",
-        "createdDate": "2026-11-12",
+        "text": "Avventura survival horror coreana nei panni di Youngho, che esplora una dimensione speculare inquietante, evita minacce e scopre i retroscena della serie attraverso esplorazione e sopravvivenza. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "createdDate": "2026-12-17",
         "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1342690/e1dfebf1a87f453712b55035a4613336a6c2394e/header.jpg",
-        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
-        "steamRating": "90%",
-        "steamPrice": "14,79€",
-        "steamUrl": "https://store.steampowered.com/app/1342690/"
-      },
-      {
-        "title": "Skull and Bones Deluxe Edition",
-        "subtitle": "Epic Games Store",
-        "text": "Avventura navale ambientata nell'Oceano Indiano, in cui costruisci e personalizzi navi pirata, affronti battaglie marittime, commerci e completi contratti per accrescere la tua reputazione. Riscattabile gratuitamente su Epic Games Store fino al 17 dicembre 2026 alle 17:00.",
-        "createdDate": "2026-12-10",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853730/header.jpg",
-        "link": "https://store.epicgames.com/en-US/free-games",
-        "steamRating": "67%",
-        "steamPrice": "29,99€",
-        "steamUrl": "https://store.steampowered.com/app/2853730/"
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg",
+        "link": "https://luna.amazon.com/claims/home",
+        "steamRating": "72%",
+        "steamPrice": null,
+        "steamUrl": "https://store.steampowered.com/app/1781890/"
       },
       {
         "title": "The Man with the Bag – Naughty or Nice",
