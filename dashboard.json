@@ -1,8 +1,8 @@
 {
-  "lastModifiedDate": "2026-12-17T21:51:47.000Z",
+  "lastModifiedDate": "2026-12-19T21:21:02.000Z",
   "timezone": "Europe/Rome",
   "games": {
-    "lastModifiedDate": "2026-12-17T21:51:47.000Z",
+    "lastModifiedDate": "2026-12-19T21:21:02.000Z",
     "items": [
       {
         "title": "ABRISS - Build to Destroy",
@@ -63,6 +63,18 @@
         "steamRating": "84%",
         "steamPrice": "1,55€",
         "steamUrl": "https://store.steampowered.com/app/2747550/"
+      },
+      {
+        "title": "Bunnyhop",
+        "subtitle": "Epic Games Store",
+        "text": "Avventura platform rilassante nella valle di Cloverbell: raccogli verdure attraverso quattro stagioni, aiuta altri conigli, evita le volpi e sviluppa un accogliente villaggio sotterraneo. Riscattabile gratuitamente fino al 31 dicembre 2026 alle 23:00.",
+        "createdDate": null,
+        "giveaway": false,
+        "imageUrl": "https://placehold.co/460x215?text=Bunnyhop",
+        "link": "https://store.epicgames.com/p/bunnyhop-a179fb?lang=it",
+        "steamRating": null,
+        "steamPrice": null,
+        "steamUrl": null
       },
       {
         "title": "CATAN",
@@ -149,18 +161,6 @@
         "steamUrl": "https://store.steampowered.com/app/2416450/"
       },
       {
-        "title": "My Time at Sandrock",
-        "subtitle": "Epic Games Store",
-        "text": "Simulazione di vita e gioco di ruolo in una cittadina desertica: raccogli risorse, costruisci macchinari, sviluppa la tua officina e stringi rapporti con gli abitanti. Riscattabile gratuitamente fino al 18 dicembre 2026 alle 17:00.",
-        "createdDate": "2026-12-17",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg",
-        "link": "https://store.epicgames.com/en-US/free-games",
-        "steamRating": "88%",
-        "steamPrice": "34,99€",
-        "steamUrl": "https://store.steampowered.com/app/1084600/"
-      },
-      {
         "title": "Pink Panther: Diamond Heist",
         "subtitle": "Amazon Luna Standard",
         "text": "Party game competitivo in cui lanci personaggi animali attraverso scenari colorati, sfrutti abilità speciali e gareggi con gli amici per conquistare diamanti e raggiungere il furgone. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
@@ -187,7 +187,7 @@
       {
         "title": "The Coma 2B: Catacomb",
         "subtitle": "Epic Games Store",
-        "text": "Avventura survival horror coreana nei panni di Youngho, che esplora una dimensione speculare inquietante, evita minacce e scopre i retroscena della serie attraverso esplorazione e sopravvivenza. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "text": "Avventura survival horror coreana nei panni di Youngho, che esplora una dimensione speculare inquietante, evita minacce e scopre i retroscena della serie attraverso esplorazione e sopravvivenza. Riscattabile con Amazon Prime tramite Epic Games Store. Scadenza riportata: 21 gennaio 2027.",
         "createdDate": "2026-12-17",
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg",
@@ -207,6 +207,18 @@
         "steamRating": null,
         "steamPrice": null,
         "steamUrl": null
+      },
+      {
+        "title": "Vampire Party",
+        "subtitle": "Steam",
+        "text": "Party game d'azione rétro con arene competitive per quattro giocatori, personaggi sbloccabili e combattimenti a colpi di rocce, missili e armi speciali, in locale oppure online. Riscattabile gratuitamente fino al 20 dicembre 2026 alle 17:00.",
+        "createdDate": "2026-12-18",
+        "giveaway": false,
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5711280/header.jpg",
+        "link": "https://store.steampowered.com/app/5711280/",
+        "steamRating": null,
+        "steamPrice": "Gratis",
+        "steamUrl": "https://store.steampowered.com/app/5711280/"
       },
       {
         "title": "WarBreeds",
