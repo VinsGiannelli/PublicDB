@@ -1,8 +1,8 @@
 {
-  "lastModifiedDate": "2026-12-19T21:21:02.000Z",
+  "lastModifiedDate": "2026-12-20T21:07:12.000Z",
   "timezone": "Europe/Rome",
   "games": {
-    "lastModifiedDate": "2026-12-19T21:21:02.000Z",
+    "lastModifiedDate": "2026-12-20T21:07:12.000Z",
     "items": [
       {
         "title": "ABRISS - Build to Destroy",
@@ -125,6 +125,18 @@
         "steamUrl": "https://store.steampowered.com/app/4782240/"
       },
       {
+        "title": "Graveyard Keeper",
+        "subtitle": "Epic Games Store",
+        "text": "Simulatore gestionale medievale con umorismo nero: gestisci un cimitero, raccogli materiali, costruisci strumenti, coltiva risorse e affronta dilemmi morali mentre sviluppi la tua attività. Riscattabile gratuitamente fino al 21 dicembre 2026 alle 17:00.",
+        "createdDate": "2026-12-20",
+        "giveaway": false,
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/599140/header.jpg",
+        "link": "https://store.epicgames.com/en-US/free-games",
+        "steamRating": "84%",
+        "steamPrice": null,
+        "steamUrl": "https://store.steampowered.com/app/599140/"
+      },
+      {
         "title": "I Missed the Apocalypse",
         "subtitle": "Steam",
         "text": "Survival strategico ambientato nel 2055 dopo un'invasione aliena: raccogli risorse, costruisci basi e robot, automatizza la produzione e difenditi dalle ondate notturne di nemici. Acquisibile gratuitamente su Steam prima del passaggio a pagamento; riscattare entro il 31 dicembre 2026 per prudenza.",
@@ -207,18 +219,6 @@
         "steamRating": null,
         "steamPrice": null,
         "steamUrl": null
-      },
-      {
-        "title": "Vampire Party",
-        "subtitle": "Steam",
-        "text": "Party game d'azione rétro con arene competitive per quattro giocatori, personaggi sbloccabili e combattimenti a colpi di rocce, missili e armi speciali, in locale oppure online. Riscattabile gratuitamente fino al 20 dicembre 2026 alle 17:00.",
-        "createdDate": "2026-12-18",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5711280/header.jpg",
-        "link": "https://store.steampowered.com/app/5711280/",
-        "steamRating": null,
-        "steamPrice": "Gratis",
-        "steamUrl": "https://store.steampowered.com/app/5711280/"
       },
       {
         "title": "WarBreeds",
