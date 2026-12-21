@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-21T17:10:32.581Z",
+  "lastModifiedDate": "2026-12-21T17:12:11.220Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-20T21:07:12.000Z",
@@ -283,16 +283,16 @@
     ]
   },
   "sport": {
-    "lastModifiedDate": "2026-12-14T08:14:55.432Z",
+    "lastModifiedDate": "2026-12-21T17:12:11.220Z",
     "items": [
       {
-        "title": "Audace Cerignolaâ€“Bari",
-        "subtitle": "Sabato 19 dicembre 2026, ore 17:30",
-        "dateTime": "2026-12-19T17:30",
-        "text": "Serie C Girone C â€¢ Partita",
+        "title": "Cavese–Bari",
+        "subtitle": "Domenica 3 gennaio 2027, ore 12:30",
+        "dateTime": "2027-01-03T12:30",
+        "text": "Serie C Girone C • Partita",
         "logo": "BA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Audace%20Cerignola%E2%80%93Bari&dates=20261219T163000Z%2F20261219T183000Z&details=Serie%20C%20Girone%20C%20%E2%80%A2%20Partita&location=Stadio%20Domenico%20Monterisi%2C%20Cerignola&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.bariviva.it/sport/tutte-le-partite-del-bari-fino-al-3-gennaio/"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cavese%E2%80%93Bari&dates=20270103T113000Z%2F20270103T133000Z&details=Serie+C+Girone+C+%E2%80%A2+Partita&location=Stadio+Comunale+Simonetta+Lamberti%2C+Cava+de%E2%80%99+Tirreni&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.cavese1919.com/event/cavese-bari/"
       }
     ]
   },
