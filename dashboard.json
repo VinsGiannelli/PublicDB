@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-21T17:12:11.220Z",
+  "lastModifiedDate": "2026-12-21T17:44:24.741Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-20T21:07:12.000Z",
@@ -297,7 +297,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-21T17:10:32.581Z",
+    "lastModifiedDate": "2026-12-21T17:44:24.741Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -394,9 +394,9 @@
       "Coro"
     ],
     "sagreExecution": {
-      "lastCompletedStep": "O3",
-      "lastCompletedAt": "2026-12-15T09:55:03.902Z",
-      "cycleDate": "2026-12-13",
+      "lastCompletedStep": "T10",
+      "lastCompletedAt": "2026-12-21T17:44:24.741Z",
+      "cycleDate": "2026-12-21",
       "watchlistHash": null
     },
     "concertiExecution": {
@@ -452,6 +452,15 @@
         "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
       },
       {
+        "title": "Il Presepe che unisce",
+        "subtitle": "Lunedì 21 dicembre",
+        "dateTime": "2026-12-21T00:00",
+        "text": "evento tradizionale • Barletta • Piazzetta Mons. Giuseppe Damato • Presepe allestito dalla Pro Loco.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261221%2F20261222&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
         "title": "Botteghe delle Mani",
         "subtitle": "Lunedì 21 dicembre, ore 09:00",
         "dateTime": "2026-12-21T09:00",
@@ -482,10 +491,10 @@
         "title": "Matera Christmas Village",
         "subtitle": "Lunedì 21 dicembre, ore 10:00",
         "dateTime": "2026-12-21T10:00",
-        "text": "mercatino • Matera • Piazza Vittorio Veneto e via Luigi La Vista • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
+        "text": "mercatino • Matera • Piazza Vittorio Veneto, via Luigi La Vista e via Don Minzoni • Mercatino natalizio con artigianato e prodotti tipici. Orario 10:00–24:00.",
         "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261221T100000%2F20261222T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera+Christmas+Village&dates=20261221T100000%2F20261222T000000&details=mercatino+%E2%80%A2+Matera+%E2%80%A2+Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni+%E2%80%A2+Mercatino+natalizio+con+artigianato+e+prodotti+tipici.+Orario+10%3A00%E2%80%9324%3A00.&location=Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sassilive.it/events/matera-christmas-village-2026-2027-con-i-mercatini-di-natale-fra-luci-sapori-e-tradizioni-iniziativa-italia-eventi-inaugurazione-con-gruppo-storico-i-normanni-luceria-aps-e-spettacolo-incan/"
       },
       {
         "title": "Mercatini di Natale sulla Muraglia",
@@ -549,6 +558,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261221T180000%2F20261221T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
+        "title": "Natale al Chiostro",
+        "subtitle": "Lunedì 21 dicembre, ore 18:00",
+        "dateTime": "2026-12-21T18:00",
+        "text": "mercatino • Fasano • Chiostro dei Minori Osservanti • Mercatino solidale con le associazioni in rete. Orario 18:00–20:00.",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Natale+al+Chiostro&dates=20261221T180000%2F20261221T200000&details=mercatino+%E2%80%A2+Fasano+%E2%80%A2+Chiostro+dei+Minori+Osservanti+%E2%80%A2+Mercatino+solidale+con+le+associazioni+in+rete.+Orario+18%3A00%E2%80%9320%3A00.&location=Chiostro+dei+Minori+Osservanti%2C+Fasano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html"
       },
       {
         "title": "Segui la Stella – Natività d’Autore",
@@ -658,6 +676,15 @@
         "linkDettagliEvento": "https://www.sassilive.it/events/concerto-finale-degli-allievi-della-masterclass-con-cecilia-ziano-e-alessandro-deljavan-le-monacelle-vivaverdi-multikulti-matera/"
       },
       {
+        "title": "Il Presepe che unisce",
+        "subtitle": "Martedì 22 dicembre",
+        "dateTime": "2026-12-22T00:00",
+        "text": "evento tradizionale • Barletta • Piazzetta Mons. Giuseppe Damato • Presepe allestito dalla Pro Loco.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261222%2F20261223&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
         "title": "Botteghe delle Mani",
         "subtitle": "Martedì 22 dicembre, ore 09:00",
         "dateTime": "2026-12-22T09:00",
@@ -688,10 +715,10 @@
         "title": "Matera Christmas Village",
         "subtitle": "Martedì 22 dicembre, ore 10:00",
         "dateTime": "2026-12-22T10:00",
-        "text": "mercatino • Matera • Piazza Vittorio Veneto e via Luigi La Vista • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
+        "text": "mercatino • Matera • Piazza Vittorio Veneto, via Luigi La Vista e via Don Minzoni • Mercatino natalizio con artigianato e prodotti tipici. Orario 10:00–24:00.",
         "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261222T100000%2F20261223T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera+Christmas+Village&dates=20261222T100000%2F20261223T000000&details=mercatino+%E2%80%A2+Matera+%E2%80%A2+Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni+%E2%80%A2+Mercatino+natalizio+con+artigianato+e+prodotti+tipici.+Orario+10%3A00%E2%80%9324%3A00.&location=Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sassilive.it/events/matera-christmas-village-2026-2027-con-i-mercatini-di-natale-fra-luci-sapori-e-tradizioni-iniziativa-italia-eventi-inaugurazione-con-gruppo-storico-i-normanni-luceria-aps-e-spettacolo-incan/"
       },
       {
         "title": "Mercatini di Natale sulla Muraglia",
@@ -755,6 +782,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261222T180000%2F20261222T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
+        "title": "Natale al Chiostro",
+        "subtitle": "Martedì 22 dicembre, ore 18:00",
+        "dateTime": "2026-12-22T18:00",
+        "text": "mercatino • Fasano • Chiostro dei Minori Osservanti • Mercatino solidale con le associazioni in rete. Orario 18:00–20:00.",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Natale+al+Chiostro&dates=20261222T180000%2F20261222T200000&details=mercatino+%E2%80%A2+Fasano+%E2%80%A2+Chiostro+dei+Minori+Osservanti+%E2%80%A2+Mercatino+solidale+con+le+associazioni+in+rete.+Orario+18%3A00%E2%80%9320%3A00.&location=Chiostro+dei+Minori+Osservanti%2C+Fasano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html"
       },
       {
         "title": "Segui la Stella – Natività d’Autore",
@@ -874,6 +910,24 @@
         "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
       },
       {
+        "title": "Il Presepe che unisce",
+        "subtitle": "Mercoledì 23 dicembre",
+        "dateTime": "2026-12-23T00:00",
+        "text": "evento tradizionale • Barletta • Piazzetta Mons. Giuseppe Damato • Presepe allestito dalla Pro Loco.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261223%2F20261224&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
+        "title": "Riscopro la bellezza del presepe e del suono delle pastorelle",
+        "subtitle": "Mercoledì 23 dicembre",
+        "dateTime": "2026-12-23T00:00",
+        "text": "evento tradizionale • Rutigliano • Vie del centro • Pastorelle per le vie del paese dalla sera del 23 alle prime ore del 24 dicembre.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Riscopro+la+bellezza+del+presepe+e+del+suono+delle+pastorelle&dates=20261223%2F20261224&details=evento+tradizionale+%E2%80%A2+Rutigliano+%E2%80%A2+Vie+del+centro+%E2%80%A2+Pastorelle+per+le+vie+del+paese+dalla+sera+del+23+alle+prime+ore+del+24+dicembre.&location=Vie+del+centro%2C+Rutigliano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://andiamoinpuglia.it/eventi/riscopro-la-bellezza-del-presepe-e-del-suono-delle-pastorelle-rutigliano-2026/"
+      },
+      {
         "title": "Botteghe delle Mani",
         "subtitle": "Mercoledì 23 dicembre, ore 09:00",
         "dateTime": "2026-12-23T09:00",
@@ -904,10 +958,10 @@
         "title": "Matera Christmas Village",
         "subtitle": "Mercoledì 23 dicembre, ore 10:00",
         "dateTime": "2026-12-23T10:00",
-        "text": "mercatino • Matera • Piazza Vittorio Veneto e via Luigi La Vista • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
+        "text": "mercatino • Matera • Piazza Vittorio Veneto, via Luigi La Vista e via Don Minzoni • Mercatino natalizio con artigianato e prodotti tipici. Orario 10:00–24:00.",
         "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261223T100000%2F20261224T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera+Christmas+Village&dates=20261223T100000%2F20261224T000000&details=mercatino+%E2%80%A2+Matera+%E2%80%A2+Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni+%E2%80%A2+Mercatino+natalizio+con+artigianato+e+prodotti+tipici.+Orario+10%3A00%E2%80%9324%3A00.&location=Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sassilive.it/events/matera-christmas-village-2026-2027-con-i-mercatini-di-natale-fra-luci-sapori-e-tradizioni-iniziativa-italia-eventi-inaugurazione-con-gruppo-storico-i-normanni-luceria-aps-e-spettacolo-incan/"
       },
       {
         "title": "Mercatini di Natale sulla Muraglia",
@@ -1081,6 +1135,24 @@
         "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
       },
       {
+        "title": "Il Presepe che unisce",
+        "subtitle": "Giovedì 24 dicembre",
+        "dateTime": "2026-12-24T00:00",
+        "text": "evento tradizionale • Barletta • Piazzetta Mons. Giuseppe Damato • Presepe allestito dalla Pro Loco.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261224%2F20261225&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
+        "title": "Riscopro la bellezza del presepe e del suono delle pastorelle",
+        "subtitle": "Giovedì 24 dicembre",
+        "dateTime": "2026-12-24T00:00",
+        "text": "evento tradizionale • Rutigliano • Vie del centro • Pastorelle per le vie del paese dalla sera del 23 alle prime ore del 24 dicembre.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Riscopro+la+bellezza+del+presepe+e+del+suono+delle+pastorelle&dates=20261224%2F20261225&details=evento+tradizionale+%E2%80%A2+Rutigliano+%E2%80%A2+Vie+del+centro+%E2%80%A2+Pastorelle+per+le+vie+del+paese+dalla+sera+del+23+alle+prime+ore+del+24+dicembre.&location=Vie+del+centro%2C+Rutigliano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://andiamoinpuglia.it/eventi/riscopro-la-bellezza-del-presepe-e-del-suono-delle-pastorelle-rutigliano-2026/"
+      },
+      {
         "title": "Tradizione del capitone",
         "subtitle": "giovedì 24 dicembre • 04:00",
         "dateTime": "2026-12-24T04:00",
@@ -1118,12 +1190,12 @@
       },
       {
         "title": "Matera Christmas Village",
-        "subtitle": "giovedì 24 dicembre • 10:00",
+        "subtitle": "Giovedì 24 dicembre, ore 10:00",
         "dateTime": "2026-12-24T10:00",
-        "text": "mercatino • Matera • Piazza Vittorio Veneto e via Luigi La Vista • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
+        "text": "mercatino • Matera • Piazza Vittorio Veneto, via Luigi La Vista e via Don Minzoni • Mercatino natalizio con artigianato e prodotti tipici. Orario 10:00–24:00.",
         "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261224T100000%2F20261224T100000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20Via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera+Christmas+Village&dates=20261224T100000%2F20261225T000000&details=mercatino+%E2%80%A2+Matera+%E2%80%A2+Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni+%E2%80%A2+Mercatino+natalizio+con+artigianato+e+prodotti+tipici.+Orario+10%3A00%E2%80%9324%3A00.&location=Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sassilive.it/events/matera-christmas-village-2026-2027-con-i-mercatini-di-natale-fra-luci-sapori-e-tradizioni-iniziativa-italia-eventi-inaugurazione-con-gruppo-storico-i-normanni-luceria-aps-e-spettacolo-incan/"
       },
       {
         "title": "Mercatini di Natale sulla Muraglia",
@@ -1178,6 +1250,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261224T170000%2F20261224T170000&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato%3B%20dalle%2017%3A00&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/337095.html"
+      },
+      {
+        "title": "Solenne Processione di Gesù Bambino",
+        "subtitle": "Giovedì 24 dicembre, ore 17:15",
+        "dateTime": "2026-12-24T17:15",
+        "text": "evento tradizionale • Monopoli • Chiesa di San Leonardo e vie del centro storico • Processione della Vigilia accompagnata da pastorali natalizie.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Solenne+Processione+di+Ges%C3%B9+Bambino&dates=20261224T171500&details=evento+tradizionale+%E2%80%A2+Monopoli+%E2%80%A2+Chiesa+di+San+Leonardo+e+vie+del+centro+storico+%E2%80%A2+Processione+della+Vigilia+accompagnata+da+pastorali+natalizie.&location=Chiesa+di+San+Leonardo+e+vie+del+centro+storico%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/341539.html"
       },
       {
         "title": "Natale al Chiostro",
@@ -1261,6 +1342,15 @@
         "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
       },
       {
+        "title": "Il Presepe che unisce",
+        "subtitle": "Venerdì 25 dicembre",
+        "dateTime": "2026-12-25T00:00",
+        "text": "evento tradizionale • Barletta • Piazzetta Mons. Giuseppe Damato • Presepe allestito dalla Pro Loco.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261225%2F20261226&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "venerdì 25 dicembre • 09:00",
         "dateTime": "2026-12-25T09:00",
@@ -1280,12 +1370,12 @@
       },
       {
         "title": "Matera Christmas Village",
-        "subtitle": "venerdì 25 dicembre • 10:00",
+        "subtitle": "Venerdì 25 dicembre, ore 10:00",
         "dateTime": "2026-12-25T10:00",
-        "text": "mercatino • Matera • Piazza Vittorio Veneto e via Luigi La Vista • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
+        "text": "mercatino • Matera • Piazza Vittorio Veneto, via Luigi La Vista e via Don Minzoni • Mercatino natalizio con artigianato e prodotti tipici. Orario 10:00–24:00.",
         "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261225T100000%2F20261226T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20Via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera+Christmas+Village&dates=20261225T100000%2F20261226T000000&details=mercatino+%E2%80%A2+Matera+%E2%80%A2+Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni+%E2%80%A2+Mercatino+natalizio+con+artigianato+e+prodotti+tipici.+Orario+10%3A00%E2%80%9324%3A00.&location=Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sassilive.it/events/matera-christmas-village-2026-2027-con-i-mercatini-di-natale-fra-luci-sapori-e-tradizioni-iniziativa-italia-eventi-inaugurazione-con-gruppo-storico-i-normanni-luceria-aps-e-spettacolo-incan/"
       },
       {
         "title": "Mercatini di Natale sulla Muraglia",
@@ -1441,6 +1531,24 @@
         "linkDettagliEvento": "https://monopolitourism.com/2026/12/04/il-natale-a-monopoli/"
       },
       {
+        "title": "Mercatini di Natale",
+        "subtitle": "Sabato 26 dicembre",
+        "dateTime": "2026-12-26T00:00",
+        "text": "mercatino • Cisternino • Corso Umberto • Mercatini del programma natalizio comunale.",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini+di+Natale&dates=20261226%2F20261227&details=mercatino+%E2%80%A2+Cisternino+%E2%80%A2+Corso+Umberto+%E2%80%A2+Mercatini+del+programma+natalizio+comunale.&location=Corso+Umberto%2C+Cisternino&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.cisternino.br.it/eventi/3691639/natale-cisternino-2026"
+      },
+      {
+        "title": "Il Presepe che unisce",
+        "subtitle": "Sabato 26 dicembre",
+        "dateTime": "2026-12-26T00:00",
+        "text": "evento tradizionale • Barletta • Piazzetta Mons. Giuseppe Damato • Presepe allestito dalla Pro Loco.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261226%2F20261227&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
         "title": "Presepe Vivente nei Sassi",
         "subtitle": "sabato 26 dicembre • 09:00",
         "dateTime": "2026-12-26T09:00",
@@ -1478,12 +1586,12 @@
       },
       {
         "title": "Matera Christmas Village",
-        "subtitle": "sabato 26 dicembre • 10:00",
+        "subtitle": "Sabato 26 dicembre, ore 10:00",
         "dateTime": "2026-12-26T10:00",
-        "text": "mercatino • Matera • Piazza Vittorio Veneto e via Luigi La Vista • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
+        "text": "mercatino • Matera • Piazza Vittorio Veneto, via Luigi La Vista e via Don Minzoni • Mercatino natalizio con artigianato e prodotti tipici. Orario 10:00–24:00.",
         "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261226T100000%2F20261227T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20Via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera+Christmas+Village&dates=20261226T100000%2F20261227T000000&details=mercatino+%E2%80%A2+Matera+%E2%80%A2+Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni+%E2%80%A2+Mercatino+natalizio+con+artigianato+e+prodotti+tipici.+Orario+10%3A00%E2%80%9324%3A00.&location=Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sassilive.it/events/matera-christmas-village-2026-2027-con-i-mercatini-di-natale-fra-luci-sapori-e-tradizioni-iniziativa-italia-eventi-inaugurazione-con-gruppo-storico-i-normanni-luceria-aps-e-spettacolo-incan/"
       },
       {
         "title": "Mercatini di Natale sulla Muraglia",
@@ -1549,6 +1657,15 @@
         "linkDettagliEvento": "https://www.carnevalediputignano.it/a-putignano-il-carnevale-comincia-a-natale-il-26-dicembre-le-propaggini-con-le-fantapropaggini-e-il-premio-del-pubblico-il-19-e-20-dicembre-il-cammino-di-san-ceppone/"
       },
       {
+        "title": "Il paese diventa presepe",
+        "subtitle": "Sabato 26 dicembre, ore 16:00",
+        "dateTime": "2026-12-26T16:00",
+        "text": "evento tradizionale • Cisternino • Centro storico, ingresso da Piazza Mazzini • Quinta edizione del presepe vivente. Orario 16:00–20:30.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+paese+diventa+presepe&dates=20261226T160000%2F20261226T203000&details=evento+tradizionale+%E2%80%A2+Cisternino+%E2%80%A2+Centro+storico%2C+ingresso+da+Piazza+Mazzini+%E2%80%A2+Quinta+edizione+del+presepe+vivente.+Orario+16%3A00%E2%80%9320%3A30.&location=Centro+storico%2C+ingresso+da+Piazza+Mazzini%2C+Cisternino&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.cisternino.br.it/eventi/3691639/natale-cisternino-2026"
+      },
+      {
         "title": "56° Presepe Vivente",
         "subtitle": "sabato 26 dicembre • 16:30",
         "dateTime": "2026-12-26T16:30",
@@ -1565,6 +1682,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+Natale+con+Francesco&dates=20261226T170000%2F20261226T200000&details=evento+tradizionale+%E2%80%A2+Trani+%E2%80%A2+Centro+storico%2C+ingresso+da+via+Beltrani+%E2%80%A2+21%C2%AA+edizione%2C+con+quadri+scenici+e+antichi+mestieri%3B+dalle+17%3A00+alle+20%3A00&location=Centro+storico%2C+ingresso+da+via+Beltrani%2C+Trani&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.trani.bt.it/it/news/natale-a-trani-2026-dal-4-dicembre-al-6-gennaio-tanti-appuntamenti-in-citta"
+      },
+      {
+        "title": "Il Presepe Vivente",
+        "subtitle": "Sabato 26 dicembre, ore 17:00",
+        "dateTime": "2026-12-26T17:00",
+        "text": "evento tradizionale • Massafra • Piazza Garibaldi e Via La Terra • Rievocazione della Natività e degli antichi mestieri a cura di MassafraNostra APS. Orario 17:00–21:00.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+Vivente&dates=20261226T170000%2F20261226T210000&details=evento+tradizionale+%E2%80%A2+Massafra+%E2%80%A2+Piazza+Garibaldi+e+Via+La+Terra+%E2%80%A2+Rievocazione+della+Nativit%C3%A0+e+degli+antichi+mestieri+a+cura+di+MassafraNostra+APS.+Orario+17%3A00%E2%80%9321%3A00.&location=Piazza+Garibaldi+e+Via+La+Terra%2C+Massafra&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://visitmassafra.it/it/eventi/presepe-vivente-2026"
       },
       {
         "title": "Presepe Vivente all’epoca di San Francesco",
@@ -1646,6 +1772,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261226T180000%2F20261226T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
+        "title": "La Via dei Presepi",
+        "subtitle": "Sabato 26 dicembre, ore 18:00",
+        "dateTime": "2026-12-26T18:00",
+        "text": "evento tradizionale • Massafra • Centro storico • Percorso tra i presepi esposti nel borgo storico.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La+Via+dei+Presepi&dates=20261226T180000&details=evento+tradizionale+%E2%80%A2+Massafra+%E2%80%A2+Centro+storico+%E2%80%A2+Percorso+tra+i+presepi+esposti+nel+borgo+storico.&location=Centro+storico%2C+Massafra&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://visitmassafra.it/it/eventi/la-via-dei-presepi-2026"
       },
       {
         "title": "L’Eco di Betlemme",
@@ -1809,6 +1944,24 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/triggiano/presepe-vivente-212622"
       },
       {
+        "title": "Mercatini di Natale",
+        "subtitle": "Domenica 27 dicembre",
+        "dateTime": "2026-12-27T00:00",
+        "text": "mercatino • Cisternino • Corso Umberto • Mercatini del programma natalizio comunale.",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini+di+Natale&dates=20261227%2F20261228&details=mercatino+%E2%80%A2+Cisternino+%E2%80%A2+Corso+Umberto+%E2%80%A2+Mercatini+del+programma+natalizio+comunale.&location=Corso+Umberto%2C+Cisternino&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.cisternino.br.it/eventi/3691639/natale-cisternino-2026"
+      },
+      {
+        "title": "Il Presepe che unisce",
+        "subtitle": "Domenica 27 dicembre",
+        "dateTime": "2026-12-27T00:00",
+        "text": "evento tradizionale • Barletta • Piazzetta Mons. Giuseppe Damato • Presepe allestito dalla Pro Loco.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261227%2F20261228&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "domenica 27 dicembre • 09:00",
         "dateTime": "2026-12-27T09:00",
@@ -1828,12 +1981,12 @@
       },
       {
         "title": "Matera Christmas Village",
-        "subtitle": "domenica 27 dicembre • 10:00",
+        "subtitle": "Domenica 27 dicembre, ore 10:00",
         "dateTime": "2026-12-27T10:00",
-        "text": "mercatino • Matera • Piazza Vittorio Veneto e via Luigi La Vista • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
+        "text": "mercatino • Matera • Piazza Vittorio Veneto, via Luigi La Vista e via Don Minzoni • Mercatino natalizio con artigianato e prodotti tipici. Orario 10:00–24:00.",
         "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261227T100000%2F20261228T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera+Christmas+Village&dates=20261227T100000%2F20261228T000000&details=mercatino+%E2%80%A2+Matera+%E2%80%A2+Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni+%E2%80%A2+Mercatino+natalizio+con+artigianato+e+prodotti+tipici.+Orario+10%3A00%E2%80%9324%3A00.&location=Piazza+Vittorio+Veneto%2C+via+Luigi+La+Vista+e+via+Don+Minzoni%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sassilive.it/events/matera-christmas-village-2026-2027-con-i-mercatini-di-natale-fra-luci-sapori-e-tradizioni-iniziativa-italia-eventi-inaugurazione-con-gruppo-storico-i-normanni-luceria-aps-e-spettacolo-incan/"
       },
       {
         "title": "Mercatini di Natale sulla Muraglia",
@@ -1899,6 +2052,15 @@
         "linkDettagliEvento": "https://monopolitourism.com/2026/12/04/il-natale-a-monopoli/"
       },
       {
+        "title": "Il paese diventa presepe",
+        "subtitle": "Domenica 27 dicembre, ore 16:00",
+        "dateTime": "2026-12-27T16:00",
+        "text": "evento tradizionale • Cisternino • Centro storico, ingresso da Piazza Mazzini • Quinta edizione del presepe vivente. Orario 16:00–20:30.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+paese+diventa+presepe&dates=20261227T160000%2F20261227T203000&details=evento+tradizionale+%E2%80%A2+Cisternino+%E2%80%A2+Centro+storico%2C+ingresso+da+Piazza+Mazzini+%E2%80%A2+Quinta+edizione+del+presepe+vivente.+Orario+16%3A00%E2%80%9320%3A30.&location=Centro+storico%2C+ingresso+da+Piazza+Mazzini%2C+Cisternino&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://comune.cisternino.br.it/eventi/3691639/natale-cisternino-2026"
+      },
+      {
         "title": "56° Presepe Vivente",
         "subtitle": "domenica 27 dicembre • 16:30",
         "dateTime": "2026-12-27T16:30",
@@ -1915,6 +2077,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+Natale+con+Francesco&dates=20261227T170000%2F20261227T200000&details=evento+tradizionale+%E2%80%A2+Trani+%E2%80%A2+Centro+storico%2C+ingresso+da+via+Beltrani+%E2%80%A2+21%C2%AA+edizione%2C+con+quadri+scenici+e+antichi+mestieri%3B+dalle+17%3A00+alle+20%3A00&location=Centro+storico%2C+ingresso+da+via+Beltrani%2C+Trani&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.trani.bt.it/it/news/natale-a-trani-2026-dal-4-dicembre-al-6-gennaio-tanti-appuntamenti-in-citta"
+      },
+      {
+        "title": "Il Presepe Vivente",
+        "subtitle": "Domenica 27 dicembre, ore 17:00",
+        "dateTime": "2026-12-27T17:00",
+        "text": "evento tradizionale • Massafra • Piazza Garibaldi e Via La Terra • Rievocazione della Natività e degli antichi mestieri a cura di MassafraNostra APS. Orario 17:00–21:00.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+Vivente&dates=20261227T170000%2F20261227T210000&details=evento+tradizionale+%E2%80%A2+Massafra+%E2%80%A2+Piazza+Garibaldi+e+Via+La+Terra+%E2%80%A2+Rievocazione+della+Nativit%C3%A0+e+degli+antichi+mestieri+a+cura+di+MassafraNostra+APS.+Orario+17%3A00%E2%80%9321%3A00.&location=Piazza+Garibaldi+e+Via+La+Terra%2C+Massafra&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://visitmassafra.it/it/eventi/presepe-vivente-2026"
       },
       {
         "title": "Presepe Vivente all’epoca di San Francesco",
@@ -2123,6 +2294,15 @@
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lipso%2C+Puni+e+Sip.for.nell&dates=20261228%2F20261229&details=live+%E2%80%A2+Andria+%E2%80%A2+Officina+San+Domenico+%E2%80%A2+Lipso+dal+vivo+con+la+band+al+Sando+Natale&location=Officina+San+Domenico%2C+Andria&ctz=Europe%2FRome"
       },
       {
+        "title": "Il Presepe che unisce",
+        "subtitle": "Lunedì 28 dicembre",
+        "dateTime": "2026-12-28T00:00",
+        "text": "evento tradizionale • Barletta • Piazzetta Mons. Giuseppe Damato • Presepe allestito dalla Pro Loco.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261228%2F20261229&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "lunedì 28 dicembre • 09:00",
         "dateTime": "2026-12-28T09:00",
@@ -2256,6 +2436,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261229%2F20261230&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Il Presepe che unisce",
+        "subtitle": "Martedì 29 dicembre",
+        "dateTime": "2026-12-29T00:00",
+        "text": "evento tradizionale • Barletta • Piazzetta Mons. Giuseppe Damato • Presepe allestito dalla Pro Loco.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261229%2F20261230&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
       },
       {
         "title": "Villaggio del Gusto",
@@ -2402,6 +2591,15 @@
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=7"
       },
       {
+        "title": "Il Presepe che unisce",
+        "subtitle": "Mercoledì 30 dicembre",
+        "dateTime": "2026-12-30T00:00",
+        "text": "evento tradizionale • Barletta • Piazzetta Mons. Giuseppe Damato • Presepe allestito dalla Pro Loco.",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261230%2F20261231&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "mercoledì 30 dicembre • 09:00",
         "dateTime": "2026-12-30T09:00",
@@ -2472,6 +2670,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261230T180000%2F20261230T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
+        "title": "Natale al Chiostro",
+        "subtitle": "Mercoledì 30 dicembre, ore 18:00",
+        "dateTime": "2026-12-30T18:00",
+        "text": "mercatino • Fasano • Chiostro dei Minori Osservanti • Mercatino solidale con le associazioni in rete. Orario 18:00–20:00.",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Natale+al+Chiostro&dates=20261230T180000%2F20261230T200000&details=mercatino+%E2%80%A2+Fasano+%E2%80%A2+Chiostro+dei+Minori+Osservanti+%E2%80%A2+Mercatino+solidale+con+le+associazioni+in+rete.+Orario+18%3A00%E2%80%9320%3A00.&location=Chiostro+dei+Minori+Osservanti%2C+Fasano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html"
       },
       {
         "title": "Segui la Stella – Natività d’Autore",
