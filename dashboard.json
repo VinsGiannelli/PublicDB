@@ -1,8 +1,8 @@
 {
-  "lastModifiedDate": "2026-12-21T17:47:41.972Z",
+  "lastModifiedDate": "2026-12-21T21:50:30.000Z",
   "timezone": "Europe/Rome",
   "games": {
-    "lastModifiedDate": "2026-12-20T21:07:12.000Z",
+    "lastModifiedDate": "2026-12-21T21:50:30.000Z",
     "items": [
       {
         "title": "ABRISS - Build to Destroy",
@@ -113,6 +113,18 @@
         "steamUrl": null
       },
       {
+        "title": "Demonic Mahjong",
+        "subtitle": "Epic Games Store",
+        "text": "Roguelike strategico ambientato negli inferi, in cui combini tessere del mahjong, recluti spiriti alleati e utilizzi reliquie per potenziare le combinazioni e sconfiggere boss. Riscattabile gratuitamente fino al 22 dicembre 2026 alle 17:00.",
+        "createdDate": "2026-12-21",
+        "giveaway": false,
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3444020/header.jpg",
+        "link": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
+        "steamRating": "93%",
+        "steamPrice": "12,36€",
+        "steamUrl": "https://store.steampowered.com/app/3444020/"
+      },
+      {
         "title": "Dog Man: Bark in Action",
         "subtitle": "Amazon Luna Standard",
         "text": "Avventura d'azione ispirata ai fumetti di Dav Pilkey, con dieci personaggi dotati di abilità differenti, gadget, livelli platform e scontri contro boss per salvare la città. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
@@ -123,18 +135,6 @@
         "steamRating": "75%",
         "steamPrice": "39,99€",
         "steamUrl": "https://store.steampowered.com/app/4782240/"
-      },
-      {
-        "title": "Graveyard Keeper",
-        "subtitle": "Epic Games Store",
-        "text": "Simulatore gestionale medievale con umorismo nero: gestisci un cimitero, raccogli materiali, costruisci strumenti, coltiva risorse e affronta dilemmi morali mentre sviluppi la tua attività. Riscattabile gratuitamente fino al 21 dicembre 2026 alle 17:00.",
-        "createdDate": "2026-12-20",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/599140/header.jpg",
-        "link": "https://store.epicgames.com/en-US/free-games",
-        "steamRating": "84%",
-        "steamPrice": null,
-        "steamUrl": "https://store.steampowered.com/app/599140/"
       },
       {
         "title": "I Missed the Apocalypse",
@@ -205,7 +205,7 @@
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg",
         "link": "https://luna.amazon.com/claims/home",
         "steamRating": "72%",
-        "steamPrice": null,
+        "steamPrice": "3,74€",
         "steamUrl": "https://store.steampowered.com/app/1781890/"
       },
       {
@@ -267,6 +267,18 @@
         "steamRating": "67%",
         "steamPrice": "29,99€",
         "steamUrl": "https://store.steampowered.com/app/679110/"
+      },
+      {
+        "title": "What Do You Meme?® The Video Game",
+        "subtitle": "Amazon Luna Standard",
+        "text": "Party game digitale ispirato al gioco di carte omonimo, in cui i partecipanti abbinano didascalie a immagini divertenti e competono creando meme attraverso i propri telefoni. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
+        "createdDate": "2026-12-10",
+        "giveaway": false,
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3744110/header.jpg",
+        "link": "https://luna.amazon.com/game/what-do-you-meme-the-party-video-game/B0HW9L6B1J",
+        "steamRating": null,
+        "steamPrice": "19,99€",
+        "steamUrl": "https://store.steampowered.com/app/3744110/"
       },
       {
         "title": "Wondering Heart",
