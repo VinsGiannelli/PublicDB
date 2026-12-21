@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-20T21:07:12.000Z",
+  "lastModifiedDate": "2026-12-21T17:05:57.751Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-20T21:07:12.000Z",
@@ -297,7 +297,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-15T09:58:14.745Z",
+    "lastModifiedDate": "2026-12-21T17:05:57.751Z",
     "watchlist": [
       "Midnight Pub Live â€” Matera",
       "ChorÃ¬a - Note di Puglia â€” Bari",
@@ -407,96 +407,6 @@
     },
     "items": [
       {
-        "title": "Illuminandia â€“ Le Avventure di Pinocchio",
-        "subtitle": "MartedÃ¬ 15 dicembre",
-        "dateTime": "2026-12-15T00:00",
-        "text": "evento tradizionale â€¢ Monopoli â€¢ Piazza Vittorio Emanuele II e centro storico â€¢ Percorso di luminarie natalizie; dallâ€™imbrunire fino alle 24:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261215%2F20261216&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
-      },
-      {
-        "title": "Mercatino di Natale",
-        "subtitle": "MartedÃ¬ 15 dicembre",
-        "dateTime": "2026-12-15T00:00",
-        "text": "mercatino â€¢ Conversano â€¢ Piazza Aldo Moro â€¢ Sei casette in legno, prodotti e idee regalo",
-        "logo": "MERCATINO",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261215T00%3A00%2F20261216&ctz=Europe%2FRome"
-      },
-      {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "MartedÃ¬ 15 dicembre",
-        "dateTime": "2026-12-15T00:00",
-        "text": "mercatino â€¢ Alberobello â€¢ Piazza del Popolo â€¢ Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261215%2F20261216&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
-        "title": "Botteghe delle Mani",
-        "subtitle": "MartedÃ¬ 15 dicembre, ore 09:00",
-        "dateTime": "2026-12-15T09:00",
-        "text": "mercatino â€¢ Bitonto â€¢ Villa Comunale â€¢ Mercatino artigianale natalizio con produzioni locali; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261215T090000%2F20261215T090000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20con%20produzioni%20locali%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
-      },
-      {
-        "title": "Villaggio del Gusto",
-        "subtitle": "MartedÃ¬ 15 dicembre, ore 09:00",
-        "dateTime": "2026-12-15T09:00",
-        "text": "mercatino â€¢ Bari â€¢ Piazza Umberto I â€¢ Stand gastronomici, artigianato e prodotti tipici; dalle 09:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261215T090000%2F20261215T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
-      },
-      {
-        "title": "Matera Christmas Village",
-        "subtitle": "MartedÃ¬ 15 dicembre, ore 10:00",
-        "dateTime": "2026-12-15T10:00",
-        "text": "mercatino â€¢ Matera â€¢ Piazza Vittorio Veneto e via Luigi La Vista â€¢ Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261215T100000%2F20261216T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Mercatini di Natale sulla Muraglia",
-        "subtitle": "MartedÃ¬ 15 dicembre, ore 10:00",
-        "dateTime": "2026-12-15T10:00",
-        "text": "mercatino â€¢ Bari â€¢ Via Venezia, Bari Vecchia â€¢ Casette di artigianato e specialitÃ  natalizie; dalle 10:00 alle 22:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261215T100000%2F20261215T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%20Casette%20di%20artigianato%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.paesechevai.it/puglia/bari/mercatini-di-natale-sulla-muraglia/"
-      },
-      {
-        "title": "Mercatino Natalizio",
-        "subtitle": "MartedÃ¬ 15 dicembre, ore 10:00",
-        "dateTime": "2026-12-15T10:00",
-        "text": "mercatino â€¢ Polignano a Mare â€¢ Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso â€¢ Casette di artigianato e prodotti enogastronomici; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261215T100000%2F20261216T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
-      },
-      {
-        "title": "Luci di Natale â€“ Mercatini",
-        "subtitle": "MartedÃ¬ 15 dicembre, ore 16:00",
-        "dateTime": "2026-12-15T16:00",
-        "text": "mercatino â€¢ Locorotondo â€¢ Villa Comunale Giuseppe Garibaldi â€¢ Mercatini natalizi; dalle 16:00 alle 22:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261215T160000%2F20261215T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
-      },
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "MartedÃ¬ 15 dicembre, ore 16:00",
-        "dateTime": "2026-12-15T16:00",
-        "text": "evento tradizionale â€¢ Alberobello â€¢ Ex Hotel dei Trulli, Via Isonzo â€¢ Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261215T160000%2F20261215T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Christmas Street Artist",
         "subtitle": "martedÃ¬ 15 dicembre â€¢ 17:30",
         "dateTime": "2026-12-15T17:30",
@@ -504,15 +414,6 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas+Street+Artist&dates=20261215T1730%2F20261215T1730&details=live+%E2%80%A2+Bari+%E2%80%A2+itinerante+tra+Via+Salandra+e+Viale+Orazio+Flacco+%E2%80%A2+Musicisti+e+giocolieri&location=Via+Salandra%2C+Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
-      },
-      {
-        "title": "I Presepi del Chiostro",
-        "subtitle": "MartedÃ¬ 15 dicembre, ore 18:00",
-        "dateTime": "2026-12-15T18:00",
-        "text": "evento tradizionale â€¢ Fasano â€¢ UniversitÃ  del Tempo Libero (Portici) â€¢ Mostra internazionale di presepi, XIII edizione; dalle 18:00 alle 20:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261215T180000%2F20261215T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
         "title": "The Sound of Christmas",
@@ -531,123 +432,6 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Singing+Christmas&dates=20261215T2030%2F20261215T2030&details=live+%E2%80%A2+Bisceglie+%E2%80%A2+Politeama+Italia+%E2%80%A2+Concerto+dei+canti+di+Natale+dell%E2%80%99associazione+Fagipamafra&location=Politeama+Italia%2C+Bisceglie&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://andiamoinpuglia.it/eventi/singing-christmas-i-canti-di-natale-bisceglie-2026/"
-      },
-      {
-        "title": "Illuminandia â€“ Le Avventure di Pinocchio",
-        "subtitle": "MercoledÃ¬ 16 dicembre",
-        "dateTime": "2026-12-16T00:00",
-        "text": "evento tradizionale â€¢ Monopoli â€¢ Piazza Vittorio Emanuele II e centro storico â€¢ Percorso di luminarie natalizie; dallâ€™imbrunire fino alle 24:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261216%2F20261217&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
-      },
-      {
-        "title": "Mercatino di Natale",
-        "subtitle": "MercoledÃ¬ 16 dicembre",
-        "dateTime": "2026-12-16T00:00",
-        "text": "mercatino â€¢ Conversano â€¢ Piazza Aldo Moro â€¢ Sei casette in legno, prodotti e idee regalo",
-        "logo": "MERCATINO",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261216T00%3A00%2F20261217&ctz=Europe%2FRome"
-      },
-      {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "MercoledÃ¬ 16 dicembre",
-        "dateTime": "2026-12-16T00:00",
-        "text": "mercatino â€¢ Alberobello â€¢ Piazza del Popolo â€¢ Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261216%2F20261217&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
-        "title": "Festa della Madonna della Madia",
-        "subtitle": "MercoledÃ¬ 16 dicembre, ore 05:00",
-        "dateTime": "2026-12-16T05:00",
-        "text": "festa patronale â€¢ Monopoli â€¢ Cala Batteria e centro storico â€¢ Tradizionale approdo dellâ€™icona alle 05:00 e processione verso la Basilica Cattedrale alle 05:45",
-        "logo": "PATRONALE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festa%20della%20Madonna%20della%20Madia&dates=20261216T050000%2F20261216T050000&details=festa%20patronale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Cala%20Batteria%20e%20centro%20storico%20%E2%80%A2%20Tradizionale%20approdo%20dell%E2%80%99icona%20alle%2005%3A00%20e%20processione%20verso%20la%20Basilica%20Cattedrale%20alle%2005%3A45&location=Cala%20Batteria%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.monopolitimes.com/2026/11/25/monopoli-festa-madonna-della-madia-2026-programma-storia-1117/"
-      },
-      {
-        "title": "Botteghe delle Mani",
-        "subtitle": "MercoledÃ¬ 16 dicembre, ore 09:00",
-        "dateTime": "2026-12-16T09:00",
-        "text": "mercatino â€¢ Bitonto â€¢ Villa Comunale â€¢ Mercatino artigianale natalizio con produzioni locali; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261216T090000%2F20261216T090000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20con%20produzioni%20locali%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
-      },
-      {
-        "title": "Villaggio del Gusto",
-        "subtitle": "MercoledÃ¬ 16 dicembre, ore 09:00",
-        "dateTime": "2026-12-16T09:00",
-        "text": "mercatino â€¢ Bari â€¢ Piazza Umberto I â€¢ Stand gastronomici, artigianato e prodotti tipici; dalle 09:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261216T090000%2F20261216T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
-      },
-      {
-        "title": "Matera Christmas Village",
-        "subtitle": "MercoledÃ¬ 16 dicembre, ore 10:00",
-        "dateTime": "2026-12-16T10:00",
-        "text": "mercatino â€¢ Matera â€¢ Piazza Vittorio Veneto e via Luigi La Vista â€¢ Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261216T100000%2F20261217T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Mercatini di Natale sulla Muraglia",
-        "subtitle": "MercoledÃ¬ 16 dicembre, ore 10:00",
-        "dateTime": "2026-12-16T10:00",
-        "text": "mercatino â€¢ Bari â€¢ Via Venezia, Bari Vecchia â€¢ Casette di artigianato e specialitÃ  natalizie; dalle 10:00 alle 22:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261216T100000%2F20261216T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%20Casette%20di%20artigianato%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.paesechevai.it/puglia/bari/mercatini-di-natale-sulla-muraglia/"
-      },
-      {
-        "title": "Mercatino Natalizio",
-        "subtitle": "MercoledÃ¬ 16 dicembre, ore 10:00",
-        "dateTime": "2026-12-16T10:00",
-        "text": "mercatino â€¢ Polignano a Mare â€¢ Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso â€¢ Casette di artigianato e prodotti enogastronomici; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261216T100000%2F20261217T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
-      },
-      {
-        "title": "Luci di Natale â€“ Mercatini",
-        "subtitle": "MercoledÃ¬ 16 dicembre, ore 16:00",
-        "dateTime": "2026-12-16T16:00",
-        "text": "mercatino â€¢ Locorotondo â€¢ Villa Comunale Giuseppe Garibaldi â€¢ Mercatini natalizi; dalle 16:00 alle 22:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261216T160000%2F20261216T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
-      },
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "MercoledÃ¬ 16 dicembre, ore 16:00",
-        "dateTime": "2026-12-16T16:00",
-        "text": "evento tradizionale â€¢ Alberobello â€¢ Ex Hotel dei Trulli, Via Isonzo â€¢ Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261216T160000%2F20261216T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
-        "title": "I Presepi del Chiostro",
-        "subtitle": "MercoledÃ¬ 16 dicembre, ore 18:00",
-        "dateTime": "2026-12-16T18:00",
-        "text": "evento tradizionale â€¢ Fasano â€¢ UniversitÃ  del Tempo Libero (Portici) â€¢ Mostra internazionale di presepi, XIII edizione; dalle 18:00 alle 20:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261216T180000%2F20261216T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
-      },
-      {
-        "title": "Presepiando Monopoli",
-        "subtitle": "MercoledÃ¬ 16 dicembre, ore 18:00",
-        "dateTime": "2026-12-16T18:00",
-        "text": "evento tradizionale â€¢ Monopoli â€¢ Chiese e luoghi storici del centro â€¢ Percorso diffuso di dodici presepi; apertura dalle 18:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepiando%20Monopoli&dates=20261216T180000%2F20261216T180000&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Chiese%20e%20luoghi%20storici%20del%20centro%20%E2%80%A2%20Percorso%20diffuso%20di%20dodici%20presepi%3B%20apertura%20dalle%2018%3A00%20alle%2022%3A00&location=Chiese%20e%20luoghi%20storici%20del%20centro%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Natale-a-Monopoli-tra-tradizione-cultura-e-spettacolo"
       },
       {
         "title": "Street Band con Assurd Batukada",
@@ -704,96 +488,6 @@
         "linkDettagliEvento": "https://www.orchestramagnagrecia.info/event/american-christmas-gospel/"
       },
       {
-        "title": "Illuminandia â€“ Le Avventure di Pinocchio",
-        "subtitle": "GiovedÃ¬ 17 dicembre",
-        "dateTime": "2026-12-17T00:00",
-        "text": "evento tradizionale â€¢ Monopoli â€¢ Piazza Vittorio Emanuele II e centro storico â€¢ Percorso di luminarie natalizie; dallâ€™imbrunire fino alle 24:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261217%2F20261218&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
-      },
-      {
-        "title": "Mercatino di Natale",
-        "subtitle": "GiovedÃ¬ 17 dicembre",
-        "dateTime": "2026-12-17T00:00",
-        "text": "mercatino â€¢ Conversano â€¢ Piazza Aldo Moro â€¢ Sei casette in legno, prodotti e idee regalo",
-        "logo": "MERCATINO",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261217T00%3A00%2F20261218&ctz=Europe%2FRome"
-      },
-      {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "GiovedÃ¬ 17 dicembre",
-        "dateTime": "2026-12-17T00:00",
-        "text": "mercatino â€¢ Alberobello â€¢ Piazza del Popolo â€¢ Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261217%2F20261218&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
-        "title": "Botteghe delle Mani",
-        "subtitle": "GiovedÃ¬ 17 dicembre, ore 09:00",
-        "dateTime": "2026-12-17T09:00",
-        "text": "mercatino â€¢ Bitonto â€¢ Villa Comunale â€¢ Mercatino artigianale natalizio con produzioni locali; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261217T090000%2F20261217T090000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20con%20produzioni%20locali%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
-      },
-      {
-        "title": "Villaggio del Gusto",
-        "subtitle": "GiovedÃ¬ 17 dicembre, ore 09:00",
-        "dateTime": "2026-12-17T09:00",
-        "text": "mercatino â€¢ Bari â€¢ Piazza Umberto I â€¢ Stand gastronomici, artigianato e prodotti tipici; dalle 09:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261217T090000%2F20261217T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
-      },
-      {
-        "title": "Matera Christmas Village",
-        "subtitle": "GiovedÃ¬ 17 dicembre, ore 10:00",
-        "dateTime": "2026-12-17T10:00",
-        "text": "mercatino â€¢ Matera â€¢ Piazza Vittorio Veneto e via Luigi La Vista â€¢ Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261217T100000%2F20261218T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Mercatini di Natale sulla Muraglia",
-        "subtitle": "GiovedÃ¬ 17 dicembre, ore 10:00",
-        "dateTime": "2026-12-17T10:00",
-        "text": "mercatino â€¢ Bari â€¢ Via Venezia, Bari Vecchia â€¢ Casette di artigianato e specialitÃ  natalizie; dalle 10:00 alle 22:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261217T100000%2F20261217T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%20Casette%20di%20artigianato%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.paesechevai.it/puglia/bari/mercatini-di-natale-sulla-muraglia/"
-      },
-      {
-        "title": "Mercatino Natalizio",
-        "subtitle": "GiovedÃ¬ 17 dicembre, ore 10:00",
-        "dateTime": "2026-12-17T10:00",
-        "text": "mercatino â€¢ Polignano a Mare â€¢ Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso â€¢ Casette di artigianato e prodotti enogastronomici; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261217T100000%2F20261218T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
-      },
-      {
-        "title": "Luci di Natale â€“ Mercatini",
-        "subtitle": "GiovedÃ¬ 17 dicembre, ore 16:00",
-        "dateTime": "2026-12-17T16:00",
-        "text": "mercatino â€¢ Locorotondo â€¢ Villa Comunale Giuseppe Garibaldi â€¢ Mercatini natalizi; dalle 16:00 alle 22:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261217T160000%2F20261217T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
-      },
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "GiovedÃ¬ 17 dicembre, ore 16:00",
-        "dateTime": "2026-12-17T16:00",
-        "text": "evento tradizionale â€¢ Alberobello â€¢ Ex Hotel dei Trulli, Via Isonzo â€¢ Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261217T160000%2F20261217T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Candle Harmony",
         "subtitle": "giovedÃ¬ 17 dicembre â€¢ 18:00",
         "dateTime": "2026-12-17T18:00",
@@ -801,15 +495,6 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Candle+Harmony&dates=20261217T1800%2F20261217T1800&details=live+%E2%80%A2+Putignano+%E2%80%A2+Piazza+Teatro+%E2%80%A2+Quartetto+d%E2%80%99archi+a+lume+di+candela%3B+replica+alle+20%3A45&location=Piazza+Teatro%2C+Putignano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.putignano.ba.it/anteprima/novita_3430.html"
-      },
-      {
-        "title": "I Presepi del Chiostro",
-        "subtitle": "GiovedÃ¬ 17 dicembre, ore 18:00",
-        "dateTime": "2026-12-17T18:00",
-        "text": "evento tradizionale â€¢ Fasano â€¢ UniversitÃ  del Tempo Libero (Portici) â€¢ Mostra internazionale di presepi, XIII edizione; dalle 18:00 alle 20:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261217T180000%2F20261217T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
       },
       {
         "title": "Gospel Singers",
@@ -866,114 +551,6 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340653.html"
       },
       {
-        "title": "Illuminandia â€“ Le Avventure di Pinocchio",
-        "subtitle": "VenerdÃ¬ 18 dicembre",
-        "dateTime": "2026-12-18T00:00",
-        "text": "evento tradizionale â€¢ Monopoli â€¢ Piazza Vittorio Emanuele II e centro storico â€¢ Percorso di luminarie natalizie; dallâ€™imbrunire fino alle 24:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261218%2F20261219&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
-      },
-      {
-        "title": "Mercatino di Natale",
-        "subtitle": "VenerdÃ¬ 18 dicembre",
-        "dateTime": "2026-12-18T00:00",
-        "text": "mercatino â€¢ Conversano â€¢ Piazza Aldo Moro â€¢ Sei casette in legno, prodotti e idee regalo",
-        "logo": "MERCATINO",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261218T00%3A00%2F20261219&ctz=Europe%2FRome"
-      },
-      {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "VenerdÃ¬ 18 dicembre",
-        "dateTime": "2026-12-18T00:00",
-        "text": "mercatino â€¢ Alberobello â€¢ Piazza del Popolo â€¢ Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261218%2F20261219&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
-        "title": "Botteghe delle Mani",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 09:00",
-        "dateTime": "2026-12-18T09:00",
-        "text": "mercatino â€¢ Bitonto â€¢ Villa Comunale â€¢ Mercatino artigianale natalizio con produzioni locali; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261218T090000%2F20261218T090000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20con%20produzioni%20locali%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://comune.bitonto.ba.it/it/eventi/iconico-natale-2026"
-      },
-      {
-        "title": "Villaggio del Gusto",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 09:00",
-        "dateTime": "2026-12-18T09:00",
-        "text": "mercatino â€¢ Bari â€¢ Piazza Umberto I â€¢ Stand gastronomici, artigianato e prodotti tipici; dalle 09:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261218T090000%2F20261218T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
-      },
-      {
-        "title": "Matera Christmas Village",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 10:00",
-        "dateTime": "2026-12-18T10:00",
-        "text": "mercatino â€¢ Matera â€¢ Piazza Vittorio Veneto e via Luigi La Vista â€¢ Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261218T100000%2F20261219T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Mercatini di Natale sulla Muraglia",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 10:00",
-        "dateTime": "2026-12-18T10:00",
-        "text": "mercatino â€¢ Bari â€¢ Via Venezia, Bari Vecchia â€¢ Casette di artigianato e specialitÃ  natalizie; dalle 10:00 alle 22:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261218T100000%2F20261218T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%20Casette%20di%20artigianato%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.paesechevai.it/puglia/bari/mercatini-di-natale-sulla-muraglia/"
-      },
-      {
-        "title": "Mercatino Natalizio",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 10:00",
-        "dateTime": "2026-12-18T10:00",
-        "text": "mercatino â€¢ Polignano a Mare â€¢ Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso â€¢ Casette di artigianato e prodotti enogastronomici; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261218T100000%2F20261219T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
-      },
-      {
-        "title": "Luci di Natale â€“ Mercatini",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 16:00",
-        "dateTime": "2026-12-18T16:00",
-        "text": "mercatino â€¢ Locorotondo â€¢ Villa Comunale Giuseppe Garibaldi â€¢ Mercatini natalizi; dalle 16:00 alle 22:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261218T160000%2F20261218T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
-      },
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 16:00",
-        "dateTime": "2026-12-18T16:00",
-        "text": "evento tradizionale â€¢ Alberobello â€¢ Ex Hotel dei Trulli, Via Isonzo â€¢ Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 23:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261218T160000%2F20261218T233000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2023%3A30&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
-        "title": "Borgo del Natale",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 17:30",
-        "dateTime": "2026-12-18T17:30",
-        "text": "evento tradizionale â€¢ Bisceglie â€¢ Centro storico â€¢ Mercatino solidale, villaggio natalizio e tradizioni popolari; dalle 17:30 alle 21:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Borgo%20del%20Natale&dates=20261218T173000%2F20261218T213000&details=evento%20tradizionale%20%E2%80%A2%20Bisceglie%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Mercatino%20solidale%2C%20villaggio%20natalizio%20e%20tradizioni%20popolari%3B%20dalle%2017%3A30%20alle%2021%3A30&location=Centro%20storico%2C%20Bisceglie&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.bisceglieviva.it/notizie/borgo-natale-centro-storico-5-27-dicembre/"
-      },
-      {
-        "title": "Mercatini della SolidarietÃ ",
-        "subtitle": "venerdÃ¬ 18 dicembre â€¢ 17:30",
-        "dateTime": "2026-12-18T17:30",
-        "text": "mercatino â€¢ Acquaviva delle Fonti â€¢ Piazza Vittorio Emanuele II â€¢ Banchi solidali dellâ€™I.C. De Amicis â€“ Giovanni XXIII; dalle 17:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini+della+Solidariet%C3%A0&dates=20261218T1730%2F20261218T1730&details=mercatino+%E2%80%A2+Acquaviva+delle+Fonti+%E2%80%A2+Piazza+Vittorio+Emanuele+II+%E2%80%A2+Banchi+solidali+dell%E2%80%99I.C.+De+Amicis+%E2%80%93+Giovanni+XXIII%3B+dalle+17%3A30&location=Piazza+Vittorio+Emanuele+II%2C+Acquaviva+delle+Fonti&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://comune.acquaviva.ba.it/area_letturaNotizia/639925/pagsistema.html"
-      },
-      {
         "title": "Basso di Natale",
         "subtitle": "venerdÃ¬ 18 dicembre â€¢ 18:00",
         "dateTime": "2026-12-18T18:00",
@@ -981,24 +558,6 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Basso+di+Natale&dates=20261218T1800%2F20261218T1800&details=live+%E2%80%A2+Bari+%E2%80%A2+piazzale+antistante+la+Chiesa+San+Pasquale+%E2%80%A2+Trio+con+flauto%2C+vibrafono+e+contrabbasso&location=Chiesa+San+Pasquale%2C+Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
-      },
-      {
-        "title": "I Presepi del Chiostro",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 18:00",
-        "dateTime": "2026-12-18T18:00",
-        "text": "evento tradizionale â€¢ Fasano â€¢ UniversitÃ  del Tempo Libero (Portici) â€¢ Mostra internazionale di presepi, XIII edizione; dalle 18:00 alle 20:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261218T180000%2F20261218T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
-      },
-      {
-        "title": "Presepiando Monopoli",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 18:00",
-        "dateTime": "2026-12-18T18:00",
-        "text": "evento tradizionale â€¢ Monopoli â€¢ Chiese e luoghi storici del centro â€¢ Percorso diffuso di dodici presepi; apertura dalle 18:00 alle 22:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepiando%20Monopoli&dates=20261218T180000%2F20261218T180000&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Chiese%20e%20luoghi%20storici%20del%20centro%20%E2%80%A2%20Percorso%20diffuso%20di%20dodici%20presepi%3B%20apertura%20dalle%2018%3A00%20alle%2022%3A00&location=Chiese%20e%20luoghi%20storici%20del%20centro%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Natale-a-Monopoli-tra-tradizione-cultura-e-spettacolo"
       },
       {
         "title": "MyES Christmas Music Show",
@@ -1100,150 +659,6 @@
         "linkDettagliEvento": "https://www.midnightpublive.com/event/rock-80s/"
       },
       {
-        "title": "Dolce Natale",
-        "subtitle": "Sabato 19 dicembre",
-        "dateTime": "2026-12-19T00:00",
-        "text": "sagra â€¢ Acquaviva delle Fonti â€¢ Piazza dei Martiri del 1799 â€¢ Serata enogastronomica organizzata dalla Pro Loco Curtomartino",
-        "logo": "SAGRA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dolce%20Natale&dates=20261219%2F20261220&details=sagra%20%E2%80%A2%20Acquaviva%20delle%20Fonti%20%E2%80%A2%20Piazza%20dei%20Martiri%20del%201799%20%E2%80%A2%20Serata%20enogastronomica%20organizzata%20dalla%20Pro%20Loco%20Curtomartino&location=Piazza%20dei%20Martiri%20del%201799%2C%20Acquaviva%20delle%20Fonti&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://comune.acquaviva.ba.it/area_letturaNotizia/639925/pagsistema.html"
-      },
-      {
-        "title": "Illuminandia â€“ Le Avventure di Pinocchio",
-        "subtitle": "Sabato 19 dicembre",
-        "dateTime": "2026-12-19T00:00",
-        "text": "evento tradizionale â€¢ Monopoli â€¢ Piazza Vittorio Emanuele II e centro storico â€¢ Percorso di luminarie natalizie; dallâ€™imbrunire fino alle 24:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261219%2F20261220&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
-      },
-      {
-        "title": "La Notte Bianca",
-        "subtitle": "sabato 19 dicembre",
-        "dateTime": "2026-12-19T00:00",
-        "text": "mercatino â€¢ Grumo Appula â€¢ Centro storico e scorci antichi â€¢ Bancarelle artigianali, prodotti tipici, street food e animazione",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La+Notte+Bianca&dates=20261219%2F20261220&details=mercatino+%E2%80%A2+Grumo+Appula+%E2%80%A2+Centro+storico+e+scorci+antichi+%E2%80%A2+Bancarelle+artigianali%2C+prodotti+tipici%2C+street+food+e+animazione&location=Centro+storico%2C+Grumo+Appula&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.chesagra.it/puglia/ba/grumo-appula/la-notte-bianca"
-      },
-      {
-        "title": "Mercatini dâ€™Inverno",
-        "subtitle": "sabato 19 dicembre",
-        "dateTime": "2026-12-19T00:00",
-        "text": "mercatino â€¢ Trani â€¢ Piazza della Repubblica â€¢ Banchi di Puglia Antiqua per lâ€™intera giornata",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini+d%E2%80%99Inverno&dates=20261219%2F20261220&details=mercatino+%E2%80%A2+Trani+%E2%80%A2+Piazza+della+Repubblica+%E2%80%A2+Banchi+di+Puglia+Antiqua+per+l%E2%80%99intera+giornata&location=Piazza+della+Repubblica%2C+Trani&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://comune.trani.bt.it/it/news/natale-a-trani-2026-dal-4-dicembre-al-6-gennaio-tanti-appuntamenti-in-citta"
-      },
-      {
-        "title": "Mercatini di Natale",
-        "subtitle": "Sabato 19 dicembre",
-        "dateTime": "2026-12-19T00:00",
-        "text": "mercatino â€¢ Bari â€¢ Parrocchia San Giuseppe, Largo Monsignor Curi â€¢ Mercatini di Natale a cura della Parrocchia",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&dates=20261219%2F20261220&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Parrocchia%20San%20Giuseppe%2C%20Largo%20Monsignor%20Curi%20%E2%80%A2%20Mercatini%20di%20Natale%20a%20cura%20della%20Parrocchia&location=Parrocchia%20San%20Giuseppe%2C%20Largo%20Monsignor%20Curi%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/eventi/mercatini-di-natale/"
-      },
-      {
-        "title": "Mercatino di Natale",
-        "subtitle": "Sabato 19 dicembre",
-        "dateTime": "2026-12-19T00:00",
-        "text": "mercatino â€¢ Conversano â€¢ Piazza Aldo Moro â€¢ Sei casette in legno, prodotti e idee regalo",
-        "logo": "MERCATINO",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261219T00%3A00%2F20261220&ctz=Europe%2FRome"
-      },
-      {
-        "title": "Oâ€™Presepio",
-        "subtitle": "Sabato 19 dicembre",
-        "dateTime": "2026-12-19T00:00",
-        "text": "evento tradizionale â€¢ Altamura â€¢ Giardini della Parrocchia Maria Madre della Chiesa, Carmine Nuovo â€¢ Presepe vivente napoletano con mercatini, spettacoli e area food",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=O%E2%80%99Presepio&dates=20261219%2F20261220&details=evento%20tradizionale%20%E2%80%A2%20Altamura%20%E2%80%A2%20Giardini%20della%20Parrocchia%20Maria%20Madre%20della%20Chiesa%2C%20Carmine%20Nuovo%20%E2%80%A2%20Presepe%20vivente%20napoletano%20con%20mercatini%2C%20spettacoli%20e%20area%20food&location=Giardini%20della%20Parrocchia%20Maria%20Madre%20della%20Chiesa%2C%20Carmine%20Nuovo%2C%20Altamura&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://trovasagre.com/evento/opresepio-il-presepe-vivente-napoletano-di-altamura-altamura-ba-2026"
-      },
-      {
-        "title": "Presepe Vivente nei Sassi",
-        "subtitle": "Sabato 19 dicembre",
-        "dateTime": "2026-12-19T00:00",
-        "text": "evento tradizionale â€¢ Matera â€¢ Sasso Caveoso â€¢ XVI edizione â€œVera Fratellanzaâ€, percorso di 1,5 km con oltre 200 figuranti",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20nei%20Sassi&dates=20261219%2F20261220&details=evento%20tradizionale%20%E2%80%A2%20Matera%20%E2%80%A2%20Sasso%20Caveoso%20%E2%80%A2%20XVI%20edizione%20%E2%80%9CVera%20Fratellanza%E2%80%9D%2C%20percorso%20di%201%2C5%20km%20con%20oltre%20200%20figuranti&location=Sasso%20Caveoso%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/teatro/8718/xvi_edizione_presepe_vivente_nei_sassi_di_matera?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Sabato 19 dicembre",
-        "dateTime": "2026-12-19T00:00",
-        "text": "mercatino â€¢ Alberobello â€¢ Piazza del Popolo â€¢ Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261219%2F20261220&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
-        "title": "Botteghe delle Mani",
-        "subtitle": "Sabato 19 dicembre, ore 09:00",
-        "dateTime": "2026-12-19T09:00",
-        "text": "mercatino â€¢ Bitonto â€¢ Villa Comunale â€¢ Mercatino artigianale natalizio della Confartigianato; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261219T090000%2F20261219T210000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20della%20Confartigianato%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
-      },
-      {
-        "title": "Villaggio del Gusto",
-        "subtitle": "Sabato 19 dicembre, ore 09:00",
-        "dateTime": "2026-12-19T09:00",
-        "text": "mercatino â€¢ Bari â€¢ Piazza Umberto I â€¢ Stand gastronomici, artigianato e prodotti tipici; dalle 09:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261219T090000%2F20261219T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
-      },
-      {
-        "title": "Luci di Natale â€“ Mercatini",
-        "subtitle": "Sabato 19 dicembre, ore 10:00",
-        "dateTime": "2026-12-19T10:00",
-        "text": "mercatino â€¢ Locorotondo â€¢ Villa Comunale Giuseppe Garibaldi â€¢ Mercatini natalizi; dalle 10:00 alle 22:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261219T100000%2F20261219T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2010%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
-      },
-      {
-        "title": "Matera Christmas Village",
-        "subtitle": "Sabato 19 dicembre, ore 10:00",
-        "dateTime": "2026-12-19T10:00",
-        "text": "mercatino â€¢ Matera â€¢ Piazza Vittorio Veneto e via Luigi La Vista â€¢ Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261219T100000%2F20261220T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Mercatini di Natale sulla Muraglia",
-        "subtitle": "Sabato 19 dicembre, ore 10:00",
-        "dateTime": "2026-12-19T10:00",
-        "text": "mercatino â€¢ Bari â€¢ Via Venezia, Bari Vecchia â€¢ Casette di artigianato e specialitÃ  natalizie; dalle 10:00 alle 22:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261219T100000%2F20261219T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%20Casette%20di%20artigianato%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.paesechevai.it/puglia/bari/mercatini-di-natale-sulla-muraglia/"
-      },
-      {
-        "title": "Mercatino Natalizio",
-        "subtitle": "Sabato 19 dicembre, ore 10:00",
-        "dateTime": "2026-12-19T10:00",
-        "text": "mercatino â€¢ Polignano a Mare â€¢ Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso â€¢ Casette di artigianato e prodotti enogastronomici; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261219T100000%2F20261220T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
-      },
-      {
-        "title": "Mercatino Solidale",
-        "subtitle": "sabato 19 dicembre â€¢ 10:30",
-        "dateTime": "2026-12-19T10:30",
-        "text": "mercatino â€¢ Conversano â€¢ Piazza Cesare Battisti â€¢ Mercatino solidale della Cooperativa Sociale La Zarzuela; dalle 10:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+Solidale&dates=20261219T1030%2F20261219T1030&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Cesare+Battisti+%E2%80%A2+Mercatino+solidale+della+Cooperativa+Sociale+La+Zarzuela%3B+dalle+10%3A30&location=Piazza+Cesare+Battisti%2C+Conversano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/magia-bellezza-a-natale-a-conversano"
-      },
-      {
         "title": "Concerto Frequenze della Terra",
         "subtitle": "Sabato 19 dicembre, ore 12:00",
         "dateTime": "2026-12-19T12:00",
@@ -1253,69 +668,6 @@
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=13"
       },
       {
-        "title": "Mercatini di Natale",
-        "subtitle": "Sabato 19 dicembre, ore 15:00",
-        "dateTime": "2026-12-19T15:00",
-        "text": "mercatino â€¢ Mola di Bari â€¢ Tenuta Pinto, Via Chiancarelle 13 â€¢ Mercatini natalizi; ingresso intero online â‚¬6, gratuito fino a 9 anni",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&dates=20261219T150000%2F20261219T150000&details=mercatino%20%E2%80%A2%20Mola%20di%20Bari%20%E2%80%A2%20Tenuta%20Pinto%2C%20Via%20Chiancarelle%2013%20%E2%80%A2%20Mercatini%20natalizi%3B%20ingresso%20intero%20online%20%E2%82%AC6%2C%20gratuito%20fino%20a%209%20anni&location=Tenuta%20Pinto%2C%20Via%20Chiancarelle%2013%2C%20Mola%20di%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.apuliaticket.it/evento/mola-di-bari/mercatini-di-natale-2026/111"
-      },
-      {
-        "title": "Gravinae Nativitas",
-        "subtitle": "Sabato 19 dicembre, ore 15:30",
-        "dateTime": "2026-12-19T15:30",
-        "text": "evento tradizionale â€¢ Gravina in Puglia â€¢ Rione Piaggio â€¢ Presepe vivente con antichi mestieri; dalle 15:30 alle 20:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gravinae%20Nativitas&dates=20261219T153000%2F20261219T203000&details=evento%20tradizionale%20%E2%80%A2%20Gravina%20in%20Puglia%20%E2%80%A2%20Rione%20Piaggio%20%E2%80%A2%20Presepe%20vivente%20con%20antichi%20mestieri%3B%20dalle%2015%3A30%20alle%2020%3A30&location=Rione%20Piaggio%2C%20Gravina%20in%20Puglia&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://hub.sballando.it/evento/153"
-      },
-      {
-        "title": "Mercatino di Natale",
-        "subtitle": "sabato 19 dicembre â€¢ 16:00",
-        "dateTime": "2026-12-19T16:00",
-        "text": "mercatino â€¢ Conversano â€¢ Piazza XX Settembre â€¢ Mercatino natalizio dellâ€™Associazione Light on the sea; dalle 16:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&dates=20261219T1600%2F20261219T1600&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+XX+Settembre+%E2%80%A2+Mercatino+natalizio+dell%E2%80%99Associazione+Light+on+the+sea%3B+dalle+16%3A00&location=Piazza+XX+Settembre%2C+Conversano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/magia-bellezza-a-natale-a-conversano"
-      },
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "Sabato 19 dicembre, ore 16:00",
-        "dateTime": "2026-12-19T16:00",
-        "text": "evento tradizionale â€¢ Alberobello â€¢ Ex Hotel dei Trulli, Via Isonzo â€¢ Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 23:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261219T160000%2F20261219T233000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2023%3A30&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
-        "title": "Dolce Puglia",
-        "subtitle": "Sabato 19 dicembre, ore 17:00",
-        "dateTime": "2026-12-19T17:00",
-        "text": "sagra â€¢ Gioia del Colle â€¢ 36Â° Stormo Caccia â€¢ XX edizione dedicata a vini dolci ed eccellenze agroalimentari; talk show alle 17:00 e degustazioni dalle 20:00; accesso con accredito",
-        "logo": "SAGRA",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dolce%20Puglia&dates=20261219T170000%2F20261219T170000&details=sagra%20%E2%80%A2%20Gioia%20del%20Colle%20%E2%80%A2%2036%C2%B0%20Stormo%20Caccia%20%E2%80%A2%20XX%20edizione%20dedicata%20a%20vini%20dolci%20ed%20eccellenze%20agroalimentari%3B%20talk%20show%20alle%2017%3A00%20e%20degustazioni%20dalle%2020%3A00%3B%20accesso%20con%20accredito&location=36%C2%B0%20Stormo%20Caccia%2C%20Gioia%20del%20Colle&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.sommelierpuglia.it/dolcepuglia26/"
-      },
-      {
-        "title": "Borgo del Natale",
-        "subtitle": "Sabato 19 dicembre, ore 17:30",
-        "dateTime": "2026-12-19T17:30",
-        "text": "evento tradizionale â€¢ Bisceglie â€¢ Centro storico â€¢ Mercatino solidale, villaggio natalizio e tradizioni popolari; dalle 17:30 alle 21:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Borgo%20del%20Natale&dates=20261219T173000%2F20261219T213000&details=evento%20tradizionale%20%E2%80%A2%20Bisceglie%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Mercatino%20solidale%2C%20villaggio%20natalizio%20e%20tradizioni%20popolari%3B%20dalle%2017%3A30%20alle%2021%3A30&location=Centro%20storico%2C%20Bisceglie&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.bisceglieviva.it/notizie/borgo-natale-centro-storico-5-27-dicembre/"
-      },
-      {
-        "title": "I Presepi del Chiostro",
-        "subtitle": "Sabato 19 dicembre, ore 18:00",
-        "dateTime": "2026-12-19T18:00",
-        "text": "evento tradizionale â€¢ Fasano â€¢ UniversitÃ  del Tempo Libero (Portici) â€¢ Mostra internazionale di presepi, XIII edizione; dalle 18:00 alle 20:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261219T180000%2F20261219T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
-      },
-      {
         "title": "Gli Amici di Carletto",
         "subtitle": "Sabato 19 dicembre, ore 19:00",
         "dateTime": "2026-12-19T19:00",
@@ -1323,33 +675,6 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gli%20Amici%20di%20Carletto&dates=20261219T1900%2F20261219T1900&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Garibaldi%20%E2%80%A2%20Music%20live%20al%20Villaggio%20di%20Natale&location=Piazza%20Garibaldi%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=2"
-      },
-      {
-        "title": "La via delle Propaggini â€“ Il Cammino di San Ceppone",
-        "subtitle": "Sabato 19 dicembre, ore 19:00",
-        "dateTime": "2026-12-19T19:00",
-        "text": "evento tradizionale â€¢ Putignano â€¢ centro storico, da Porta Nuova a Piazza Plebiscito â€¢ Percorso teatrale itinerante sulle origini e il significato delle Propaggini; sessioni 19:00â€“21:15 e 21:30â€“23:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La%20via%20delle%20Propaggini%20%E2%80%93%20Il%20Cammino%20di%20San%20Ceppone&dates=20261219T190000%2F20261219T233000&details=evento%20tradizionale%20%E2%80%A2%20Putignano%20%E2%80%A2%20centro%20storico%2C%20da%20Porta%20Nuova%20a%20Piazza%20Plebiscito%20%E2%80%A2%20Percorso%20teatrale%20itinerante%20sulle%20origini%20e%20il%20significato%20delle%20Propaggini%3B%20sessioni%2019%3A00%E2%80%9321%3A15%20e%2021%3A30%E2%80%9323%3A30&location=Centro%20storico%2C%20Putignano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.putignano.ba.it/anteprima/novita_3430.html"
-      },
-      {
-        "title": "Mercatino di Natale",
-        "subtitle": "Sabato 19 dicembre, ore 19:00",
-        "dateTime": "2026-12-19T19:00",
-        "text": "mercatino â€¢ Giovinazzo â€¢ Istituto Vittorio Emanuele II, Sala Marano e sale adiacenti â€¢ Manufatti artigianali, idee regalo, caffetteria, cioccolateria e caldarroste; dalle 19:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20Natale&dates=20261219T190000%2F20261219T190000&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%2C%20Sala%20Marano%20e%20sale%20adiacenti%20%E2%80%A2%20Manufatti%20artigianali%2C%20idee%20regalo%2C%20caffetteria%2C%20cioccolateria%20e%20caldarroste%3B%20dalle%2019%3A00&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Piazza%20Vittorio%20Emanuele%20II%2058%2C%20Giovinazzo&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://apulica.it/eventi/mercatino-di-natale-giovinazzo-2026/"
-      },
-      {
-        "title": "Presepe Vivente del '700 Napoletano",
-        "subtitle": "sabato 19 dicembre, ore 19:00",
-        "dateTime": "2026-12-19T19:00",
-        "text": "evento tradizionale ? Bisceglie ? centro storico, ingresso da Piazza Tre Santi ? XIII edizione con figuranti, botteghe artigiane, antichi mestieri e scene di vita popolare; dalle 19:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+del+%27700+Napoletano&dates=20261219T190000%2F20261219T200000&details=evento+tradizionale+%3F+Bisceglie+%3F+centro+storico%2C+ingresso+da+Piazza+Tre+Santi+%3F+XIII+edizione+con+figuranti%2C+botteghe+artigiane%2C+antichi+mestieri+e+scene+di+vita+popolare%3B+dalle+19%3A00&location=Piazza+Tre+Santi%2C+Bisceglie&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.bisceglieviva.it/notizie/tutto-pronto-13-edizione-presepe-vivente-700-napoletano/"
       },
       {
         "title": "Facciamo la pace â€“ Canzoni contro la guerra",
@@ -1368,15 +693,6 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Open+Sound+Festival+%E2%80%93+Day+2&dates=20261219T2000%2F20261219T2000&details=live+%E2%80%A2+Matera+%E2%80%A2+Teatro+G.+Guerrieri+e+IAC+Centro+Arti+Integrate+%E2%80%A2+Alva+Noto%2C+Sara+Persico+con+Youmna+Saba+e+Altea&location=Teatro+G.+Guerrieri+e+IAC+Centro+Arti+Integrate%2C+Matera&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://basilicata.piazzainfesta.it/matera/open-sound-festival-2026-day-2-al-teatro-guerrieri-196271"
-      },
-      {
-        "title": "Presepe Vivente di Palombaio",
-        "subtitle": "Sabato 19 dicembre, ore 20:00",
-        "dateTime": "2026-12-19T20:00",
-        "text": "evento tradizionale â€¢ Bitonto â€¢ Parco Vacca, Palombaio â€¢ Presepe vivente organizzato dallâ€™ANSPI San Gaspare Bertoni",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20di%20Palombaio&dates=20261219T200000%2F20261219T200000&details=evento%20tradizionale%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Parco%20Vacca%2C%20Palombaio%20%E2%80%A2%20Presepe%20vivente%20organizzato%20dall%E2%80%99ANSPI%20San%20Gaspare%20Bertoni&location=Parco%20Vacca%2C%20Palombaio%2C%20Bitonto&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
       },
       {
         "title": "Danno & DJ Craim",
@@ -1460,123 +776,6 @@
         "linkDettagliEvento": "https://www.midnightpublive.com/event/international-rock-cover-band-2/"
       },
       {
-        "title": "Illuminandia â€“ Le Avventure di Pinocchio",
-        "subtitle": "Domenica 20 dicembre",
-        "dateTime": "2026-12-20T00:00",
-        "text": "evento tradizionale â€¢ Monopoli â€¢ Piazza Vittorio Emanuele II e centro storico â€¢ Percorso di luminarie natalizie; dallâ€™imbrunire fino alle 24:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia%20%E2%80%93%20Le%20Avventure%20di%20Pinocchio&dates=20261220%2F20261221&details=evento%20tradizionale%20%E2%80%A2%20Monopoli%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%20%E2%80%A2%20Percorso%20di%20luminarie%20natalizie%3B%20dall%E2%80%99imbrunire%20fino%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%20II%20e%20centro%20storico%2C%20Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Novita/Comunicati/Tutte-le-informazioni-per-vivere-il-parco-dedicato-a-Pinocchio"
-      },
-      {
-        "title": "Mercatini dâ€™Inverno",
-        "subtitle": "domenica 20 dicembre",
-        "dateTime": "2026-12-20T00:00",
-        "text": "mercatino â€¢ Trani â€¢ Piazza della Repubblica â€¢ Banchi di Puglia Antiqua per lâ€™intera giornata",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini+d%E2%80%99Inverno&dates=20261220%2F20261221&details=mercatino+%E2%80%A2+Trani+%E2%80%A2+Piazza+della+Repubblica+%E2%80%A2+Banchi+di+Puglia+Antiqua+per+l%E2%80%99intera+giornata&location=Piazza+della+Repubblica%2C+Trani&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://comune.trani.bt.it/it/news/natale-a-trani-2026-dal-4-dicembre-al-6-gennaio-tanti-appuntamenti-in-citta"
-      },
-      {
-        "title": "Mercatino di Natale",
-        "subtitle": "Domenica 20 dicembre",
-        "dateTime": "2026-12-20T00:00",
-        "text": "mercatino â€¢ Conversano â€¢ Piazza Aldo Moro â€¢ Sei casette in legno, prodotti e idee regalo",
-        "logo": "MERCATINO",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/mercatino-di-natale-in-piazza-a-moro-168790",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+di+Natale&details=mercatino+%E2%80%A2+Conversano+%E2%80%A2+Piazza+Aldo+Moro+%E2%80%A2+Sei+casette+in+legno%2C+prodotti+e+idee+regalo&location=Piazza+Aldo+Moro%2C+Conversano&dates=20261220T00%3A00%2F20261221&ctz=Europe%2FRome"
-      },
-      {
-        "title": "Oâ€™Presepio",
-        "subtitle": "Domenica 20 dicembre",
-        "dateTime": "2026-12-20T00:00",
-        "text": "evento tradizionale â€¢ Altamura â€¢ Giardini della Parrocchia Maria Madre della Chiesa, Carmine Nuovo â€¢ Presepe vivente napoletano con mercatini, spettacoli e area food",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=O%E2%80%99Presepio&dates=20261220%2F20261221&details=evento%20tradizionale%20%E2%80%A2%20Altamura%20%E2%80%A2%20Giardini%20della%20Parrocchia%20Maria%20Madre%20della%20Chiesa%2C%20Carmine%20Nuovo%20%E2%80%A2%20Presepe%20vivente%20napoletano%20con%20mercatini%2C%20spettacoli%20e%20area%20food&location=Giardini%20della%20Parrocchia%20Maria%20Madre%20della%20Chiesa%2C%20Carmine%20Nuovo%2C%20Altamura&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://trovasagre.com/evento/opresepio-il-presepe-vivente-napoletano-di-altamura-altamura-ba-2026"
-      },
-      {
-        "title": "Presepe Vivente nei Sassi",
-        "subtitle": "Domenica 20 dicembre",
-        "dateTime": "2026-12-20T00:00",
-        "text": "evento tradizionale â€¢ Matera â€¢ Sasso Caveoso â€¢ XVI edizione â€œVera Fratellanzaâ€, percorso di 1,5 km con oltre 200 figuranti",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20nei%20Sassi&dates=20261220%2F20261221&details=evento%20tradizionale%20%E2%80%A2%20Matera%20%E2%80%A2%20Sasso%20Caveoso%20%E2%80%A2%20XVI%20edizione%20%E2%80%9CVera%20Fratellanza%E2%80%9D%2C%20percorso%20di%201%2C5%20km%20con%20oltre%20200%20figuranti&location=Sasso%20Caveoso%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/teatro/8718/xvi_edizione_presepe_vivente_nei_sassi_di_matera?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Villaggio Enogastronomico",
-        "subtitle": "Domenica 20 dicembre",
-        "dateTime": "2026-12-20T00:00",
-        "text": "mercatino â€¢ Alberobello â€¢ Piazza del Popolo â€¢ Casette enogastronomiche e bancarelle di artigianato",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261220%2F20261221&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
-      },
-      {
-        "title": "Lâ€™Artigianato per il Sociale",
-        "subtitle": "domenica 20 dicembre â€¢ 06:00",
-        "dateTime": "2026-12-20T06:00",
-        "text": "mercatino â€¢ Bari â€¢ Piazza Umberto I, lato monumento â€¢ Mostra mercato di artigianato locale con finalitÃ  sociali; dalle 06:00 alle 16:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=L%E2%80%99Artigianato+per+il+Sociale&dates=20261220T0600%2F20261220T1600&details=mercatino+%E2%80%A2+Bari+%E2%80%A2+Piazza+Umberto+I%2C+lato+monumento+%E2%80%A2+Mostra+mercato+di+artigianato+locale+con+finalit%C3%A0+sociali%3B+dalle+06%3A00+alle+16%3A00&location=Piazza+Umberto+I%2C+lato+monumento%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/bari/l-artigianato-per-il-sociale-88121"
-      },
-      {
-        "title": "Botteghe delle Mani",
-        "subtitle": "Domenica 20 dicembre, ore 09:00",
-        "dateTime": "2026-12-20T09:00",
-        "text": "mercatino â€¢ Bitonto â€¢ Villa Comunale â€¢ Mercatino artigianale natalizio della Confartigianato; dalle 09:00 alle 13:00 e dalle 17:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Botteghe%20delle%20Mani&dates=20261220T090000%2F20261220T210000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Villa%20Comunale%20%E2%80%A2%20Mercatino%20artigianale%20natalizio%20della%20Confartigianato%3B%20dalle%2009%3A00%20alle%2013%3A00%20e%20dalle%2017%3A00%20alle%2021%3A00&location=Villa%20Comunale%2C%20Bitonto&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
-      },
-      {
-        "title": "Villaggio del Gusto",
-        "subtitle": "Domenica 20 dicembre, ore 09:00",
-        "dateTime": "2026-12-20T09:00",
-        "text": "mercatino â€¢ Bari â€¢ Piazza Umberto I â€¢ Stand gastronomici, artigianato e prodotti tipici; dalle 09:00 alle 21:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261220T090000%2F20261220T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
-      },
-      {
-        "title": "Luci di Natale â€“ Mercatini",
-        "subtitle": "Domenica 20 dicembre, ore 10:00",
-        "dateTime": "2026-12-20T10:00",
-        "text": "mercatino â€¢ Locorotondo â€¢ Villa Comunale Giuseppe Garibaldi â€¢ Mercatini natalizi; dalle 10:00 alle 22:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci%20di%20Natale%20%E2%80%93%20Mercatini&dates=20261220T100000%2F20261220T220000&details=mercatino%20%E2%80%A2%20Locorotondo%20%E2%80%A2%20Villa%20Comunale%20Giuseppe%20Garibaldi%20%E2%80%A2%20Mercatini%20natalizi%3B%20dalle%2010%3A00%20alle%2022%3A00&location=Villa%20Comunale%20Giuseppe%20Garibaldi%2C%20Locorotondo&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://hilocal.it/locorotondo/travel/eventi/mercatini-natale-locorotondo-2026"
-      },
-      {
-        "title": "Matera Christmas Village",
-        "subtitle": "Domenica 20 dicembre, ore 10:00",
-        "dateTime": "2026-12-20T10:00",
-        "text": "mercatino â€¢ Matera â€¢ Piazza Vittorio Veneto e via Luigi La Vista â€¢ Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera%20Christmas%20Village&dates=20261220T100000%2F20261221T000000&details=mercatino%20%E2%80%A2%20Matera%20%E2%80%A2%20Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%20%E2%80%A2%20Artigianato%2C%20prodotti%20tipici%20e%20tradizioni%20natalizie%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Veneto%20e%20via%20Luigi%20La%20Vista%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
-      },
-      {
-        "title": "Mercatini di Natale sulla Muraglia",
-        "subtitle": "Domenica 20 dicembre, ore 10:00",
-        "dateTime": "2026-12-20T10:00",
-        "text": "mercatino â€¢ Bari â€¢ Via Venezia, Bari Vecchia â€¢ Casette di artigianato e specialitÃ  natalizie; dalle 10:00 alle 22:30",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261220T100000%2F20261220T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%20Casette%20di%20artigianato%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.paesechevai.it/puglia/bari/mercatini-di-natale-sulla-muraglia/"
-      },
-      {
-        "title": "Mercatino Natalizio",
-        "subtitle": "Domenica 20 dicembre, ore 10:00",
-        "dateTime": "2026-12-20T10:00",
-        "text": "mercatino â€¢ Polignano a Mare â€¢ Piazza Vittorio Emanuele, Piazza Aldo Moro, Piazza Garibaldi e Piazza Gelso â€¢ Casette di artigianato e prodotti enogastronomici; dalle 10:00 alle 24:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20Natalizio&dates=20261220T100000%2F20261221T000000&details=mercatino%20%E2%80%A2%20Polignano%20a%20Mare%20%E2%80%A2%20Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%20%E2%80%A2%20Casette%20di%20artigianato%20e%20prodotti%20enogastronomici%3B%20dalle%2010%3A00%20alle%2024%3A00&location=Piazza%20Vittorio%20Emanuele%2C%20Piazza%20Aldo%20Moro%2C%20Piazza%20Garibaldi%20e%20Piazza%20Gelso%2C%20Polignano%20a%20Mare&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://puglia.piazzainfesta.it/polignano-a-mare/mercatino-natalizio-2026-2027-178601"
-      },
-      {
         "title": "Sotto alle casere vostre",
         "subtitle": "Domenica 20 dicembre, ore 10:00",
         "dateTime": "2026-12-20T10:00",
@@ -1584,15 +783,6 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sotto%20alle%20casere%20vostre&dates=20261220T1000%2F20261220T1300&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20DOK%20Piazza%20Madonnella%20%E2%80%A2%20Esibizione%20della%20band%20Sotto%20alle%20casere%20vostre&location=DOK%20Piazza%20Madonnella%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=11"
-      },
-      {
-        "title": "Mercatini di Natale",
-        "subtitle": "Domenica 20 dicembre, ore 11:00",
-        "dateTime": "2026-12-20T11:00",
-        "text": "mercatino â€¢ Mola di Bari â€¢ Tenuta Pinto, Via Chiancarelle 13 â€¢ Mercatini natalizi; ingresso intero online â‚¬6, gratuito fino a 9 anni",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale&dates=20261220T110000%2F20261220T110000&details=mercatino%20%E2%80%A2%20Mola%20di%20Bari%20%E2%80%A2%20Tenuta%20Pinto%2C%20Via%20Chiancarelle%2013%20%E2%80%A2%20Mercatini%20natalizi%3B%20ingresso%20intero%20online%20%E2%82%AC6%2C%20gratuito%20fino%20a%209%20anni&location=Tenuta%20Pinto%2C%20Via%20Chiancarelle%2013%2C%20Mola%20di%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.apuliaticket.it/evento/mola-di-bari/mercatini-di-natale-2026/111"
       },
       {
         "title": "Concerto musicale natalizio",
@@ -1604,24 +794,6 @@
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
       },
       {
-        "title": "Gravinae Nativitas",
-        "subtitle": "Domenica 20 dicembre, ore 15:30",
-        "dateTime": "2026-12-20T15:30",
-        "text": "evento tradizionale â€¢ Gravina in Puglia â€¢ Rione Piaggio â€¢ Presepe vivente con antichi mestieri; dalle 15:30 alle 20:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gravinae%20Nativitas&dates=20261220T153000%2F20261220T203000&details=evento%20tradizionale%20%E2%80%A2%20Gravina%20in%20Puglia%20%E2%80%A2%20Rione%20Piaggio%20%E2%80%A2%20Presepe%20vivente%20con%20antichi%20mestieri%3B%20dalle%2015%3A30%20alle%2020%3A30&location=Rione%20Piaggio%2C%20Gravina%20in%20Puglia&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://hub.sballando.it/evento/153"
-      },
-      {
-        "title": "Presepe di Luce",
-        "subtitle": "Domenica 20 dicembre, ore 16:00",
-        "dateTime": "2026-12-20T16:00",
-        "text": "evento tradizionale â€¢ Alberobello â€¢ Ex Hotel dei Trulli, Via Isonzo â€¢ Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 23:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261220T160000%2F20261220T233000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2023%3A30&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
-      },
-      {
         "title": "Sotto alle casere vostre",
         "subtitle": "Domenica 20 dicembre, ore 17:00",
         "dateTime": "2026-12-20T17:00",
@@ -1629,42 +801,6 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sotto%20alle%20casere%20vostre&dates=20261220T1700%2F20261220T2000&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazzale%20Aquilino%2C%20Japigia%20%E2%80%A2%20Esibizione%20della%20band%20Sotto%20alle%20casere%20vostre&location=Piazzale%20Aquilino%2C%20Japigia%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=11"
-      },
-      {
-        "title": "Borgo del Natale",
-        "subtitle": "Domenica 20 dicembre, ore 17:30",
-        "dateTime": "2026-12-20T17:30",
-        "text": "evento tradizionale â€¢ Bisceglie â€¢ Centro storico â€¢ Mercatino solidale, villaggio natalizio e tradizioni popolari; dalle 17:30 alle 21:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Borgo%20del%20Natale&dates=20261220T173000%2F20261220T213000&details=evento%20tradizionale%20%E2%80%A2%20Bisceglie%20%E2%80%A2%20Centro%20storico%20%E2%80%A2%20Mercatino%20solidale%2C%20villaggio%20natalizio%20e%20tradizioni%20popolari%3B%20dalle%2017%3A30%20alle%2021%3A30&location=Centro%20storico%2C%20Bisceglie&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.bisceglieviva.it/notizie/borgo-natale-centro-storico-5-27-dicembre/"
-      },
-      {
-        "title": "I Presepi del Chiostro",
-        "subtitle": "Domenica 20 dicembre, ore 18:00",
-        "dateTime": "2026-12-20T18:00",
-        "text": "evento tradizionale â€¢ Fasano â€¢ UniversitÃ  del Tempo Libero (Portici) â€¢ Mostra internazionale di presepi, XIII edizione; dalle 18:00 alle 20:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261220T180000%2F20261220T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
-      },
-      {
-        "title": "Mercato della Terra Slow Food",
-        "subtitle": "Domenica 20 dicembre, ore 18:00",
-        "dateTime": "2026-12-20T18:00",
-        "text": "mercatino â€¢ Bitonto â€¢ Piazza San Pio â€¢ Mercato della Terra Slow Food organizzato dallâ€™Assessorato allâ€™Agricoltura",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercato%20della%20Terra%20Slow%20Food&dates=20261220T180000%2F20261220T180000&details=mercatino%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Piazza%20San%20Pio%20%E2%80%A2%20Mercato%20della%20Terra%20Slow%20Food%20organizzato%20dall%E2%80%99Assessorato%20all%E2%80%99Agricoltura&location=Piazza%20San%20Pio%2C%20Bitonto&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
-      },
-      {
-        "title": "Presepe Vivente di Palombaio",
-        "subtitle": "Domenica 20 dicembre, ore 18:00",
-        "dateTime": "2026-12-20T18:00",
-        "text": "evento tradizionale â€¢ Bitonto â€¢ Parco Vacca, Palombaio â€¢ Presepe vivente organizzato dallâ€™ANSPI San Gaspare Bertoni",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20di%20Palombaio&dates=20261220T180000%2F20261220T180000&details=evento%20tradizionale%20%E2%80%A2%20Bitonto%20%E2%80%A2%20Parco%20Vacca%2C%20Palombaio%20%E2%80%A2%20Presepe%20vivente%20organizzato%20dall%E2%80%99ANSPI%20San%20Gaspare%20Bertoni&location=Parco%20Vacca%2C%20Palombaio%2C%20Bitonto&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340095.html"
       },
       {
         "title": "Deborah Moncrief & Millennium Gospel Singers",
@@ -1685,24 +821,6 @@
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La+stella+che+aveva+perso+la+luce&dates=20261220T1830%2F20261220T1830&details=live+%E2%80%A2+Polignano+a+Mare+%E2%80%A2+Sala+consiliare+del+Comune+%E2%80%A2+Concerto+natalizio+di+Oltremusica&location=Sala+consiliare+del+Comune%2C+Polignano+a+Mare&ctz=Europe%2FRome"
       },
       {
-        "title": "Natale a Cala Portecchia",
-        "subtitle": "domenica 20 dicembre, ore 18:30",
-        "dateTime": "2026-12-20T18:30",
-        "text": "evento tradizionale ? Mola di Bari ? Cala Portecchia ? Fiaccolata per la nascita di Ges? bambino in collaborazione con la Lega Navale; dalle 18:30 alle 20:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Natale+a+Cala+Portecchia&dates=20261220T183000%2F20261220T203000&details=evento+tradizionale+%3F+Mola+di+Bari+%3F+Cala+Portecchia+%3F+Fiaccolata+per+la+nascita+di+Ges%3F+bambino+in+collaborazione+con+la+Lega+Navale%3B+dalle+18%3A30+alle+20%3A30&location=Cala+Portecchia%2C+Via+Carlo+Corteregna%2C+Mola+di+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.eventiamola.it/event/natale-a-cala-portecchia-2/"
-      },
-      {
-        "title": "Segui la Stella â€“ NativitÃ  dâ€™Autore",
-        "subtitle": "domenica 20 dicembre â€¢ 18:30",
-        "dateTime": "2026-12-20T18:30",
-        "text": "evento tradizionale â€¢ Molfetta â€¢ Seminario Vescovile, Piazza Garibaldi 65 â€¢ Mostra di presepi artistici; dalle 18:30 alle 21:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Segui%20la%20Stella%20%E2%80%93%20Nativit%C3%A0%20d%E2%80%99Autore&dates=20261220T183000%2F20261220T183000&details=evento%20tradizionale%20%E2%80%A2%20Molfetta%20%E2%80%A2%20Seminario%20Vescovile%2C%20Piazza%20Garibaldi%2065%20%E2%80%A2%20Mostra%20di%20presepi%20artistici%3B%20dalle%2018%3A30%20alle%2021%3A00&location=Seminario%20Vescovile%2C%20Piazza%20Garibaldi%2065%2C%20Molfetta&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.canosapresepi.it/segui-la-stella-nativita-dautore-a-molfetta/"
-      },
-      {
         "title": "Alma Latina â€“ Musiche e racconti",
         "subtitle": "Domenica 20 dicembre â€¢ ore 19:00",
         "dateTime": "2026-12-20T19:00",
@@ -1710,33 +828,6 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/339611.html",
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Alma+Latina+%E2%80%93+Musiche+e+racconti&dates=20261220T1900%2F20261220T2030&details=live+%E2%80%A2+Bari+%E2%80%A2+Apulian+Tales%2C+Vico+Federico+II+di+Svevia+43+%E2%80%A2+Racconti+sul+Sud+America+con+intermezzi+musicali+dal+vivo+alla+chitarra&location=Apulian+Tales%2C+Vico+Federico+II+di+Svevia+43%2C+Bari&ctz=Europe%2FRome"
-      },
-      {
-        "title": "La via delle Propaggini â€“ Il Cammino di San Ceppone",
-        "subtitle": "Domenica 20 dicembre, ore 19:00",
-        "dateTime": "2026-12-20T19:00",
-        "text": "evento tradizionale â€¢ Putignano â€¢ centro storico, da Porta Nuova a Piazza Plebiscito â€¢ Percorso teatrale itinerante sulle origini e il significato delle Propaggini; dalle 19:00 alle 21:30",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La%20via%20delle%20Propaggini%20%E2%80%93%20Il%20Cammino%20di%20San%20Ceppone&dates=20261220T190000%2F20261220T213000&details=evento%20tradizionale%20%E2%80%A2%20Putignano%20%E2%80%A2%20centro%20storico%2C%20da%20Porta%20Nuova%20a%20Piazza%20Plebiscito%20%E2%80%A2%20Percorso%20teatrale%20itinerante%20sulle%20origini%20e%20il%20significato%20delle%20Propaggini%3B%20dalle%2019%3A00%20alle%2021%3A30&location=Centro%20storico%2C%20Putignano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.putignano.ba.it/anteprima/novita_3430.html"
-      },
-      {
-        "title": "Mercatino di Natale",
-        "subtitle": "Domenica 20 dicembre, ore 19:00",
-        "dateTime": "2026-12-20T19:00",
-        "text": "mercatino â€¢ Giovinazzo â€¢ Istituto Vittorio Emanuele II, Sala Marano e sale adiacenti â€¢ Manufatti artigianali, idee regalo, caffetteria, cioccolateria e caldarroste; dalle 19:00",
-        "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino%20di%20Natale&dates=20261220T190000%2F20261220T190000&details=mercatino%20%E2%80%A2%20Giovinazzo%20%E2%80%A2%20Istituto%20Vittorio%20Emanuele%20II%2C%20Sala%20Marano%20e%20sale%20adiacenti%20%E2%80%A2%20Manufatti%20artigianali%2C%20idee%20regalo%2C%20caffetteria%2C%20cioccolateria%20e%20caldarroste%3B%20dalle%2019%3A00&location=Istituto%20Vittorio%20Emanuele%20II%2C%20Piazza%20Vittorio%20Emanuele%20II%2058%2C%20Giovinazzo&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://apulica.it/eventi/mercatino-di-natale-giovinazzo-2026/"
-      },
-      {
-        "title": "Presepe Vivente del '700 Napoletano",
-        "subtitle": "domenica 20 dicembre, ore 19:00",
-        "dateTime": "2026-12-20T19:00",
-        "text": "evento tradizionale ? Bisceglie ? centro storico, ingresso da Piazza Tre Santi ? XIII edizione con figuranti, botteghe artigiane, antichi mestieri e scene di vita popolare; dalle 19:00",
-        "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+del+%27700+Napoletano&dates=20261220T190000%2F20261220T200000&details=evento+tradizionale+%3F+Bisceglie+%3F+centro+storico%2C+ingresso+da+Piazza+Tre+Santi+%3F+XIII+edizione+con+figuranti%2C+botteghe+artigiane%2C+antichi+mestieri+e+scene+di+vita+popolare%3B+dalle+19%3A00&location=Piazza+Tre+Santi%2C+Bisceglie&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.bisceglieviva.it/notizie/tutto-pronto-13-edizione-presepe-vivente-700-napoletano/"
       },
       {
         "title": "A Touch of Christmas",
@@ -1802,6 +893,15 @@
         "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
+        "title": "Presepe in Piazza Porta la Barra",
+        "subtitle": "lunedì 21 dicembre",
+        "dateTime": "2026-12-21T00:00",
+        "text": "evento tradizionale • Andria • Piazza Porta la Barra • Presepe a cura della Rettoria del Purgatorio e dell’Arciconfraternita dell’Immacolata",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261221%2F20261222&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
         "title": "Botteghe delle Mani",
         "subtitle": "LunedÃ¬ 21 dicembre, ore 09:00",
         "dateTime": "2026-12-21T09:00",
@@ -1818,6 +918,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261221T090000%2F20261221T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
+      },
+      {
+        "title": "Luci di Natale",
+        "subtitle": "lunedì 21 dicembre • 09:00",
+        "dateTime": "2026-12-21T09:00",
+        "text": "mercatino • Andria • Corso Cavour • Artigianato artistico, collezionismo e articoli da regalo; dalle 09:00 alle 24:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci+di+Natale&dates=20261221T090000%2F20261222T000000&details=mercatino+%E2%80%A2+Andria+%E2%80%A2+Corso+Cavour+%E2%80%A2+Artigianato+artistico%2C+collezionismo+e+articoli+da+regalo%3B+dalle+09%3A00+alle+24%3A00&location=Corso+Cavour%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
       },
       {
         "title": "Matera Christmas Village",
@@ -1872,6 +981,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Presepi%20del%20Chiostro&dates=20261221T180000%2F20261221T200000&details=evento%20tradizionale%20%E2%80%A2%20Fasano%20%E2%80%A2%20Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%20%E2%80%A2%20Mostra%20internazionale%20di%20presepi%2C%20XIII%20edizione%3B%20dalle%2018%3A00%20alle%2020%3A00&location=Universit%C3%A0%20del%20Tempo%20Libero%20(Portici)%2C%20Fasano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639657/pagsistema.html/"
+      },
+      {
+        "title": "Presepi Artigianali",
+        "subtitle": "lunedì 21 dicembre • 18:00",
+        "dateTime": "2026-12-21T18:00",
+        "text": "evento tradizionale • Andria • Via Piero della Francesca 39 • XII edizione a cura dell’associazione A Tutto Tondo; dalle 18:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepi+Artigianali&dates=20261221T180000%2F20261221T210000&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Via+Piero+della+Francesca+39+%E2%80%A2+XII+edizione+a+cura+dell%E2%80%99associazione+A+Tutto+Tondo%3B+dalle+18%3A00+alle+21%3A00&location=Via+Piero+della+Francesca+39%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Mostra di Presepi Artistici e Diorami",
+        "subtitle": "lunedì 21 dicembre • 18:00",
+        "dateTime": "2026-12-21T18:00",
+        "text": "evento tradizionale • Locorotondo • Chiesetta dello Spirito Santo • Ottava edizione a cura dell’associazione I Leucaspidi; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261221T180000%2F20261221T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
       },
       {
         "title": "Segui la Stella â€“ NativitÃ  dâ€™Autore",
@@ -1946,6 +1073,15 @@
         "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
+        "title": "Presepe in Piazza Porta la Barra",
+        "subtitle": "martedì 22 dicembre",
+        "dateTime": "2026-12-22T00:00",
+        "text": "evento tradizionale • Andria • Piazza Porta la Barra • Presepe a cura della Rettoria del Purgatorio e dell’Arciconfraternita dell’Immacolata",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261222%2F20261223&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
         "title": "Botteghe delle Mani",
         "subtitle": "MartedÃ¬ 22 dicembre, ore 09:00",
         "dateTime": "2026-12-22T09:00",
@@ -1962,6 +1098,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20del%20Gusto&dates=20261222T090000%2F20261222T210000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Umberto%20I%20%E2%80%A2%20Stand%20gastronomici%2C%20artigianato%20e%20prodotti%20tipici%3B%20dalle%2009%3A00%20alle%2021%3A00&location=Piazza%20Umberto%20I%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
+      },
+      {
+        "title": "Luci di Natale",
+        "subtitle": "martedì 22 dicembre • 09:00",
+        "dateTime": "2026-12-22T09:00",
+        "text": "mercatino • Andria • Corso Cavour • Artigianato artistico, collezionismo e articoli da regalo; dalle 09:00 alle 24:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci+di+Natale&dates=20261222T090000%2F20261223T000000&details=mercatino+%E2%80%A2+Andria+%E2%80%A2+Corso+Cavour+%E2%80%A2+Artigianato+artistico%2C+collezionismo+e+articoli+da+regalo%3B+dalle+09%3A00+alle+24%3A00&location=Corso+Cavour%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
       },
       {
         "title": "Matera Christmas Village",
@@ -2016,6 +1161,24 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dixieland%20%26%20Vagabond&dates=20261222T1800%2F20261222T2030&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Da%20Via%20Papa%20Pio%20XII%20a%20Largo%20Sorrentino%20%E2%80%A2%20Street%20band%20itinerante&location=Da%20Via%20Papa%20Pio%20XII%20a%20Largo%20Sorrentino%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=14"
+      },
+      {
+        "title": "Presepi Artigianali",
+        "subtitle": "martedì 22 dicembre • 18:00",
+        "dateTime": "2026-12-22T18:00",
+        "text": "evento tradizionale • Andria • Via Piero della Francesca 39 • XII edizione a cura dell’associazione A Tutto Tondo; dalle 18:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepi+Artigianali&dates=20261222T180000%2F20261222T210000&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Via+Piero+della+Francesca+39+%E2%80%A2+XII+edizione+a+cura+dell%E2%80%99associazione+A+Tutto+Tondo%3B+dalle+18%3A00+alle+21%3A00&location=Via+Piero+della+Francesca+39%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Mostra di Presepi Artistici e Diorami",
+        "subtitle": "martedì 22 dicembre • 18:00",
+        "dateTime": "2026-12-22T18:00",
+        "text": "evento tradizionale • Locorotondo • Chiesetta dello Spirito Santo • Ottava edizione a cura dell’associazione I Leucaspidi; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261222T180000%2F20261222T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
       },
       {
         "title": "Segui la Stella â€“ NativitÃ  dâ€™Autore",
@@ -2126,6 +1289,15 @@
         "linkDettagliEvento": "https://portaleventi.it/evento/villaggio-enogastronomico-tra-i-trulli-ad-alberobello"
       },
       {
+        "title": "Presepe in Piazza Porta la Barra",
+        "subtitle": "mercoledì 23 dicembre",
+        "dateTime": "2026-12-23T00:00",
+        "text": "evento tradizionale • Andria • Piazza Porta la Barra • Presepe a cura della Rettoria del Purgatorio e dell’Arciconfraternita dell’Immacolata",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261223%2F20261224&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
         "title": "Botteghe delle Mani",
         "subtitle": "MercoledÃ¬ 23 dicembre, ore 09:00",
         "dateTime": "2026-12-23T09:00",
@@ -2144,6 +1316,15 @@
         "linkDettagliEvento": "https://www.nataleabari.it/luoghi/villaggio-del-gusto/"
       },
       {
+        "title": "Luci di Natale",
+        "subtitle": "mercoledì 23 dicembre • 09:00",
+        "dateTime": "2026-12-23T09:00",
+        "text": "mercatino • Andria • Corso Cavour • Artigianato artistico, collezionismo e articoli da regalo; dalle 09:00 alle 24:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci+di+Natale&dates=20261223T090000%2F20261224T000000&details=mercatino+%E2%80%A2+Andria+%E2%80%A2+Corso+Cavour+%E2%80%A2+Artigianato+artistico%2C+collezionismo+e+articoli+da+regalo%3B+dalle+09%3A00+alle+24%3A00&location=Corso+Cavour%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
         "title": "Matera Christmas Village",
         "subtitle": "MercoledÃ¬ 23 dicembre, ore 10:00",
         "dateTime": "2026-12-23T10:00",
@@ -2154,12 +1335,12 @@
       },
       {
         "title": "Mercatini di Natale sulla Muraglia",
-        "subtitle": "MercoledÃ¬ 23 dicembre, ore 10:00",
+        "subtitle": "mercoledì 23 dicembre • 10:00",
         "dateTime": "2026-12-23T10:00",
-        "text": "mercatino â€¢ Bari â€¢ Via Venezia, Bari Vecchia â€¢ Casette di artigianato e specialitÃ  natalizie; dalle 10:00 alle 22:30",
+        "text": "mercatino • Bari • Via Venezia, Bari Vecchia • Casette di artigianato e specialità natalizie; dalle 10:00 alle 24:00",
         "logo": "MERCATINO",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261223T100000%2F20261223T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%20Casette%20di%20artigianato%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari%20Vecchia%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.paesechevai.it/puglia/bari/mercatini-di-natale-sulla-muraglia/"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini+di+Natale+sulla+Muraglia&dates=20261223T100000%2F20261224T000000&details=mercatino+%E2%80%A2+Bari+%E2%80%A2+Via+Venezia%2C+Bari+Vecchia+%E2%80%A2+Casette+di+artigianato+e+specialit%C3%A0+natalizie%3B+dalle+10%3A00+alle+24%3A00&location=Via+Venezia%2C+Bari+Vecchia%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.borderline24.com/2026/10/30/bari-torna-il-mercatino-natalizio-aperto-fino-allepifania/"
       },
       {
         "title": "Mercatino Natalizio",
@@ -2216,6 +1397,24 @@
         "linkDettagliEvento": "https://www.ruvoviva.it/notizie/torna-la-nottata-dell-antivigilia-a-ruvo-musica-sapori-e-tradizioni-fino-all-alba/"
       },
       {
+        "title": "Presepi Artigianali",
+        "subtitle": "mercoledì 23 dicembre • 18:00",
+        "dateTime": "2026-12-23T18:00",
+        "text": "evento tradizionale • Andria • Via Piero della Francesca 39 • XII edizione a cura dell’associazione A Tutto Tondo; dalle 18:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepi+Artigianali&dates=20261223T180000%2F20261223T210000&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Via+Piero+della+Francesca+39+%E2%80%A2+XII+edizione+a+cura+dell%E2%80%99associazione+A+Tutto+Tondo%3B+dalle+18%3A00+alle+21%3A00&location=Via+Piero+della+Francesca+39%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Mostra di Presepi Artistici e Diorami",
+        "subtitle": "mercoledì 23 dicembre • 18:00",
+        "dateTime": "2026-12-23T18:00",
+        "text": "evento tradizionale • Locorotondo • Chiesetta dello Spirito Santo • Ottava edizione a cura dell’associazione I Leucaspidi; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261223T180000%2F20261223T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
         "title": "Segui la Stella â€“ NativitÃ  dâ€™Autore",
         "subtitle": "mercoledÃ¬ 23 dicembre â€¢ 18:30",
         "dateTime": "2026-12-23T18:30",
@@ -2270,6 +1469,15 @@
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/conversano/magia-e-bellezza-a-natale-conversano-d-inverno-2026-168790"
       },
       {
+        "title": "Presepe in Piazza Porta la Barra",
+        "subtitle": "giovedì 24 dicembre",
+        "dateTime": "2026-12-24T00:00",
+        "text": "evento tradizionale • Andria • Piazza Porta la Barra • Presepe a cura della Rettoria del Purgatorio e dell’Arciconfraternita dell’Immacolata",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261224%2F20261225&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
         "title": "Tradizione del capitone",
         "subtitle": "giovedÃ¬ 24 dicembre â€¢ 04:00",
         "dateTime": "2026-12-24T04:00",
@@ -2315,6 +1523,24 @@
         "linkDettagliEvento": "https://www.paesechevai.it/puglia/bari/mercatini-di-natale-sulla-muraglia/"
       },
       {
+        "title": "Mercatino dell’artigianato di Natale in Gozzo",
+        "subtitle": "giovedì 24 dicembre • 10:00",
+        "dateTime": "2026-12-24T10:00",
+        "text": "mercatino • Monopoli • Via Cristoforo Colombo • Creazioni artigianali del territorio; dalle 10:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+dell%E2%80%99artigianato+di+Natale+in+Gozzo&dates=20261224T100000%2F20261224T210000&details=mercatino+%E2%80%A2+Monopoli+%E2%80%A2+Via+Cristoforo+Colombo+%E2%80%A2+Creazioni+artigianali+del+territorio%3B+dalle+10%3A00+alle+21%3A00&location=Via+Cristoforo+Colombo%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://monopolitourism.com/2026/12/04/il-natale-a-monopoli/"
+      },
+      {
+        "title": "Le vie del Natale",
+        "subtitle": "giovedì 24 dicembre • 11:00",
+        "dateTime": "2026-12-24T11:00",
+        "text": "evento tradizionale • Trani • Piazza Tomaselli e Piazza Marconi • Degustazioni natalizie e animazione; dalle 11:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Le+vie+del+Natale&dates=20261224T110000%2F20261224T110000&details=evento+tradizionale+%E2%80%A2+Trani+%E2%80%A2+Piazza+Tomaselli+e+Piazza+Marconi+%E2%80%A2+Degustazioni+natalizie+e+animazione%3B+dalle+11%3A00&location=Piazza+Tomaselli+e+Piazza+Marconi%2C+Trani&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.trani.bt.it/it/news/natale-a-trani-2026-dal-4-dicembre-al-6-gennaio-tanti-appuntamenti-in-citta"
+      },
+      {
         "title": "Luci di Natale â€“ Mercatini",
         "subtitle": "giovedÃ¬ 24 dicembre â€¢ 16:00",
         "dateTime": "2026-12-24T16:00",
@@ -2351,6 +1577,33 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/area_letturaNotizia/639924/pagsistema.html"
       },
       {
+        "title": "Presepi Artigianali",
+        "subtitle": "giovedì 24 dicembre • 18:00",
+        "dateTime": "2026-12-24T18:00",
+        "text": "evento tradizionale • Andria • Via Piero della Francesca 39 • XII edizione a cura dell’associazione A Tutto Tondo; dalle 18:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepi+Artigianali&dates=20261224T180000%2F20261224T210000&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Via+Piero+della+Francesca+39+%E2%80%A2+XII+edizione+a+cura+dell%E2%80%99associazione+A+Tutto+Tondo%3B+dalle+18%3A00+alle+21%3A00&location=Via+Piero+della+Francesca+39%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Presepiando",
+        "subtitle": "giovedì 24 dicembre • 18:00",
+        "dateTime": "2026-12-24T18:00",
+        "text": "evento tradizionale • Monopoli • Centro storico e chiese cittadine • Itinerario diffuso tra presepi artistici; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepiando&dates=20261224T180000%2F20261224T220000&details=evento+tradizionale+%E2%80%A2+Monopoli+%E2%80%A2+Centro+storico+e+chiese+cittadine+%E2%80%A2+Itinerario+diffuso+tra+presepi+artistici%3B+dalle+18%3A00+alle+22%3A00&location=Centro+storico+e+chiese+cittadine%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://monopolitourism.com/2026/12/04/il-natale-a-monopoli/"
+      },
+      {
+        "title": "Mostra di Presepi Artistici e Diorami",
+        "subtitle": "giovedì 24 dicembre • 18:00",
+        "dateTime": "2026-12-24T18:00",
+        "text": "evento tradizionale • Locorotondo • Chiesetta dello Spirito Santo • Ottava edizione a cura dell’associazione I Leucaspidi; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261224T180000%2F20261224T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
         "title": "Segui la Stella â€“ NativitÃ  dâ€™Autore",
         "subtitle": "giovedÃ¬ 24 dicembre â€¢ 18:30",
         "dateTime": "2026-12-24T18:30",
@@ -2385,6 +1638,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261225%2F20261226&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
+      },
+      {
+        "title": "Presepe in Piazza Porta la Barra",
+        "subtitle": "venerdì 25 dicembre",
+        "dateTime": "2026-12-25T00:00",
+        "text": "evento tradizionale • Andria • Piazza Porta la Barra • Presepe a cura della Rettoria del Purgatorio e dell’Arciconfraternita dell’Immacolata",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261225%2F20261226&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
       },
       {
         "title": "Villaggio del Gusto",
@@ -2432,6 +1694,15 @@
         "linkDettagliEvento": "https://www.comune.polignanoamare.ba.it/Novita/Avvisi/Polignano-a-Mare-i-grandi-eventi-dell-anno-dall-estate-al-Natale-2026"
       },
       {
+        "title": "Presepi Artigianali",
+        "subtitle": "venerdì 25 dicembre • 10:00",
+        "dateTime": "2026-12-25T10:00",
+        "text": "evento tradizionale • Andria • Via Piero della Francesca 39 • XII edizione a cura dell’associazione A Tutto Tondo; dalle 10:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepi+Artigianali&dates=20261225T100000%2F20261225T210000&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Via+Piero+della+Francesca+39+%E2%80%A2+XII+edizione+a+cura+dell%E2%80%99associazione+A+Tutto+Tondo%3B+dalle+10%3A00+alle+21%3A00&location=Via+Piero+della+Francesca+39%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
         "title": "Christmas Gospel Show",
         "subtitle": "Venerdì 25 dicembre, ore 11:30",
         "dateTime": "2026-12-25T11:30",
@@ -2444,9 +1715,9 @@
         "title": "Presepe di Luce",
         "subtitle": "venerdì 25 dicembre • 16:00",
         "dateTime": "2026-12-25T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 23:30",
         "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261225T160000%2F20261225T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+di+Luce&dates=20261225T160000%2F20261225T233000&details=evento+tradizionale+%E2%80%A2+Alberobello+%E2%80%A2+Ex+Hotel+dei+Trulli%2C+Via+Isonzo+%E2%80%A2+Sesta+edizione+del+percorso+luminoso+dedicato+alla+tradizione+del+presepe%3B+dalle+16%3A00+alle+23%3A30&location=Ex+Hotel+dei+Trulli%2C+Via+Isonzo%2C+Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
@@ -2495,6 +1766,24 @@
         "linkDettagliEvento": "https://www.canosapresepi.it/segui-la-stella-nativita-dautore-a-molfetta/"
       },
       {
+        "title": "Presepe Vivente di Palombaio",
+        "subtitle": "venerdì 25 dicembre • 18:00",
+        "dateTime": "2026-12-25T18:00",
+        "text": "evento tradizionale • Bitonto • Parco Vacca, Palombaio • Rappresentazione della Natività; dalle 18:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+di+Palombaio&dates=20261225T180000%2F20261225T180000&details=evento+tradizionale+%E2%80%A2+Bitonto+%E2%80%A2+Parco+Vacca%2C+Palombaio+%E2%80%A2+Rappresentazione+della+Nativit%C3%A0%3B+dalle+18%3A00&location=Parco+Vacca%2C+Palombaio%2C+Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://sagramap.com/evento/presepe-vivente-di-palombaio-di-bitonto"
+      },
+      {
+        "title": "Mostra di Presepi Artistici e Diorami",
+        "subtitle": "venerdì 25 dicembre • 18:00",
+        "dateTime": "2026-12-25T18:00",
+        "text": "evento tradizionale • Locorotondo • Chiesetta dello Spirito Santo • Ottava edizione a cura dell’associazione I Leucaspidi; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261225T180000%2F20261225T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "sabato 26 dicembre",
         "dateTime": "2026-12-26T00:00",
@@ -2520,6 +1809,24 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio%20Enogastronomico&dates=20261226%2F20261227&details=mercatino%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Piazza%20del%20Popolo%20%E2%80%A2%20Casette%20enogastronomiche%20e%20bancarelle%20di%20artigianato&location=Piazza%20del%20Popolo%2C%20Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
+      },
+      {
+        "title": "Presepe in Piazza Porta la Barra",
+        "subtitle": "sabato 26 dicembre",
+        "dateTime": "2026-12-26T00:00",
+        "text": "evento tradizionale • Andria • Piazza Porta la Barra • Presepe a cura della Rettoria del Purgatorio e dell’Arciconfraternita dell’Immacolata",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261226%2F20261227&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Presepe vivente di San Francesco da Paola",
+        "subtitle": "sabato 26 dicembre",
+        "dateTime": "2026-12-26T00:00",
+        "text": "evento tradizionale • Monopoli • Piazza San Francesco da Paola • Rappresentazione della Natività",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+vivente+di+San+Francesco+da+Paola&dates=20261226%2F20261227&details=evento+tradizionale+%E2%80%A2+Monopoli+%E2%80%A2+Piazza+San+Francesco+da+Paola+%E2%80%A2+Rappresentazione+della+Nativit%C3%A0&location=Piazza+San+Francesco+da+Paola%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://monopolitourism.com/2026/12/04/il-natale-a-monopoli/"
       },
       {
         "title": "Presepe Vivente nei Sassi",
@@ -2585,12 +1892,21 @@
         "linkDettagliEvento": "https://www.comune.polignanoamare.ba.it/Novita/Avvisi/Polignano-a-Mare-i-grandi-eventi-dell-anno-dall-estate-al-Natale-2026"
       },
       {
+        "title": "Presepi Artigianali",
+        "subtitle": "sabato 26 dicembre • 10:00",
+        "dateTime": "2026-12-26T10:00",
+        "text": "evento tradizionale • Andria • Via Piero della Francesca 39 • XII edizione a cura dell’associazione A Tutto Tondo; dalle 10:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepi+Artigianali&dates=20261226T100000%2F20261226T210000&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Via+Piero+della+Francesca+39+%E2%80%A2+XII+edizione+a+cura+dell%E2%80%99associazione+A+Tutto+Tondo%3B+dalle+10%3A00+alle+21%3A00&location=Via+Piero+della+Francesca+39%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
         "title": "Presepe di Luce",
         "subtitle": "sabato 26 dicembre • 16:00",
         "dateTime": "2026-12-26T16:00",
-        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 23:30",
         "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261226T160000%2F20261226T220000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2022%3A00&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+di+Luce&dates=20261226T160000%2F20261226T233000&details=evento+tradizionale+%E2%80%A2+Alberobello+%E2%80%A2+Ex+Hotel+dei+Trulli%2C+Via+Isonzo+%E2%80%A2+Sesta+edizione+del+percorso+luminoso+dedicato+alla+tradizione+del+presepe%3B+dalle+16%3A00+alle+23%3A30&location=Ex+Hotel+dei+Trulli%2C+Via+Isonzo%2C+Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
@@ -2603,6 +1919,15 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/index.php?id_read=181657&inizio=1798239600&pagsistema=letturaEvento"
       },
       {
+        "title": "Festa delle Propaggini",
+        "subtitle": "sabato 26 dicembre • 16:00",
+        "dateTime": "2026-12-26T16:00",
+        "text": "evento tradizionale • Putignano • Via Roma • Versi satirici in dialetto e apertura del Carnevale; dalle 16:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festa+delle+Propaggini&dates=20261226T160000%2F20261226T160000&details=evento+tradizionale+%E2%80%A2+Putignano+%E2%80%A2+Via+Roma+%E2%80%A2+Versi+satirici+in+dialetto+e+apertura+del+Carnevale%3B+dalle+16%3A00&location=Via+Roma%2C+Putignano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.carnevalediputignano.it/a-putignano-il-carnevale-comincia-a-natale-il-26-dicembre-le-propaggini-con-le-fantapropaggini-e-il-premio-del-pubblico-il-19-e-20-dicembre-il-cammino-di-san-ceppone/"
+      },
+      {
         "title": "56° Presepe Vivente",
         "subtitle": "sabato 26 dicembre • 16:30",
         "dateTime": "2026-12-26T16:30",
@@ -2610,6 +1935,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=56%C2%B0%20Presepe%20Vivente&dates=20261226T163000%2F20261226T223000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Rione%20Aia%20Piccola%20%E2%80%A2%20Rievocazione%20storica%20%E2%80%9CPerfetta%20letizia%E2%80%9D%2C%20su%20prenotazione%3B%20ingressi%20dalle%2016%3A30%20alle%2021%3A00&location=Rione%20Aia%20Piccola%2C%20Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
+      },
+      {
+        "title": "Presepe Vivente Natale con Francesco",
+        "subtitle": "sabato 26 dicembre • 17:00",
+        "dateTime": "2026-12-26T17:00",
+        "text": "evento tradizionale • Trani • Centro storico, ingresso da via Beltrani • 21ª edizione, con quadri scenici e antichi mestieri; dalle 17:00 alle 20:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+Natale+con+Francesco&dates=20261226T170000%2F20261226T200000&details=evento+tradizionale+%E2%80%A2+Trani+%E2%80%A2+Centro+storico%2C+ingresso+da+via+Beltrani+%E2%80%A2+21%C2%AA+edizione%2C+con+quadri+scenici+e+antichi+mestieri%3B+dalle+17%3A00+alle+20%3A00&location=Centro+storico%2C+ingresso+da+via+Beltrani%2C+Trani&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.trani.bt.it/it/news/natale-a-trani-2026-dal-4-dicembre-al-6-gennaio-tanti-appuntamenti-in-citta"
       },
       {
         "title": "Presepe Vivente all’epoca di San Francesco",
@@ -2673,6 +2007,24 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Segui%20la%20Stella%20%E2%80%93%20Nativit%C3%A0%20d%E2%80%99Autore&dates=20261226T180000%2F20261226T210000&details=evento%20tradizionale%20%E2%80%A2%20Molfetta%20%E2%80%A2%20Seminario%20Vescovile%2C%20Piazza%20Garibaldi%2065%20%E2%80%A2%20Mostra%20di%20presepi%20artistici%3B%20dalle%2018%3A00%20alle%2021%3A00&location=Seminario%20Vescovile%2C%20Piazza%20Garibaldi%2065%2C%20Molfetta&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.canosapresepi.it/segui-la-stella-nativita-dautore-a-molfetta/"
+      },
+      {
+        "title": "Presepe Vivente di Palombaio",
+        "subtitle": "sabato 26 dicembre • 18:00",
+        "dateTime": "2026-12-26T18:00",
+        "text": "evento tradizionale • Bitonto • Parco Vacca, Palombaio • Rappresentazione della Natività; dalle 18:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+di+Palombaio&dates=20261226T180000%2F20261226T180000&details=evento+tradizionale+%E2%80%A2+Bitonto+%E2%80%A2+Parco+Vacca%2C+Palombaio+%E2%80%A2+Rappresentazione+della+Nativit%C3%A0%3B+dalle+18%3A00&location=Parco+Vacca%2C+Palombaio%2C+Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://sagramap.com/evento/presepe-vivente-di-palombaio-di-bitonto"
+      },
+      {
+        "title": "Mostra di Presepi Artistici e Diorami",
+        "subtitle": "sabato 26 dicembre • 18:00",
+        "dateTime": "2026-12-26T18:00",
+        "text": "evento tradizionale • Locorotondo • Chiesetta dello Spirito Santo • Ottava edizione a cura dell’associazione I Leucaspidi; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261226T180000%2F20261226T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
       },
       {
         "title": "L’Eco di Betlemme",
@@ -2747,6 +2099,42 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
       },
       {
+        "title": "Presepe in Piazza Porta la Barra",
+        "subtitle": "domenica 27 dicembre",
+        "dateTime": "2026-12-27T00:00",
+        "text": "evento tradizionale • Andria • Piazza Porta la Barra • Presepe a cura della Rettoria del Purgatorio e dell’Arciconfraternita dell’Immacolata",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261227%2F20261228&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Presepe vivente di San Francesco da Paola",
+        "subtitle": "domenica 27 dicembre",
+        "dateTime": "2026-12-27T00:00",
+        "text": "evento tradizionale • Monopoli • Piazza San Francesco da Paola • Rappresentazione della Natività",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+vivente+di+San+Francesco+da+Paola&dates=20261227%2F20261228&details=evento+tradizionale+%E2%80%A2+Monopoli+%E2%80%A2+Piazza+San+Francesco+da+Paola+%E2%80%A2+Rappresentazione+della+Nativit%C3%A0&location=Piazza+San+Francesco+da+Paola%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://monopolitourism.com/2026/12/04/il-natale-a-monopoli/"
+      },
+      {
+        "title": "Presepe vivente di Montursi",
+        "subtitle": "domenica 27 dicembre",
+        "dateTime": "2026-12-27T00:00",
+        "text": "evento tradizionale • Gioia del Colle • Montursi, area attigua alla chiesa di San Giuseppe Lavoratore • Presepe vivente serale",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+vivente+di+Montursi&dates=20261227%2F20261228&details=evento+tradizionale+%E2%80%A2+Gioia+del+Colle+%E2%80%A2+Montursi%2C+area+attigua+alla+chiesa+di+San+Giuseppe+Lavoratore+%E2%80%A2+Presepe+vivente+serale&location=Montursi%2C+area+attigua+alla+chiesa+di+San+Giuseppe+Lavoratore%2C+Gioia+del+Colle&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.gioiadelcolle.ba.it/area_letturaNotizia/640232/pagsistema.html/"
+      },
+      {
+        "title": "Presepe Vivente",
+        "subtitle": "domenica 27 dicembre",
+        "dateTime": "2026-12-27T00:00",
+        "text": "evento tradizionale • Triggiano • Borgo Antico • Rievocazione della Natività tra le vie del borgo",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente&dates=20261227%2F20261228&details=evento+tradizionale+%E2%80%A2+Triggiano+%E2%80%A2+Borgo+Antico+%E2%80%A2+Rievocazione+della+Nativit%C3%A0+tra+le+vie+del+borgo&location=Borgo+Antico%2C+Triggiano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/triggiano/presepe-vivente-212622"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "domenica 27 dicembre • 09:00",
         "dateTime": "2026-12-27T09:00",
@@ -2783,6 +2171,24 @@
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf"
       },
       {
+        "title": "Presepi Artigianali",
+        "subtitle": "domenica 27 dicembre • 10:00",
+        "dateTime": "2026-12-27T10:00",
+        "text": "evento tradizionale • Andria • Via Piero della Francesca 39 • XII edizione a cura dell’associazione A Tutto Tondo; dalle 10:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepi+Artigianali&dates=20261227T100000%2F20261227T210000&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Via+Piero+della+Francesca+39+%E2%80%A2+XII+edizione+a+cura+dell%E2%80%99associazione+A+Tutto+Tondo%3B+dalle+10%3A00+alle+21%3A00&location=Via+Piero+della+Francesca+39%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Mercatino dell’artigianato di Natale in Gozzo",
+        "subtitle": "domenica 27 dicembre • 10:00",
+        "dateTime": "2026-12-27T10:00",
+        "text": "mercatino • Monopoli • Via Cristoforo Colombo • Creazioni artigianali del territorio; dalle 10:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatino+dell%E2%80%99artigianato+di+Natale+in+Gozzo&dates=20261227T100000%2F20261227T210000&details=mercatino+%E2%80%A2+Monopoli+%E2%80%A2+Via+Cristoforo+Colombo+%E2%80%A2+Creazioni+artigianali+del+territorio%3B+dalle+10%3A00+alle+21%3A00&location=Via+Cristoforo+Colombo%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://monopolitourism.com/2026/12/04/il-natale-a-monopoli/"
+      },
+      {
         "title": "Mercato Natale Monopolitano",
         "subtitle": "domenica 27 dicembre • 13:00",
         "dateTime": "2026-12-27T13:00",
@@ -2797,7 +2203,7 @@
         "dateTime": "2026-12-27T16:00",
         "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 23:30",
         "logo": "TRADIZIONE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20di%20Luce&dates=20261227T160000%2F20261227T233000&details=evento%20tradizionale%20%E2%80%A2%20Alberobello%20%E2%80%A2%20Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%20%E2%80%A2%20Sesta%20edizione%20del%20percorso%20luminoso%20dedicato%20alla%20tradizione%20del%20presepe%3B%20dalle%2016%3A00%20alle%2023%3A30&location=Ex%20Hotel%20dei%20Trulli%2C%20Via%20Isonzo%2C%20Alberobello&ctz=Europe%2FRome",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+di+Luce&dates=20261227T160000%2F20261227T233000&details=evento+tradizionale+%E2%80%A2+Alberobello+%E2%80%A2+Ex+Hotel+dei+Trulli%2C+Via+Isonzo+%E2%80%A2+Sesta+edizione+del+percorso+luminoso+dedicato+alla+tradizione+del+presepe%3B+dalle+16%3A00+alle+23%3A30&location=Ex+Hotel+dei+Trulli%2C+Via+Isonzo%2C+Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
       },
       {
@@ -2810,6 +2216,15 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/index.php?id_read=181657&inizio=1798239600&pagsistema=letturaEvento"
       },
       {
+        "title": "Presepe vivente di Natale in Gozzo",
+        "subtitle": "domenica 27 dicembre • 16:00",
+        "dateTime": "2026-12-27T16:00",
+        "text": "evento tradizionale • Monopoli • Porto Antico • Rappresentazione della Natività; dalle 16:00 alle 18:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+vivente+di+Natale+in+Gozzo&dates=20261227T160000%2F20261227T180000&details=evento+tradizionale+%E2%80%A2+Monopoli+%E2%80%A2+Porto+Antico+%E2%80%A2+Rappresentazione+della+Nativit%C3%A0%3B+dalle+16%3A00+alle+18%3A00&location=Porto+Antico%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://monopolitourism.com/2026/12/04/il-natale-a-monopoli/"
+      },
+      {
         "title": "56° Presepe Vivente",
         "subtitle": "domenica 27 dicembre • 16:30",
         "dateTime": "2026-12-27T16:30",
@@ -2819,6 +2234,15 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
       },
       {
+        "title": "Presepe Vivente Natale con Francesco",
+        "subtitle": "domenica 27 dicembre • 17:00",
+        "dateTime": "2026-12-27T17:00",
+        "text": "evento tradizionale • Trani • Centro storico, ingresso da via Beltrani • 21ª edizione, con quadri scenici e antichi mestieri; dalle 17:00 alle 20:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+Natale+con+Francesco&dates=20261227T170000%2F20261227T200000&details=evento+tradizionale+%E2%80%A2+Trani+%E2%80%A2+Centro+storico%2C+ingresso+da+via+Beltrani+%E2%80%A2+21%C2%AA+edizione%2C+con+quadri+scenici+e+antichi+mestieri%3B+dalle+17%3A00+alle+20%3A00&location=Centro+storico%2C+ingresso+da+via+Beltrani%2C+Trani&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.trani.bt.it/it/news/natale-a-trani-2026-dal-4-dicembre-al-6-gennaio-tanti-appuntamenti-in-citta"
+      },
+      {
         "title": "Presepe Vivente all’epoca di San Francesco",
         "subtitle": "domenica 27 dicembre • 17:30",
         "dateTime": "2026-12-27T17:30",
@@ -2826,6 +2250,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20all%E2%80%99epoca%20di%20San%20Francesco&dates=20261227T173000%2F20261227T210000&details=evento%20tradizionale%20%E2%80%A2%20Terlizzi%20%E2%80%A2%20centro%20storico%20%E2%80%A2%20Rievocazione%20storico-teatralizzata%20nell%E2%80%99ottavo%20centenario%20francescano%3B%20dalle%2017%3A30%20alle%2021%3A00&location=Centro%20storico%2C%20Terlizzi&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.terlizziviva.it/notizie/a-terlizzi-torna-il-presepe-vivente-all-epoca-di-san-francesco/"
+      },
+      {
+        "title": "Presepe Vivente di Cozzana",
+        "subtitle": "domenica 27 dicembre • 17:30",
+        "dateTime": "2026-12-27T17:30",
+        "text": "evento tradizionale • Monopoli • Contrada Cozzana, Parrocchia Santa Maria del Rosario • Rappresentazione della Natività; dalle 17:30 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+di+Cozzana&dates=20261227T173000%2F20261227T210000&details=evento+tradizionale+%E2%80%A2+Monopoli+%E2%80%A2+Contrada+Cozzana%2C+Parrocchia+Santa+Maria+del+Rosario+%E2%80%A2+Rappresentazione+della+Nativit%C3%A0%3B+dalle+17%3A30+alle+21%3A00&location=Contrada+Cozzana%2C+Parrocchia+Santa+Maria+del+Rosario%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.presepiviventi.it/Bari/Monopoli/Presepe_Vivente_.htm"
       },
       {
         "title": "I Presepi del Chiostro",
@@ -2864,6 +2297,24 @@
         "linkDettagliEvento": "https://www.canosapresepi.it/segui-la-stella-nativita-dautore-a-molfetta/"
       },
       {
+        "title": "Presepe Vivente di Palombaio",
+        "subtitle": "domenica 27 dicembre • 18:00",
+        "dateTime": "2026-12-27T18:00",
+        "text": "evento tradizionale • Bitonto • Parco Vacca, Palombaio • Rappresentazione della Natività; dalle 18:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+di+Palombaio&dates=20261227T180000%2F20261227T180000&details=evento+tradizionale+%E2%80%A2+Bitonto+%E2%80%A2+Parco+Vacca%2C+Palombaio+%E2%80%A2+Rappresentazione+della+Nativit%C3%A0%3B+dalle+18%3A00&location=Parco+Vacca%2C+Palombaio%2C+Bitonto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://sagramap.com/evento/presepe-vivente-di-palombaio-di-bitonto"
+      },
+      {
+        "title": "Mostra di Presepi Artistici e Diorami",
+        "subtitle": "domenica 27 dicembre • 18:00",
+        "dateTime": "2026-12-27T18:00",
+        "text": "evento tradizionale • Locorotondo • Chiesetta dello Spirito Santo • Ottava edizione a cura dell’associazione I Leucaspidi; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261227T180000%2F20261227T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
         "title": "L’Eco di Betlemme",
         "subtitle": "domenica 27 dicembre • 18:30",
         "dateTime": "2026-12-27T18:30",
@@ -2889,6 +2340,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe%20Vivente%20del%20'700%20Napoletano&dates=20261227T190000%2F20261227T200000&details=evento%20tradizionale%20%E2%80%A2%20Bisceglie%20%E2%80%A2%20centro%20storico%2C%20ingresso%20da%20Piazza%20Tre%20Santi%20%E2%80%A2%20XIII%20edizione%20con%20figuranti%2C%20botteghe%20artigiane%2C%20antichi%20mestieri%20e%20scene%20di%20vita%20popolare%3B%20dalle%2019%3A00&location=Piazza%20Tre%20Santi%2C%20Bisceglie&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.bisceglieviva.it/notizie/tutto-pronto-13-edizione-presepe-vivente-700-napoletano/"
+      },
+      {
+        "title": "Presepe Vivente",
+        "subtitle": "domenica 27 dicembre • 19:00",
+        "dateTime": "2026-12-27T19:00",
+        "text": "evento tradizionale • Modugno • Centro storico, ingresso da via Carmine • XIII edizione a cura di Officina dei Tempi; dalle 19:00 alle 21:30",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente&dates=20261227T190000%2F20261227T213000&details=evento+tradizionale+%E2%80%A2+Modugno+%E2%80%A2+Centro+storico%2C+ingresso+da+via+Carmine+%E2%80%A2+XIII+edizione+a+cura+di+Officina+dei+Tempi%3B+dalle+19%3A00+alle+21%3A30&location=Centro+storico%2C+ingresso+da+via+Carmine%2C+Modugno&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.modugnoviva.it/notizie/modugno-torna-il-presepe-vivente-quattro-appuntamenti-tra-i-vicoli-del-centro-storico/"
       },
       {
         "title": "Billie Hard",
@@ -2918,6 +2378,33 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
       },
       {
+        "title": "Presepe in Piazza Porta la Barra",
+        "subtitle": "lunedì 28 dicembre",
+        "dateTime": "2026-12-28T00:00",
+        "text": "evento tradizionale • Andria • Piazza Porta la Barra • Presepe a cura della Rettoria del Purgatorio e dell’Arciconfraternita dell’Immacolata",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261228%2F20261229&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Presepe vivente di Montursi",
+        "subtitle": "lunedì 28 dicembre",
+        "dateTime": "2026-12-28T00:00",
+        "text": "evento tradizionale • Gioia del Colle • Montursi, area attigua alla chiesa di San Giuseppe Lavoratore • Presepe vivente serale",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+vivente+di+Montursi&dates=20261228%2F20261229&details=evento+tradizionale+%E2%80%A2+Gioia+del+Colle+%E2%80%A2+Montursi%2C+area+attigua+alla+chiesa+di+San+Giuseppe+Lavoratore+%E2%80%A2+Presepe+vivente+serale&location=Montursi%2C+area+attigua+alla+chiesa+di+San+Giuseppe+Lavoratore%2C+Gioia+del+Colle&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.gioiadelcolle.ba.it/area_letturaNotizia/640232/pagsistema.html/"
+      },
+      {
+        "title": "Presepe Vivente",
+        "subtitle": "lunedì 28 dicembre",
+        "dateTime": "2026-12-28T00:00",
+        "text": "evento tradizionale • Triggiano • Borgo Antico • Rievocazione della Natività tra le vie del borgo",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente&dates=20261228%2F20261229&details=evento+tradizionale+%E2%80%A2+Triggiano+%E2%80%A2+Borgo+Antico+%E2%80%A2+Rievocazione+della+Nativit%C3%A0+tra+le+vie+del+borgo&location=Borgo+Antico%2C+Triggiano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/triggiano/presepe-vivente-212622"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "lunedì 28 dicembre • 09:00",
         "dateTime": "2026-12-28T09:00",
@@ -2934,6 +2421,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261228T100000%2F20261228T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%20Casette%20di%20artigianato%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf"
+      },
+      {
+        "title": "Matera Christmas Village",
+        "subtitle": "lunedì 28 dicembre • 10:00",
+        "dateTime": "2026-12-28T10:00",
+        "text": "mercatino • Matera • Via Don Minzoni • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera+Christmas+Village&dates=20261228T100000%2F20261229T000000&details=mercatino+%E2%80%A2+Matera+%E2%80%A2+Via+Don+Minzoni+%E2%80%A2+Artigianato%2C+prodotti+tipici+e+tradizioni+natalizie%3B+dalle+10%3A00+alle+24%3A00&location=Via+Don+Minzoni%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
       },
       {
         "title": "Luci di Natale – Mercatini",
@@ -2990,6 +2486,33 @@
         "linkDettagliEvento": "https://www.canosapresepi.it/segui-la-stella-nativita-dautore-a-molfetta/"
       },
       {
+        "title": "Presepi Artigianali",
+        "subtitle": "lunedì 28 dicembre • 18:00",
+        "dateTime": "2026-12-28T18:00",
+        "text": "evento tradizionale • Andria • Via Piero della Francesca 39 • XII edizione a cura dell’associazione A Tutto Tondo; dalle 18:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepi+Artigianali&dates=20261228T180000%2F20261228T210000&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Via+Piero+della+Francesca+39+%E2%80%A2+XII+edizione+a+cura+dell%E2%80%99associazione+A+Tutto+Tondo%3B+dalle+18%3A00+alle+21%3A00&location=Via+Piero+della+Francesca+39%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Presepiando",
+        "subtitle": "lunedì 28 dicembre • 18:00",
+        "dateTime": "2026-12-28T18:00",
+        "text": "evento tradizionale • Monopoli • Centro storico e chiese cittadine • Itinerario diffuso tra presepi artistici; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepiando&dates=20261228T180000%2F20261228T220000&details=evento+tradizionale+%E2%80%A2+Monopoli+%E2%80%A2+Centro+storico+e+chiese+cittadine+%E2%80%A2+Itinerario+diffuso+tra+presepi+artistici%3B+dalle+18%3A00+alle+22%3A00&location=Centro+storico+e+chiese+cittadine%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://monopolitourism.com/2026/12/04/il-natale-a-monopoli/"
+      },
+      {
+        "title": "Mostra di Presepi Artistici e Diorami",
+        "subtitle": "lunedì 28 dicembre • 18:00",
+        "dateTime": "2026-12-28T18:00",
+        "text": "evento tradizionale • Locorotondo • Chiesetta dello Spirito Santo • Ottava edizione a cura dell’associazione I Leucaspidi; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261228T180000%2F20261228T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
         "title": "Illuminandia – Le Avventure di Pinocchio",
         "subtitle": "martedì 29 dicembre",
         "dateTime": "2026-12-29T00:00",
@@ -3008,6 +2531,15 @@
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
       },
       {
+        "title": "Presepe in Piazza Porta la Barra",
+        "subtitle": "martedì 29 dicembre",
+        "dateTime": "2026-12-29T00:00",
+        "text": "evento tradizionale • Andria • Piazza Porta la Barra • Presepe a cura della Rettoria del Purgatorio e dell’Arciconfraternita dell’Immacolata",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261229%2F20261230&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
         "title": "Villaggio del Gusto",
         "subtitle": "martedì 29 dicembre • 09:00",
         "dateTime": "2026-12-29T09:00",
@@ -3024,6 +2556,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini%20di%20Natale%20sulla%20Muraglia&dates=20261229T100000%2F20261229T223000&details=mercatino%20%E2%80%A2%20Bari%20%E2%80%A2%20Via%20Venezia%2C%20Bari%20Vecchia%20%E2%80%A2%20Casette%20di%20artigianato%20e%20specialit%C3%A0%20natalizie%3B%20dalle%2010%3A00%20alle%2022%3A30&location=Via%20Venezia%2C%20Bari&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf"
+      },
+      {
+        "title": "Matera Christmas Village",
+        "subtitle": "martedì 29 dicembre • 10:00",
+        "dateTime": "2026-12-29T10:00",
+        "text": "mercatino • Matera • Via Don Minzoni • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera+Christmas+Village&dates=20261229T100000%2F20261230T000000&details=mercatino+%E2%80%A2+Matera+%E2%80%A2+Via+Don+Minzoni+%E2%80%A2+Artigianato%2C+prodotti+tipici+e+tradizioni+natalizie%3B+dalle+10%3A00+alle+24%3A00&location=Via+Don+Minzoni%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
       },
       {
         "title": "Luci di Natale – Mercatini",
@@ -3077,6 +2618,132 @@
         "text": "evento tradizionale • Molfetta • Seminario Vescovile, Piazza Garibaldi 65 • Mostra di presepi artistici; dalle 18:00 alle 21:00",
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Segui%20la%20Stella%20%E2%80%93%20Nativit%C3%A0%20d%E2%80%99Autore&dates=20261229T180000%2F20261229T210000&details=evento%20tradizionale%20%E2%80%A2%20Molfetta%20%E2%80%A2%20Seminario%20Vescovile%2C%20Piazza%20Garibaldi%2065%20%E2%80%A2%20Mostra%20di%20presepi%20artistici%3B%20dalle%2018%3A00%20alle%2021%3A00&location=Seminario%20Vescovile%2C%20Piazza%20Garibaldi%2065%2C%20Molfetta&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.canosapresepi.it/segui-la-stella-nativita-dautore-a-molfetta/"
+      },
+      {
+        "title": "Presepi Artigianali",
+        "subtitle": "martedì 29 dicembre • 18:00",
+        "dateTime": "2026-12-29T18:00",
+        "text": "evento tradizionale • Andria • Via Piero della Francesca 39 • XII edizione a cura dell’associazione A Tutto Tondo; dalle 18:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepi+Artigianali&dates=20261229T180000%2F20261229T210000&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Via+Piero+della+Francesca+39+%E2%80%A2+XII+edizione+a+cura+dell%E2%80%99associazione+A+Tutto+Tondo%3B+dalle+18%3A00+alle+21%3A00&location=Via+Piero+della+Francesca+39%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Mostra di Presepi Artistici e Diorami",
+        "subtitle": "martedì 29 dicembre • 18:00",
+        "dateTime": "2026-12-29T18:00",
+        "text": "evento tradizionale • Locorotondo • Chiesetta dello Spirito Santo • Ottava edizione a cura dell’associazione I Leucaspidi; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261229T180000%2F20261229T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
+        "title": "Presepe in Piazza Porta la Barra",
+        "subtitle": "mercoledì 30 dicembre",
+        "dateTime": "2026-12-30T00:00",
+        "text": "evento tradizionale • Andria • Piazza Porta la Barra • Presepe a cura della Rettoria del Purgatorio e dell’Arciconfraternita dell’Immacolata",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261230%2F20261231&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Illuminandia – Le Avventure di Pinocchio",
+        "subtitle": "mercoledì 30 dicembre",
+        "dateTime": "2026-12-30T00:00",
+        "text": "evento tradizionale • Monopoli • Piazza Vittorio Emanuele II e centro storico • Percorso di luminarie natalizie dall’imbrunire fino alle 24:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia+%E2%80%93+Le+Avventure+di+Pinocchio&dates=20261230%2F20261231&details=evento+tradizionale+%E2%80%A2+Monopoli+%E2%80%A2+Piazza+Vittorio+Emanuele+II+e+centro+storico+%E2%80%A2+Percorso+di+luminarie+natalizie+dall%E2%80%99imbrunire+fino+alle+24%3A00&location=Piazza+Vittorio+Emanuele+II+e+centro+storico%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/monopoli-natale-2026-2027-illuminandia-pinocchio-presepiando-natale-in-gozzo-capodanno-befana.html"
+      },
+      {
+        "title": "Villaggio Enogastronomico",
+        "subtitle": "mercoledì 30 dicembre",
+        "dateTime": "2026-12-30T00:00",
+        "text": "mercatino • Alberobello • Piazza del Popolo • Casette enogastronomiche e bancarelle di artigianato",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio+Enogastronomico&dates=20261230%2F20261231&details=mercatino+%E2%80%A2+Alberobello+%E2%80%A2+Piazza+del+Popolo+%E2%80%A2+Casette+enogastronomiche+e+bancarelle+di+artigianato&location=Piazza+del+Popolo%2C+Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
+      },
+      {
+        "title": "Villaggio del Gusto",
+        "subtitle": "mercoledì 30 dicembre • 09:00",
+        "dateTime": "2026-12-30T09:00",
+        "text": "mercatino • Bari • Piazza Umberto I • Stand gastronomici, artigianato e prodotti tipici; dalle 09:00 alle 21:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio+del+Gusto&dates=20261230T090000%2F20261230T210000&details=mercatino+%E2%80%A2+Bari+%E2%80%A2+Piazza+Umberto+I+%E2%80%A2+Stand+gastronomici%2C+artigianato+e+prodotti+tipici%3B+dalle+09%3A00+alle+21%3A00&location=Piazza+Umberto+I%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=3"
+      },
+      {
+        "title": "Mercatini di Natale sulla Muraglia",
+        "subtitle": "mercoledì 30 dicembre • 10:00",
+        "dateTime": "2026-12-30T10:00",
+        "text": "mercatino • Bari • Via Venezia, Bari Vecchia • Casette di artigianato e specialità natalizie; dalle 10:00 alle 22:30",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mercatini+di+Natale+sulla+Muraglia&dates=20261230T100000%2F20261230T223000&details=mercatino+%E2%80%A2+Bari+%E2%80%A2+Via+Venezia%2C+Bari+Vecchia+%E2%80%A2+Casette+di+artigianato+e+specialit%C3%A0+natalizie%3B+dalle+10%3A00+alle+22%3A30&location=Via+Venezia%2C+Bari+Vecchia%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.borderline24.com/2026/10/30/bari-torna-il-mercatino-natalizio-aperto-fino-allepifania/"
+      },
+      {
+        "title": "Matera Christmas Village",
+        "subtitle": "mercoledì 30 dicembre • 10:00",
+        "dateTime": "2026-12-30T10:00",
+        "text": "mercatino • Matera • Via Don Minzoni • Artigianato, prodotti tipici e tradizioni natalizie; dalle 10:00 alle 24:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matera+Christmas+Village&dates=20261230T100000%2F20261231T000000&details=mercatino+%E2%80%A2+Matera+%E2%80%A2+Via+Don+Minzoni+%E2%80%A2+Artigianato%2C+prodotti+tipici+e+tradizioni+natalizie%3B+dalle+10%3A00+alle+24%3A00&location=Via+Don+Minzoni%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://events.materawelcome.it/events/view/food/8757/matera_christmas_village_2026-2027?nav=1&sez=prossimi"
+      },
+      {
+        "title": "Presepe di Luce",
+        "subtitle": "mercoledì 30 dicembre • 16:00",
+        "dateTime": "2026-12-30T16:00",
+        "text": "evento tradizionale • Alberobello • Ex Hotel dei Trulli, Via Isonzo • Sesta edizione del percorso luminoso dedicato alla tradizione del presepe; dalle 16:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+di+Luce&dates=20261230T160000%2F20261230T220000&details=evento+tradizionale+%E2%80%A2+Alberobello+%E2%80%A2+Ex+Hotel+dei+Trulli%2C+Via+Isonzo+%E2%80%A2+Sesta+edizione+del+percorso+luminoso+dedicato+alla+tradizione+del+presepe%3B+dalle+16%3A00+alle+22%3A00&location=Ex+Hotel+dei+Trulli%2C+Via+Isonzo%2C+Alberobello&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.comune.alberobello.ba.it/vivere-il-comune/eventi/alberobello-inaugura-il-natale-nei-viali-dellex-hotel-dei-trulli/"
+      },
+      {
+        "title": "Luci di Natale – Mercatini",
+        "subtitle": "mercoledì 30 dicembre • 16:00",
+        "dateTime": "2026-12-30T16:00",
+        "text": "mercatino • Locorotondo • Villa Comunale Giuseppe Garibaldi • Casette artigianali; dalle 16:00 alle 22:00",
+        "logo": "MERCATINO",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Luci+di+Natale+%E2%80%93+Mercatini&dates=20261230T160000%2F20261230T220000&details=mercatino+%E2%80%A2+Locorotondo+%E2%80%A2+Villa+Comunale+Giuseppe+Garibaldi+%E2%80%A2+Casette+artigianali%3B+dalle+16%3A00+alle+22%3A00&location=Villa+Comunale+Giuseppe+Garibaldi%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
+        "title": "Presepe Vivente di Cozzana",
+        "subtitle": "mercoledì 30 dicembre • 17:30",
+        "dateTime": "2026-12-30T17:30",
+        "text": "evento tradizionale • Monopoli • Contrada Cozzana, Parrocchia Santa Maria del Rosario • Rappresentazione della Natività; dalle 17:30 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+di+Cozzana&dates=20261230T173000%2F20261230T210000&details=evento+tradizionale+%E2%80%A2+Monopoli+%E2%80%A2+Contrada+Cozzana%2C+Parrocchia+Santa+Maria+del+Rosario+%E2%80%A2+Rappresentazione+della+Nativit%C3%A0%3B+dalle+17%3A30+alle+21%3A00&location=Contrada+Cozzana%2C+Parrocchia+Santa+Maria+del+Rosario%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.presepiviventi.it/Bari/Monopoli/Presepe_Vivente_.htm"
+      },
+      {
+        "title": "Presepi Artigianali",
+        "subtitle": "mercoledì 30 dicembre • 18:00",
+        "dateTime": "2026-12-30T18:00",
+        "text": "evento tradizionale • Andria • Via Piero della Francesca 39 • XII edizione a cura dell’associazione A Tutto Tondo; dalle 18:00 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepi+Artigianali&dates=20261230T180000%2F20261230T210000&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Via+Piero+della+Francesca+39+%E2%80%A2+XII+edizione+a+cura+dell%E2%80%99associazione+A+Tutto+Tondo%3B+dalle+18%3A00+alle+21%3A00&location=Via+Piero+della+Francesca+39%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Mostra di Presepi Artistici e Diorami",
+        "subtitle": "mercoledì 30 dicembre • 18:00",
+        "dateTime": "2026-12-30T18:00",
+        "text": "evento tradizionale • Locorotondo • Chiesetta dello Spirito Santo • Ottava edizione a cura dell’associazione I Leucaspidi; dalle 18:00 alle 22:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mostra+di+Presepi+Artistici+e+Diorami&dates=20261230T180000%2F20261230T220000&details=evento+tradizionale+%E2%80%A2+Locorotondo+%E2%80%A2+Chiesetta+dello+Spirito+Santo+%E2%80%A2+Ottava+edizione+a+cura+dell%E2%80%99associazione+I+Leucaspidi%3B+dalle+18%3A00+alle+22%3A00&location=Chiesetta+dello+Spirito+Santo%2C+Locorotondo&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
+      },
+      {
+        "title": "Segui la Stella – Natività d’Autore",
+        "subtitle": "mercoledì 30 dicembre • 18:30",
+        "dateTime": "2026-12-30T18:30",
+        "text": "evento tradizionale • Molfetta • Seminario Vescovile, Piazza Garibaldi 65 • Mostra di presepi artistici; dalle 18:30 alle 21:00",
+        "logo": "TRADIZIONE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Segui+la+Stella+%E2%80%93+Nativit%C3%A0+d%E2%80%99Autore&dates=20261230T183000%2F20261230T210000&details=evento+tradizionale+%E2%80%A2+Molfetta+%E2%80%A2+Seminario+Vescovile%2C+Piazza+Garibaldi+65+%E2%80%A2+Mostra+di+presepi+artistici%3B+dalle+18%3A30+alle+21%3A00&location=Seminario+Vescovile%2C+Piazza+Garibaldi+65%2C+Molfetta&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.canosapresepi.it/segui-la-stella-nativita-dautore-a-molfetta/"
       }
     ]
