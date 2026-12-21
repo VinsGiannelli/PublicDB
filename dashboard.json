@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-21T17:44:24.741Z",
+  "lastModifiedDate": "2026-12-21T17:47:41.972Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-20T21:07:12.000Z",
@@ -297,7 +297,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-21T17:44:24.741Z",
+    "lastModifiedDate": "2026-12-21T17:47:41.972Z",
     "watchlist": [
       "Midnight Pub Live — Matera",
       "Chorìa - Note di Puglia — Bari",
@@ -1223,6 +1223,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Le+vie+del+Natale&dates=20261224T110000%2F20261224T110000&details=evento+tradizionale+%E2%80%A2+Trani+%E2%80%A2+Piazza+Tomaselli+e+Piazza+Marconi+%E2%80%A2+Degustazioni+natalizie+e+animazione%3B+dalle+11%3A00&location=Piazza+Tomaselli+e+Piazza+Marconi%2C+Trani&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.trani.bt.it/it/news/natale-a-trani-2026-dal-4-dicembre-al-6-gennaio-tanti-appuntamenti-in-citta"
+      },
+      {
+        "title": "Swingin Xmas Quarters",
+        "subtitle": "giovedì 24 dicembre • 11:30",
+        "dateTime": "2026-12-24T11:30",
+        "text": "live • Mola di Bari • Villaggio di Babbo Natale, Monumento Doña Flor • Concerto Una Vigilia in Musica",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Swingin+Xmas+Quarters&dates=20261224T113000%2F20261224T113000&details=live+%E2%80%A2+Mola+di+Bari+%E2%80%A2+Villaggio+di+Babbo+Natale%2C+Monumento+Do%C3%B1a+Flor+%E2%80%A2+Concerto+Una+Vigilia+in+Musica&location=Villaggio+di+Babbo+Natale%2C+Monumento+Do%C3%B1a+Flor%2C+Mola+di+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/mola-di-bari/una-vigilia-in-musica-196384"
       },
       {
         "title": "Luci di Natale – Mercatini",
@@ -2205,6 +2214,15 @@
         "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/341011.html"
       },
       {
+        "title": "La Magia del Natale tra note e sipario",
+        "subtitle": "domenica 27 dicembre • 19:00",
+        "dateTime": "2026-12-27T19:00",
+        "text": "live • Bari • Tensostruttura della Parrocchia Annunciazione, Via Lucarelli 130 • Spettacolo con Benedetta Lusito e Davide Ceddia",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La+Magia+del+Natale+tra+note+e+sipario&dates=20261227T190000%2F20261227T190000&details=live+%E2%80%A2+Bari+%E2%80%A2+Tensostruttura+della+Parrocchia+Annunciazione%2C+Via+Lucarelli+130+%E2%80%A2+Spettacolo+con+Benedetta+Lusito+e+Davide+Ceddia&location=Tensostruttura+della+Parrocchia+Annunciazione%2C+Via+Lucarelli+130%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/336945.html"
+      },
+      {
         "title": "CandleNight – concerto 1",
         "subtitle": "domenica 27 dicembre • 19:15",
         "dateTime": "2026-12-27T19:15",
@@ -2301,6 +2319,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261228%2F20261229&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
+        "title": "Stupor Vocis",
+        "subtitle": "lunedì 28 dicembre",
+        "dateTime": "2026-12-28T00:00",
+        "text": "live • Matera • Auditorium Raffaele Gervasio • Spettacolo sulla voce con Pierdavide Carone, Vocal Oddity e Alexis Arts",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Stupor+Vocis&dates=20261228%2F20261229&details=live+%E2%80%A2+Matera+%E2%80%A2+Auditorium+Raffaele+Gervasio+%E2%80%A2+Spettacolo+sulla+voce+con+Pierdavide+Carone%2C+Vocal+Oddity+e+Alexis+Arts&location=Auditorium+Raffaele+Gervasio%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://sangiorgio.matera.it/eventi-events-matera/stupor-vocis-matera-2026/"
       },
       {
         "title": "Villaggio del Gusto",
@@ -2445,6 +2472,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Il+Presepe+che+unisce&dates=20261229%2F20261230&details=evento+tradizionale+%E2%80%A2+Barletta+%E2%80%A2+Piazzetta+Mons.+Giuseppe+Damato+%E2%80%A2+Presepe+allestito+dalla+Pro+Loco.&location=Piazzetta+Mons.+Giuseppe+Damato%2C+Barletta&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/barletta/il-presepe-che-unisce-189262"
+      },
+      {
+        "title": "I Musici di Parma",
+        "subtitle": "martedì 29 dicembre",
+        "dateTime": "2026-12-29T00:00",
+        "text": "live • Monopoli • Auditorium del Radar • Concerto dell’orchestra da camera",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+Musici+di+Parma&dates=20261229%2F20261230&details=live+%E2%80%A2+Monopoli+%E2%80%A2+Auditorium+del+Radar+%E2%80%A2+Concerto+dell%E2%80%99orchestra+da+camera&location=Auditorium+del+Radar%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.eventivicino.it/evento/lorchestra-da-camera-i-musici-di-parma-in-concerto-al-teatro-radar-il-29-dicembre-3f16d840"
       },
       {
         "title": "Villaggio del Gusto",
@@ -2688,6 +2724,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Segui+la+Stella+%E2%80%93+Nativit%C3%A0+d%E2%80%99Autore&dates=20261230T183000%2F20261230T210000&details=evento+tradizionale+%E2%80%A2+Molfetta+%E2%80%A2+Seminario+Vescovile%2C+Piazza+Garibaldi+65+%E2%80%A2+Mostra+di+presepi+artistici%3B+dalle+18%3A30+alle+21%3A00&location=Seminario+Vescovile%2C+Piazza+Garibaldi+65%2C+Molfetta&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.canosapresepi.it/segui-la-stella-nativita-dautore-a-molfetta/"
+      },
+      {
+        "title": "Sottosuono",
+        "subtitle": "mercoledì 30 dicembre • 20:00",
+        "dateTime": "2026-12-30T20:00",
+        "text": "live • Andria • Piazza Marconi • Concerto della band nel programma Le Radici del Natale",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sottosuono&dates=20261230T200000%2F20261230T200000&details=live+%E2%80%A2+Andria+%E2%80%A2+Piazza+Marconi+%E2%80%A2+Concerto+della+band+nel+programma+Le+Radici+del+Natale&location=Piazza+Marconi%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261216b#page=26"
       }
     ]
   }
