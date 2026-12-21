@@ -1,5 +1,5 @@
 {
-  "lastModifiedDate": "2026-12-21T17:05:57.751Z",
+  "lastModifiedDate": "2026-12-21T17:10:32.581Z",
   "timezone": "Europe/Rome",
   "games": {
     "lastModifiedDate": "2026-12-20T21:07:12.000Z",
@@ -297,7 +297,7 @@
     ]
   },
   "eventi": {
-    "lastModifiedDate": "2026-12-21T17:05:57.751Z",
+    "lastModifiedDate": "2026-12-21T17:10:32.581Z",
     "watchlist": [
       "Midnight Pub Live â€” Matera",
       "ChorÃ¬a - Note di Puglia â€” Bari",
@@ -406,456 +406,6 @@
       "watchlistHash": null
     },
     "items": [
-      {
-        "title": "Christmas Street Artist",
-        "subtitle": "martedÃ¬ 15 dicembre â€¢ 17:30",
-        "dateTime": "2026-12-15T17:30",
-        "text": "live â€¢ Bari â€¢ itinerante tra Via Salandra e Viale Orazio Flacco â€¢ Musicisti e giocolieri",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas+Street+Artist&dates=20261215T1730%2F20261215T1730&details=live+%E2%80%A2+Bari+%E2%80%A2+itinerante+tra+Via+Salandra+e+Viale+Orazio+Flacco+%E2%80%A2+Musicisti+e+giocolieri&location=Via+Salandra%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
-      },
-      {
-        "title": "The Sound of Christmas",
-        "subtitle": "martedÃ¬ 15 dicembre â€¢ 20:00",
-        "dateTime": "2026-12-15T20:00",
-        "text": "live â€¢ Monopoli â€¢ Spazio Origine â€¢ Concerto gospel del Wanted Chorus diretto da Vincenzo Schettini",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Sound+of+Christmas&dates=20261215T2000%2F20261215T2000&details=live+%E2%80%A2+Monopoli+%E2%80%A2+Spazio+Origine+%E2%80%A2+Concerto+gospel+del+Wanted+Chorus+diretto+da+Vincenzo+Schettini&location=Spazio+Origine%2C+Monopoli&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
-      },
-      {
-        "title": "Singing Christmas",
-        "subtitle": "martedÃ¬ 15 dicembre â€¢ 20:30",
-        "dateTime": "2026-12-15T20:30",
-        "text": "live â€¢ Bisceglie â€¢ Politeama Italia â€¢ Concerto dei canti di Natale dellâ€™associazione Fagipamafra",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Singing+Christmas&dates=20261215T2030%2F20261215T2030&details=live+%E2%80%A2+Bisceglie+%E2%80%A2+Politeama+Italia+%E2%80%A2+Concerto+dei+canti+di+Natale+dell%E2%80%99associazione+Fagipamafra&location=Politeama+Italia%2C+Bisceglie&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://andiamoinpuglia.it/eventi/singing-christmas-i-canti-di-natale-bisceglie-2026/"
-      },
-      {
-        "title": "Street Band con Assurd Batukada",
-        "subtitle": "mercoledÃ¬ 16 dicembre â€¢ 19:00",
-        "dateTime": "2026-12-16T19:00",
-        "text": "live â€¢ Bari â€¢ itinerante da Viale della Repubblica a Parco De Bellis â€¢ Street band di percussioni con animazione",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Street+Band+con+Assurd+Batukada&dates=20261216T1900%2F20261216T1900&details=live+%E2%80%A2+Bari+%E2%80%A2+itinerante+da+Viale+della+Repubblica+a+Parco+De+Bellis+%E2%80%A2+Street+band+di+percussioni+con+animazione&location=Viale+della+Repubblica%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
-      },
-      {
-        "title": "Gospel Singers",
-        "subtitle": "mercoledÃ¬ 16 dicembre â€¢ 19:30",
-        "dateTime": "2026-12-16T19:30",
-        "text": "live â€¢ Bari â€¢ Chiesa Santa Famiglia, Villaggio dei Lavoratori â€¢ Concerto di musica gospel",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gospel+Singers&dates=20261216T1930%2F20261216T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+Santa+Famiglia%2C+Villaggio+dei+Lavoratori+%E2%80%A2+Concerto+di+musica+gospel&location=Chiesa+Santa+Famiglia%2C+Villaggio+dei+Lavoratori%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
-      },
-      {
-        "title": "Viva la Vida – da Napoli a Buenos Aires",
-        "subtitle": "mercoledì 16 dicembre • 20:00",
-        "dateTime": "2026-12-16T20:00",
-        "text": "live • Bari • Casa del Mutilato, Via Murat 1 • Viaggio musicale dalla canzone napoletana al tango argentino con voce, fisarmonica e violoncello",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Viva%20la%20Vida%20%E2%80%93%20da%20Napoli%20a%20Buenos%20Aires&dates=20261216T200000%2F20261216T200000&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Casa%20del%20Mutilato%2C%20Via%20Murat%201%20%E2%80%A2%20Viaggio%20musicale%20dalla%20canzone%20napoletana%20al%20tango%20argentino%20con%20voce%2C%20fisarmonica%20e%20violoncello&location=Casa%20del%20Mutilato%2C%20Via%20Murat%201%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340726.html"
-      },
-      {
-        "title": "Lord Byron Has Got Talent",
-        "subtitle": "mercoledÃ¬ 16 dicembre â€¢ 20:00",
-        "dateTime": "2026-12-16T20:00",
-        "text": "live â€¢ Bari â€¢ AncheCinema, Corso Italia 112 â€¢ Esibizioni dal vivo di rapper, cantanti e musicisti",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lord+Byron+Has+Got+Talent&dates=20261216T2000%2F20261216T2000&details=live+%E2%80%A2+Bari+%E2%80%A2+AncheCinema%2C+Corso+Italia+112+%E2%80%A2+Esibizioni+dal+vivo+di+rapper%2C+cantanti+e+musicisti&location=AncheCinema%2C+Corso+Italia+112%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.lordbyroncollege.sbs/"
-      },
-      {
-        "title": "The Sound of Christmas",
-        "subtitle": "mercoledÃ¬ 16 dicembre â€¢ 20:00",
-        "dateTime": "2026-12-16T20:00",
-        "text": "live â€¢ Valenzano â€¢ Largo Plebiscito â€¢ Concerto gospel del Wanted Chorus diretto da Vincenzo Schettini",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Sound+of+Christmas&dates=20261216T2000%2F20261216T2000&details=live+%E2%80%A2+Valenzano+%E2%80%A2+Largo+Plebiscito+%E2%80%A2+Concerto+gospel+del+Wanted+Chorus+diretto+da+Vincenzo+Schettini&location=Largo+Plebiscito%2C+Valenzano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
-      },
-      {
-        "title": "American Christmas Gospel",
-        "subtitle": "mercoledÃ¬ 16 dicembre â€¢ 21:00",
-        "dateTime": "2026-12-16T21:00",
-        "text": "live â€¢ Matera â€¢ Auditorium Gervasio â€¢ The Women of God, coro e band, con Orchestra ICO della Magna Grecia",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=American+Christmas+Gospel&dates=20261216T2100%2F20261216T2100&details=live+%E2%80%A2+Matera+%E2%80%A2+Auditorium+Gervasio+%E2%80%A2+The+Women+of+God%2C+coro+e+band%2C+con+Orchestra+ICO+della+Magna+Grecia&location=Auditorium+Gervasio%2C+Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.orchestramagnagrecia.info/event/american-christmas-gospel/"
-      },
-      {
-        "title": "Candle Harmony",
-        "subtitle": "giovedÃ¬ 17 dicembre â€¢ 18:00",
-        "dateTime": "2026-12-17T18:00",
-        "text": "live â€¢ Putignano â€¢ Piazza Teatro â€¢ Quartetto dâ€™archi a lume di candela; replica alle 20:45",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Candle+Harmony&dates=20261217T1800%2F20261217T1800&details=live+%E2%80%A2+Putignano+%E2%80%A2+Piazza+Teatro+%E2%80%A2+Quartetto+d%E2%80%99archi+a+lume+di+candela%3B+replica+alle+20%3A45&location=Piazza+Teatro%2C+Putignano&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.comune.putignano.ba.it/anteprima/novita_3430.html"
-      },
-      {
-        "title": "Gospel Singers",
-        "subtitle": "giovedÃ¬ 17 dicembre â€¢ 19:30",
-        "dateTime": "2026-12-17T19:30",
-        "text": "live â€¢ Bari â€¢ Chiesa Santâ€™Enrico, Villaggio Trieste â€¢ Concerto di musica gospel",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gospel+Singers&dates=20261217T1930%2F20261217T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Chiesa+Sant%E2%80%99Enrico%2C+Villaggio+Trieste+%E2%80%A2+Concerto+di+musica+gospel&location=Chiesa+Sant%E2%80%99Enrico%2C+Villaggio+Trieste%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
-      },
-      {
-        "title": "Sing Noel",
-        "subtitle": "giovedÃ¬ 17 dicembre â€¢ 20:00",
-        "dateTime": "2026-12-17T20:00",
-        "text": "live â€¢ Molfetta â€¢ Parrocchia di San Pio X â€¢ Concerto del Coro polifonico Luigi Capotorti",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sing+Noel&dates=20261217T2000%2F20261217T2000&details=live+%E2%80%A2+Molfetta+%E2%80%A2+Parrocchia+di+San+Pio+X+%E2%80%A2+Concerto+del+Coro+polifonico+Luigi+Capotorti&location=Parrocchia+di+San+Pio+X%2C+Molfetta&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
-      },
-      {
-        "title": "Sounds Cool Choir",
-        "subtitle": "giovedÃ¬ 17 dicembre â€¢ 20:00",
-        "dateTime": "2026-12-17T20:00",
-        "text": "live â€¢ Bari â€¢ CaffÃ¨ dâ€™Arte â€¢ Concerto corale diretto da Fabio Antonio Calabrese",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sounds+Cool+Choir&dates=20261217T2000%2F20261217T2000&details=live+%E2%80%A2+Bari+%E2%80%A2+Caff%C3%A8+d%E2%80%99Arte+%E2%80%A2+Concerto+corale+diretto+da+Fabio+Antonio+Calabrese&location=Caff%C3%A8+d%E2%80%99Arte%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
-      },
-      {
-        "title": "Gospel Pearls",
-        "subtitle": "GiovedÃ¬ 17 dicembre, ore 20:30",
-        "dateTime": "2026-12-17T20:30",
-        "text": "live â€¢ Matera â€¢ Auditorium Gervasio, Piazza del Sedile â€¢ Cinque voci femminili tra spiritual africano e gospel contemporaneo",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gospel+Pearls&dates=20261217T2030%2F20261217T2300&details=live+%E2%80%A2+Matera+%E2%80%A2+Auditorium+Gervasio%2C+Piazza+del+Sedile+%E2%80%A2+Cinque+voci+femminili+tra+spiritual+africano+e+gospel+contemporaneo&location=Auditorium+Gervasio%2C+Piazza+del+Sedile%2C+Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://artebasilicata.it/eventi/mw-8721-gospel-pearls-matera/"
-      },
-      {
-        "title": "American Christmas Gospel",
-        "subtitle": "giovedÃ¬ 17 dicembre â€¢ 21:00",
-        "dateTime": "2026-12-17T21:00",
-        "text": "live â€¢ Bisceglie â€¢ Teatro Garibaldi â€¢ The Women of God, coro e band, con Orchestra ICO della Magna Grecia",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=American+Christmas+Gospel&dates=20261217T2100%2F20261217T2100&details=live+%E2%80%A2+Bisceglie+%E2%80%A2+Teatro+Garibaldi+%E2%80%A2+The+Women+of+God%2C+coro+e+band%2C+con+Orchestra+ICO+della+Magna+Grecia&location=Teatro+Garibaldi%2C+Piazza+Regina+Margherita%2C+Bisceglie&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.orchestramagnagrecia.info/event/american-christmas-gospel-2/"
-      },
-      {
-        "title": "Da Hotel California alle stelle",
-        "subtitle": "GiovedÃ¬ 17 dicembre, ore 21:00",
-        "dateTime": "2026-12-17T21:00",
-        "text": "live â€¢ Bari â€¢ Crossroad Saloon â€¢ Tributo dal vivo agli Eagles con una band di sette elementi",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Da%20Hotel%20California%20alle%20stelle&dates=20261217T210000%2F20261217T210000&details=live%20%C3%A2%E2%82%AC%C2%A2%20Bari%20%C3%A2%E2%82%AC%C2%A2%20Crossroad%20Saloon%20%C3%A2%E2%82%AC%C2%A2%20Tributo%20dal%20vivo%20agli%20Eagles%20con%20una%20band%20di%20sette%20elementi&location=Crossroad%20Saloon%2C%20Via%20Nicola%20Tridente%2015%2F21%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340653.html"
-      },
-      {
-        "title": "Basso di Natale",
-        "subtitle": "venerdÃ¬ 18 dicembre â€¢ 18:00",
-        "dateTime": "2026-12-18T18:00",
-        "text": "live â€¢ Bari â€¢ piazzale antistante la Chiesa San Pasquale â€¢ Trio con flauto, vibrafono e contrabbasso",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Basso+di+Natale&dates=20261218T1800%2F20261218T1800&details=live+%E2%80%A2+Bari+%E2%80%A2+piazzale+antistante+la+Chiesa+San+Pasquale+%E2%80%A2+Trio+con+flauto%2C+vibrafono+e+contrabbasso&location=Chiesa+San+Pasquale%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.nataleabari.it/events/categories/municipio-2/"
-      },
-      {
-        "title": "MyES Christmas Music Show",
-        "subtitle": "venerdÃ¬ 18 dicembre â€¢ 19:00",
-        "dateTime": "2026-12-18T19:00",
-        "text": "live â€¢ Bari â€¢ My English School Bari Poggiofranco, Via Aurelio Carrante 1I â€¢ Live music con Julian Laurence Ward & The American Blues Collective",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MyES+Christmas+Music+Show&dates=20261218T1900%2F20261218T2230&details=live+%E2%80%A2+Bari+%E2%80%A2+My+English+School+Bari+Poggiofranco%2C+Via+Aurelio+Carrante+1I+%E2%80%A2+Live+music+con+Julian+Laurence+Ward+%26+The+American+Blues+Collective&location=My+English+School+Bari+Poggiofranco%2C+Via+Aurelio+Carrante+1I%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://stayhappening.com/e/myes-christmas-music-show-E118SB8J8LQKC"
-      },
-      {
-        "title": "88TRIB3 â€“ Max Pezzali e 883 Tribute",
-        "subtitle": "venerdÃ¬ 18 dicembre â€¢ 19:30",
-        "dateTime": "2026-12-18T19:30",
-        "text": "live â€¢ Bari â€¢ Arte - Sapori, Via Fratelli Rosselli 26 â€¢ Tributo dal vivo a Max Pezzali e agli 883",
-        "logo": "883",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=88TRIB3+%E2%80%93+Max+Pezzali+e+883+Tribute&dates=20261218T1930%2F20261218T1930&details=live+%E2%80%A2+Bari+%E2%80%A2+Arte+-+Sapori%2C+Via+Fratelli+Rosselli+26+%E2%80%A2+Tributo+dal+vivo+a+Max+Pezzali+e+agli+883&location=Arte+-+Sapori%2C+Via+Fratelli+Rosselli+26%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://anyplans.in/bari/max-pezzali-883-tribute-band-da-arte-sapori-pizza-talenti-an/"
-      },
-      {
-        "title": "Ecce venit Dominus",
-        "subtitle": "venerdÃ¬ 18 dicembre â€¢ 20:00",
-        "dateTime": "2026-12-18T20:00",
-        "text": "live â€¢ Gioia del Colle â€¢ Chiesa di Santa Maria Maggiore â€¢ Concerto del coro In Cordis Jubilo diretto da Ilaria Fico",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ecce+venit+Dominus&dates=20261218T2000%2F20261218T2000&details=live+%E2%80%A2+Gioia+del+Colle+%E2%80%A2+Chiesa+di+Santa+Maria+Maggiore+%E2%80%A2+Concerto+del+coro+In+Cordis+Jubilo+diretto+da+Ilaria+Fico&location=Chiesa+di+Santa+Maria+Maggiore%2C+Gioia+del+Colle&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.feniarco.it/it/cosa-facciamo/nativitas-italia-2026/puglia"
-      },
-      {
-        "title": "Open Sound Festival â€“ Day 1",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 20:00",
-        "dateTime": "2026-12-18T20:00",
-        "text": "live â€¢ Matera â€¢ Teatro G. Guerrieri e IAC Centro Arti Integrate â€¢ Yerai CortÃ©s, Faraualla, Raffaele Costantino con Clan Acustico, Marco Malasomma e Peppe Leone",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Open+Sound+Festival+%E2%80%93+Day+1&dates=20261218T2000%2F20261218T2000&details=live+%E2%80%A2+Matera+%E2%80%A2+Teatro+G.+Guerrieri+e+IAC+Centro+Arti+Integrate+%E2%80%A2+Yerai+Cort%C3%A9s%2C+Faraualla%2C+Raffaele+Costantino+con+Clan+Acustico%2C+Marco+Malasomma+e+Peppe+Leone&location=Teatro+G.+Guerrieri+e+IAC+Centro+Arti+Integrate%2C+Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://basilicata.piazzainfesta.it/matera/open-sound-festival-2026-day-1-al-teatro-guerrieri-165421"
-      },
-      {
-        "title": "Cedric Shannon Rives & The Unlimited Praise",
-        "subtitle": "venerdÃ¬ 18 dicembre â€¢ 21:00",
-        "dateTime": "2026-12-18T21:00",
-        "text": "live â€¢ Molfetta â€¢ Cattedrale di Santa Maria Assunta, Corso Dante Alighieri 7 â€¢ Concerto gospel",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cedric+Shannon+Rives+%26+The+Unlimited+Praise&dates=20261218T2100%2F20261218T2100&details=live+%E2%80%A2+Molfetta+%E2%80%A2+Cattedrale+di+Santa+Maria+Assunta%2C+Corso+Dante+Alighieri+7+%E2%80%A2+Concerto+gospel&location=Cattedrale+di+Santa+Maria+Assunta%2C+Corso+Dante+Alighieri+7%2C+Molfetta&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.cittando.com/it/italia/puglia/bari/cose-da-fare-a-molfetta/cedric-shannon-rives-the-unlimited-praise-gospel-singers-molfetta-biglietti"
-      },
-      {
-        "title": "The Wall Return â€“ Pink Zone",
-        "subtitle": "venerdÃ¬ 18 dicembre â€¢ 21:00",
-        "dateTime": "2026-12-18T21:00",
-        "text": "live â€¢ Andria â€¢ Teatrino San Francesco â€¢ Spettacolo TeaRock ispirato a The Wall dei Pink Floyd",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Wall+Return+%E2%80%93+Pink+Zone&dates=20261218T2100%2F20261218T2100&details=live+%E2%80%A2+Andria+%E2%80%A2+Teatrino+San+Francesco+%E2%80%A2+Spettacolo+TeaRock+ispirato+a+The+Wall+dei+Pink+Floyd&location=Teatrino+San+Francesco%2C+Andria&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://stayhappening.com/e/the-wall-return-teatro-musica-pink-zone-E2IT01XDH7D"
-      },
-      {
-        "title": "Wanted Chorus â€“ The Sound of Christmas",
-        "subtitle": "venerdÃ¬ 18 dicembre â€¢ 21:00",
-        "dateTime": "2026-12-18T21:00",
-        "text": "live â€¢ Bari â€¢ Nuovo Teatro Abeliano, Via Padre Massimiliano Kolbe 3 â€¢ Concerto gospel diretto da Vincenzo Schettini",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wanted+Chorus+%E2%80%93+The+Sound+of+Christmas&dates=20261218T2100%2F20261218T2100&details=live+%E2%80%A2+Bari+%E2%80%A2+Nuovo+Teatro+Abeliano%2C+Via+Padre+Massimiliano+Kolbe+3+%E2%80%A2+Concerto+gospel+diretto+da+Vincenzo+Schettini&location=Nuovo+Teatro+Abeliano%2C+Via+Padre+Massimiliano+Kolbe+3%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://visitabari.com/eventi/concerto-gospel-del-wanted-chorus-al-nuovo-teatro-abeliano/"
-      },
-      {
-        "title": "Lig'House",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 21:30",
-        "dateTime": "2026-12-18T21:30",
-        "text": "live â€¢ Bari â€¢ Black Horses Pub â€¢ Tributo dal vivo a Luciano Ligabue",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lig'House&dates=20261218T213000%2F20261218T213000&details=live%20%C3%A2%E2%82%AC%C2%A2%20Bari%20%C3%A2%E2%82%AC%C2%A2%20Black%20Horses%20Pub%20%C3%A2%E2%82%AC%C2%A2%20Tributo%20dal%20vivo%20a%20Luciano%20Ligabue&location=Black%20Horses%20Pub%2C%20Via%20Principe%20Amedeo%20162%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340664.html"
-      },
-      {
-        "title": "Stars 2.0 â€“ Simply Red Tribute",
-        "subtitle": "venerdÃ¬ 18 dicembre â€¢ 21:30",
-        "dateTime": "2026-12-18T21:30",
-        "text": "live â€¢ Bari â€¢ ChorÃ¬a - Note di Puglia â€¢ Tributo dal vivo ai Simply Red",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Stars+2.0+%E2%80%93+Simply+Red+Tribute&dates=20261218T2130%2F20261218T2130&details=live+%E2%80%A2+Bari+%E2%80%A2+Chor%C3%ACa+-+Note+di+Puglia+%E2%80%A2+Tributo+dal+vivo+ai+Simply+Red&location=Chor%C3%ACa+-+Note+di+Puglia%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://anyplans.in/bari/gran-concerto-simply-red-tributo-by-stars-2-0-at-choria-bari/"
-      },
-      {
-        "title": "Filippo Bubbico Quartet",
-        "subtitle": "VenerdÃ¬ 18 dicembre, ore 22:00",
-        "dateTime": "2026-12-18T22:00",
-        "text": "live â€¢ Cassano delle Murge â€¢ Pecora Nera Country Pub â€¢ Filippo Bubbico Quartet in concerto",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Filippo%20Bubbico%20Quartet&dates=20261218T220000%2F20261219T010000&details=live%20%C3%A2%E2%82%AC%C2%A2%20Cassano%20delle%20Murge%20%C3%A2%E2%82%AC%C2%A2%20Pecora%20Nera%20Country%20Pub%20%C3%A2%E2%82%AC%C2%A2%20Filippo%20Bubbico%20Quartet%20in%20concerto&location=Pecora%20Nera%20Country%20Pub%2C%20Via%20Carmelo%20Colamonico%2074%2C%20Cassano%20delle%20Murge&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/336438.html"
-      },
-      {
-        "title": "Rock 80â€™s",
-        "subtitle": "venerdÃ¬ 18 dicembre â€¢ 22:00",
-        "dateTime": "2026-12-18T22:00",
-        "text": "live â€¢ Matera â€¢ Midnight Pub Live, Via dellâ€™Agricoltura â€¢ Musica rock anni Ottanta dal vivo",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rock+80%E2%80%99s&dates=20261218T2200%2F20261218T2200&details=live+%E2%80%A2+Matera+%E2%80%A2+Midnight+Pub+Live%2C+Via+dell%E2%80%99Agricoltura+%E2%80%A2+Musica+rock+anni+Ottanta+dal+vivo&location=Midnight+Pub+Live%2C+Via+dell%E2%80%99Agricoltura%2C+Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.midnightpublive.com/event/rock-80s/"
-      },
-      {
-        "title": "Concerto Frequenze della Terra",
-        "subtitle": "Sabato 19 dicembre, ore 12:00",
-        "dateTime": "2026-12-19T12:00",
-        "text": "live â€¢ Bari â€¢ Giardino Chiara Lubich â€¢ Ensemble di sette musicisti",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Concerto%20Frequenze%20della%20Terra&dates=20261219T1200%2F20261219T1400&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Giardino%20Chiara%20Lubich%20%E2%80%A2%20Ensemble%20di%20sette%20musicisti&location=Giardino%20Chiara%20Lubich%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=13"
-      },
-      {
-        "title": "Gli Amici di Carletto",
-        "subtitle": "Sabato 19 dicembre, ore 19:00",
-        "dateTime": "2026-12-19T19:00",
-        "text": "live â€¢ Bari â€¢ Piazza Garibaldi â€¢ Music live al Villaggio di Natale",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gli%20Amici%20di%20Carletto&dates=20261219T1900%2F20261219T1900&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazza%20Garibaldi%20%E2%80%A2%20Music%20live%20al%20Villaggio%20di%20Natale&location=Piazza%20Garibaldi%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=2"
-      },
-      {
-        "title": "Facciamo la pace â€“ Canzoni contro la guerra",
-        "subtitle": "Sabato 19 dicembre, ore 19:30",
-        "dateTime": "2026-12-19T19:30",
-        "text": "live â€¢ Bari â€¢ Auditorium della Biblioteca Nazionale â€¢ Concerto di Natale con EurOrchestra da Camera di Bari",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Facciamo%20la%20pace%20%E2%80%93%20Canzoni%20contro%20la%20guerra&dates=20261219T1930%2F20261219T1930&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Auditorium%20della%20Biblioteca%20Nazionale%20%E2%80%A2%20Concerto%20di%20Natale%20con%20EurOrchestra%20da%20Camera%20di%20Bari&location=Auditorium%20della%20Biblioteca%20Nazionale%2C%20Via%20Pietro%20Oreste%2045%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bibliotecanazionalebari.cultura.gov.it/images/2026/Concerti_in_Biblioteca/locandina%20-%20agg%2020260529.pdf#page=1"
-      },
-      {
-        "title": "Open Sound Festival â€“ Day 2",
-        "subtitle": "Sabato 19 dicembre, ore 20:00",
-        "dateTime": "2026-12-19T20:00",
-        "text": "live â€¢ Matera â€¢ Teatro G. Guerrieri e IAC Centro Arti Integrate â€¢ Alva Noto, Sara Persico con Youmna Saba e Altea",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Open+Sound+Festival+%E2%80%93+Day+2&dates=20261219T2000%2F20261219T2000&details=live+%E2%80%A2+Matera+%E2%80%A2+Teatro+G.+Guerrieri+e+IAC+Centro+Arti+Integrate+%E2%80%A2+Alva+Noto%2C+Sara+Persico+con+Youmna+Saba+e+Altea&location=Teatro+G.+Guerrieri+e+IAC+Centro+Arti+Integrate%2C+Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://basilicata.piazzainfesta.it/matera/open-sound-festival-2026-day-2-al-teatro-guerrieri-196271"
-      },
-      {
-        "title": "Danno & DJ Craim",
-        "subtitle": "Sabato 19 dicembre, ore 20:30",
-        "dateTime": "2026-12-19T20:30",
-        "text": "live â€¢ Terlizzi â€¢ MAT Laboratorio Urbano â€¢ Tappa del tour invernale di AKA Danno",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Danno%20%26%20DJ%20Craim&dates=20261219T2030%2F20261220T0030&details=live%20%E2%80%A2%20Terlizzi%20%E2%80%A2%20MAT%20Laboratorio%20Urbano%20%E2%80%A2%20Tappa%20del%20tour%20invernale%20di%20AKA%20Danno&location=MAT%20Laboratorio%20Urbano%2C%20Via%20Macello%201%2C%20Terlizzi&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://songkick.com/concerts/43432386-danno-at-mat-laboratorio-urbano-terlizzi"
-      },
-      {
-        "title": "Banco del Mutuo Soccorso",
-        "subtitle": "Sabato 19 dicembre, ore 21:00",
-        "dateTime": "2026-12-19T21:00",
-        "text": "live â€¢ Matera â€¢ Auditorium Gervasio, Piazza del Sedile â€¢ Concerto di rock progressivo dedicato al progetto Storie Invisibili",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Banco+del+Mutuo+Soccorso&dates=20261219T2100%2F20261219T2300&details=live+%E2%80%A2+Matera+%E2%80%A2+Auditorium+Gervasio%2C+Piazza+del+Sedile+%E2%80%A2+Concerto+di+rock+progressivo+dedicato+al+progetto+Storie+Invisibili&location=Auditorium+Gervasio%2C+Piazza+del+Sedile%2C+Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://events.materawelcome.it/events/view/musica/8664/gezziamoci"
-      },
-      {
-        "title": "Cantico di Natale vol. 2",
-        "subtitle": "Sabato 19 dicembre, ore 21:00",
-        "dateTime": "2026-12-19T21:00",
-        "text": "live â€¢ Mola di Bari â€¢ Palazzo Pesce, Sala Etrusca â€¢ Melodie tradizionali dal mondo con voce e pianoforte",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cantico%20di%20Natale%20vol.%202&dates=20261219T2100%2F20261219T2100&details=live%20%E2%80%A2%20Mola%20di%20Bari%20%E2%80%A2%20Palazzo%20Pesce%2C%20Sala%20Etrusca%20%E2%80%A2%20Melodie%20tradizionali%20dal%20mondo%20con%20voce%20e%20pianoforte&location=Palazzo%20Pesce%2C%20Via%20Van%20Westerhout%2024%2C%20Mola%20di%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://palazzopescelocationeventi.com/2026/10/08/19-dicembre-2026-cantico-di-natale-vol-2-melodie-tradizionali-dal-mondo/"
-      },
-      {
-        "title": "I Senza Piombo",
-        "subtitle": "Sabato 19 dicembre, ore 21:00",
-        "dateTime": "2026-12-19T21:00",
-        "text": "live â€¢ Bari â€¢ Black Horses Pub â€¢ Concerto pop rock dal vivo",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I%20Senza%20Piombo&dates=20261219T210000%2F20261219T210000&details=live%20%C3%A2%E2%82%AC%C2%A2%20Bari%20%C3%A2%E2%82%AC%C2%A2%20Black%20Horses%20Pub%20%C3%A2%E2%82%AC%C2%A2%20Concerto%20pop%20rock%20dal%20vivo&location=Black%20Horses%20Pub%2C%20Via%20Principe%20Amedeo%20162%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/2026-12-19/"
-      },
-      {
-        "title": "Swing 31 + L Independent",
-        "subtitle": "Sabato 19 dicembre, ore 21:00",
-        "dateTime": "2026-12-19T21:00",
-        "text": "live â€¢ Bari â€¢ Largo Adua â€¢ Esibizione musicale",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Swing%2031%20%2B%20L%20Independent&dates=20261219T2100%2F20261219T2200&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Largo%20Adua%20%E2%80%A2%20Esibizione%20musicale&location=Largo%20Adua%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=7"
-      },
-      {
-        "title": "Time Machine â€“ Agents of Time e Christian LÃ¶ffler",
-        "subtitle": "Sabato 19 dicembre, ore 21:00",
-        "dateTime": "2026-12-19T21:00",
-        "text": "live â€¢ Bari â€¢ Arena della Fiera del Levante, Lungomare Starita 4 â€¢ Show audiovisivo di musica elettronica con performance live di Christian LÃ¶ffler",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Time+Machine+%E2%80%93+Agents+of+Time+e+Christian+L%C3%B6ffler&dates=20261219T2100%2F20261220T0500&details=live+%E2%80%A2+Bari+%E2%80%A2+Arena+della+Fiera+del+Levante%2C+Lungomare+Starita+4+%E2%80%A2+Show+audiovisivo+di+musica+elettronica+con+performance+live+di+Christian+L%C3%B6ffler&location=Arena+della+Fiera+del+Levante%2C+Lungomare+Starita+4%2C+Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://nightoutz.it/eventi/agents-of-time-presentano-time-machine/"
-      },
-      {
-        "title": "Depeche Mode Experience",
-        "subtitle": "Sabato 19 dicembre, ore 21:30",
-        "dateTime": "2026-12-19T21:30",
-        "text": "live â€¢ Torre a Mare â€¢ MoMon, Via Duca degli Abruzzi â€¢ Tribute show dal vivo dedicato ai Depeche Mode",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Depeche+Mode+Experience&dates=20261219T2130%2F20261219T2130&details=live+%E2%80%A2+Torre+a+Mare+%E2%80%A2+MoMon%2C+Via+Duca+degli+Abruzzi+%E2%80%A2+Tribute+show+dal+vivo+dedicato+ai+Depeche+Mode&location=MoMon%2C+Via+Duca+degli+Abruzzi%2C+Torre+a+Mare&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/322400.html"
-      },
-      {
-        "title": "Gemelli Diversi",
-        "subtitle": "sabato 19 dicembre â€¢ 21:30",
-        "dateTime": "2026-12-19T21:30",
-        "text": "live â€¢ Bisceglie â€¢ Divine Club - Invernale, Viale Ponte Lama 9 â€¢ Live pop-rap con i Gemelli Diversi",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gemelli+Diversi&dates=20261219T2130%2F20261219T2130&details=live+%E2%80%A2+Bisceglie+%E2%80%A2+Divine+Club+-+Invernale%2C+Viale+Ponte+Lama+9+%E2%80%A2+Live+pop-rap+con+i+Gemelli+Diversi&location=Divine+Club+-+Invernale%2C+Viale+Ponte+Lama+9%2C+Bisceglie&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.ticketsms.it/it/event/Gemelli-Diversi--A-Clark--Vinny-Bisceglie-Divine-Club-Invernale-19-12-2026"
-      },
-      {
-        "title": "International Rock Cover Band",
-        "subtitle": "Sabato 19 dicembre, ore 22:00",
-        "dateTime": "2026-12-19T22:00",
-        "text": "live â€¢ Matera â€¢ Midnight Pub Live, Via dellâ€™Agricoltura â€¢ Cover internazionali di musica rock dal vivo",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=International+Rock+Cover+Band&dates=20261219T2200%2F20261219T2200&details=live+%E2%80%A2+Matera+%E2%80%A2+Midnight+Pub+Live%2C+Via+dell%E2%80%99Agricoltura+%E2%80%A2+Cover+internazionali+di+musica+rock+dal+vivo&location=Midnight+Pub+Live%2C+Via+dell'Agricoltura%2C+Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.midnightpublive.com/event/international-rock-cover-band-2/"
-      },
-      {
-        "title": "Sotto alle casere vostre",
-        "subtitle": "Domenica 20 dicembre, ore 10:00",
-        "dateTime": "2026-12-20T10:00",
-        "text": "live â€¢ Bari â€¢ DOK Piazza Madonnella â€¢ Esibizione della band Sotto alle casere vostre",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sotto%20alle%20casere%20vostre&dates=20261220T1000%2F20261220T1300&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20DOK%20Piazza%20Madonnella%20%E2%80%A2%20Esibizione%20della%20band%20Sotto%20alle%20casere%20vostre&location=DOK%20Piazza%20Madonnella%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=11"
-      },
-      {
-        "title": "Concerto musicale natalizio",
-        "subtitle": "Domenica 20 dicembre, ore 11:30",
-        "dateTime": "2026-12-20T11:30",
-        "text": "live â€¢ Bari â€¢ Auditorium I.C. Grimaldi Lombardi, quartiere San Paolo â€¢ Concerto musicale natalizio",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Concerto%20musicale%20natalizio&dates=20261220T1130%2F20261220T1130&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Auditorium%20I.C.%20Grimaldi%20Lombardi%2C%20quartiere%20San%20Paolo%20%E2%80%A2%20Concerto%20musicale%20natalizio&location=Auditorium%20I.C.%20Grimaldi%20Lombardi%2C%20quartiere%20San%20Paolo%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=15"
-      },
-      {
-        "title": "Sotto alle casere vostre",
-        "subtitle": "Domenica 20 dicembre, ore 17:00",
-        "dateTime": "2026-12-20T17:00",
-        "text": "live â€¢ Bari â€¢ Piazzale Aquilino, Japigia â€¢ Esibizione della band Sotto alle casere vostre",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sotto%20alle%20casere%20vostre&dates=20261220T1700%2F20261220T2000&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Piazzale%20Aquilino%2C%20Japigia%20%E2%80%A2%20Esibizione%20della%20band%20Sotto%20alle%20casere%20vostre&location=Piazzale%20Aquilino%2C%20Japigia%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=11"
-      },
-      {
-        "title": "Deborah Moncrief & Millennium Gospel Singers",
-        "subtitle": "Domenica 20 dicembre â€¢ ore 18:30",
-        "dateTime": "2026-12-20T18:30",
-        "text": "live â€¢ Altamura â€¢ Teatro Mercadante, via dei Mille 159 â€¢ Concerto gospel dal vivo",
-        "linkDettagliEvento": "https://www.happyticket.com/it/bari/acquista-biglietti/1-314999-deborah-moncrief-millennium-gospel-singers.htm",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Deborah+Moncrief+%26+Millennium+Gospel+Singers&dates=20261220T1830%2F20261220T1830&details=live+%E2%80%A2+Altamura+%E2%80%A2+Teatro+Mercadante%2C+via+dei+Mille+159+%E2%80%A2+Concerto+gospel+dal+vivo&location=Teatro+Mercadante%2C+via+dei+Mille+159%2C+Altamura&ctz=Europe%2FRome"
-      },
-      {
-        "title": "La stella che aveva perso la luce",
-        "subtitle": "Domenica 20 dicembre â€¢ ore 18:30",
-        "dateTime": "2026-12-20T18:30",
-        "text": "live â€¢ Polignano a Mare â€¢ Sala consiliare del Comune â€¢ Concerto natalizio di Oltremusica",
-        "linkDettagliEvento": "https://parkbeat.app/e/6c1fed16-8389-469b-ae70-3ebaa2241ca9-natale-2026-concerto-la-stella-che-aveva-perso-la-luce-di-oltremusica-polignano",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=La+stella+che+aveva+perso+la+luce&dates=20261220T1830%2F20261220T1830&details=live+%E2%80%A2+Polignano+a+Mare+%E2%80%A2+Sala+consiliare+del+Comune+%E2%80%A2+Concerto+natalizio+di+Oltremusica&location=Sala+consiliare+del+Comune%2C+Polignano+a+Mare&ctz=Europe%2FRome"
-      },
-      {
-        "title": "Alma Latina â€“ Musiche e racconti",
-        "subtitle": "Domenica 20 dicembre â€¢ ore 19:00",
-        "dateTime": "2026-12-20T19:00",
-        "text": "live â€¢ Bari â€¢ Apulian Tales, Vico Federico II di Svevia 43 â€¢ Racconti sul Sud America con intermezzi musicali dal vivo alla chitarra",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/339611.html",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Alma+Latina+%E2%80%93+Musiche+e+racconti&dates=20261220T1900%2F20261220T2030&details=live+%E2%80%A2+Bari+%E2%80%A2+Apulian+Tales%2C+Vico+Federico+II+di+Svevia+43+%E2%80%A2+Racconti+sul+Sud+America+con+intermezzi+musicali+dal+vivo+alla+chitarra&location=Apulian+Tales%2C+Vico+Federico+II+di+Svevia+43%2C+Bari&ctz=Europe%2FRome"
-      },
-      {
-        "title": "A Touch of Christmas",
-        "subtitle": "Domenica 20 dicembre â€¢ ore 19:30",
-        "dateTime": "2026-12-20T19:30",
-        "text": "live â€¢ Trani â€¢ Teatro dellâ€™Istituto Figlie del Divino Zelo, Via Pietro Palagano 150 â€¢ Concerto natalizio dellâ€™Orchestra Arcadia",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/338989.html",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=A+Touch+of+Christmas&dates=20261220T1930%2F20261220T1930&details=live+%E2%80%A2+Trani+%E2%80%A2+Teatro+dell%E2%80%99Istituto+Figlie+del+Divino+Zelo%2C+Via+Pietro+Palagano+150+%E2%80%A2+Concerto+natalizio+dell%E2%80%99Orchestra+Arcadia&location=Teatro+dell%E2%80%99Istituto+Figlie+del+Divino+Zelo%2C+Via+Pietro+Palagano+150%2C+Trani&ctz=Europe%2FRome"
-      },
-      {
-        "title": "Open Sound Festival â€“ Day 3",
-        "subtitle": "Domenica 20 dicembre â€¢ ore 20:00",
-        "dateTime": "2026-12-20T20:00",
-        "text": "live â€¢ Matera â€¢ Teatro G. Guerrieri, Piazza Vittorio Veneto 23 â€¢ Nuhara e Dimartino live con i Fratelli Trabace",
-        "linkDettagliEvento": "https://basilicata.piazzainfesta.it/matera/open-sound-festival-2026-day-3-nuhara-e-dimartino-al-teatro-guerrieri-165554",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Open+Sound+Festival+%E2%80%93+Day+3&dates=20261220T2000%2F20261220T2000&details=live+%E2%80%A2+Matera+%E2%80%A2+Teatro+G.+Guerrieri%2C+Piazza+Vittorio+Veneto+23+%E2%80%A2+Nuhara+e+Dimartino+live+con+i+Fratelli+Trabace&location=Teatro+G.+Guerrieri%2C+Piazza+Vittorio+Veneto+23%2C+Matera&ctz=Europe%2FRome"
-      },
-      {
-        "title": "Cantautori a Natale",
-        "subtitle": "Domenica 20 dicembre, ore 20:30",
-        "dateTime": "2026-12-20T20:30",
-        "text": "live â€¢ Bari â€¢ Chiesa San Ciro â€¢ Concerto acustico di cantautori",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cantautori%20a%20Natale&dates=20261220T2030%2F20261220T2130&details=live%20%E2%80%A2%20Bari%20%E2%80%A2%20Chiesa%20San%20Ciro%20%E2%80%A2%20Concerto%20acustico%20di%20cantautori&location=Chiesa%20San%20Ciro%2C%20Bari&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=13"
-      },
       {
         "title": "Illuminandia â€“ Le Avventure di Pinocchio",
         "subtitle": "LunedÃ¬ 21 dicembre",
@@ -1019,13 +569,22 @@
         "linkDettagliEvento": "https://apulica.it/eventi/mercatino-di-natale-giovinazzo-2026/"
       },
       {
-        "title": "Orizzonti Sonori â€“ Fili di Suono",
-        "subtitle": "LunedÃ¬ 21 dicembre â€¢ ore 19:00",
-        "dateTime": "2026-12-21T19:00",
-        "text": "live â€¢ Conversano â€¢ Casa delle Arti â€¢ Musica strumentale dal vivo con Concorde Duo e Sinkopatik Quartet",
-        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/339755.html",
+        "title": "Orizzonti Sonori – Fili di Suono",
+        "subtitle": "lunedì 21 dicembre • 19:30",
+        "dateTime": "2026-12-21T19:30",
+        "text": "live • Conversano • Casa delle Arti • Concerto con Concorde Duo e Sinkopatik Quartet",
         "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Orizzonti+Sonori+%E2%80%93+Fili+di+Suono&dates=20261221T1900%2F20261221T1900&details=live+%E2%80%A2+Conversano+%E2%80%A2+Casa+delle+Arti+%E2%80%A2+Musica+strumentale+dal+vivo+con+Concorde+Duo+e+Sinkopatik+Quartet&location=Casa+delle+Arti%2C+Conversano&ctz=Europe%2FRome"
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Orizzonti+Sonori+%E2%80%93+Fili+di+Suono&dates=20261221T1930%2F20261221T1930&details=live+%E2%80%A2+Conversano+%E2%80%A2+Casa+delle+Arti+%E2%80%A2+Concerto+con+Concorde+Duo+e+Sinkopatik+Quartet&location=Casa+delle+Arti%2C+Conversano&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340757.html"
+      },
+      {
+        "title": "Suoni di festa antica",
+        "subtitle": "lunedì 21 dicembre • 20:00",
+        "dateTime": "2026-12-21T20:00",
+        "text": "live • Mola di Bari • Chiesa di Santa Maria del Passo (Sant’Antonio) • Organo e cornamusa con Maurizio Maffezzoli e Gionni Scriboni",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Suoni+di+festa+antica&dates=20261221T2000%2F20261221T2000&details=live+%E2%80%A2+Mola+di+Bari+%E2%80%A2+Chiesa+di+Santa+Maria+del+Passo+%28Sant%E2%80%99Antonio%29+%E2%80%A2+Organo+e+cornamusa+con+Maurizio+Maffezzoli+e+Gionni+Scriboni&location=Chiesa+di+Santa+Maria+del+Passo+%28Sant%E2%80%99Antonio%29%2C+Mola+di+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.giornaledipuglia.com/2026/12/mola-di-bari-concerto-di-natale-con.html"
       },
       {
         "title": "Recital per violino e pianoforte",
@@ -1044,6 +603,14 @@
         "linkDettagliEvento": "https://www.comune.fasano.br.it/index.php?id_read=181274&inizio=1797807600&pagsistema=letturaEvento",
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Vincent+Tharpe+%26+Kenosis&dates=20261221T2030%2F20261221T2230&details=live+%E2%80%A2+Fasano+%E2%80%A2+Cinema+Teatro+J.F.+Kennedy%2C+Via+Pepe+23+%E2%80%A2+Concerto+gospel+dal+vivo+da+Memphis&location=Cinema+Teatro+J.F.+Kennedy%2C+Via+Pepe+23%2C+Fasano&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Sync Christmas Party",
+        "subtitle": "lunedì 21 dicembre • 21:00",
+        "dateTime": "2026-12-21T21:00",
+        "text": "live • Matera • MidNight Pub Live • Serata con musica dal vivo annunciata dal locale",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sync+Christmas+Party&dates=20261221T2100%2F20261221T2100&details=live+%E2%80%A2+Matera+%E2%80%A2+MidNight+Pub+Live+%E2%80%A2+Serata+con+musica+dal+vivo+annunciata+dal+locale&location=MidNight+Pub+Live%2C+Matera&ctz=Europe%2FRome"
       },
       {
         "title": "Illuminandia â€“ Le Avventure di Pinocchio",
@@ -1080,6 +647,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+in+Piazza+Porta+la+Barra&dates=20261222%2F20261223&details=evento+tradizionale+%E2%80%A2+Andria+%E2%80%A2+Piazza+Porta+la+Barra+%E2%80%A2+Presepe+a+cura+della+Rettoria+del+Purgatorio+e+dell%E2%80%99Arciconfraternita+dell%E2%80%99Immacolata&location=Piazza+Porta+la+Barra%2C+Andria&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
+      },
+      {
+        "title": "Concerto finale della masterclass",
+        "subtitle": "martedì 22 dicembre",
+        "dateTime": "2026-12-22T00:00",
+        "text": "live • Matera • Le Monacelle, Sala Siggillino • Concerto degli allievi di violino, pianoforte e musica da camera",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Concerto+finale+della+masterclass&dates=20261222%2F20261223&details=live+%E2%80%A2+Matera+%E2%80%A2+Le+Monacelle%2C+Sala+Siggillino+%E2%80%A2+Concerto+degli+allievi+di+violino%2C+pianoforte+e+musica+da+camera&location=Le+Monacelle%2C+Sala+Siggillino%2C+Matera&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.sassilive.it/events/concerto-finale-degli-allievi-della-masterclass-con-cecilia-ziano-e-alessandro-deljavan-le-monacelle-vivaverdi-multikulti-matera/"
       },
       {
         "title": "Botteghe delle Mani",
@@ -1190,15 +766,6 @@
         "linkDettagliEvento": "https://www.canosapresepi.it/segui-la-stella-nativita-dautore-a-molfetta/"
       },
       {
-        "title": "Concerto finale della masterclass",
-        "subtitle": "MartedÃ¬ 22 dicembre, ore 20:30",
-        "dateTime": "2026-12-22T20:30",
-        "text": "live â€¢ Matera â€¢ Le Monacelle, Sala Siggillino â€¢ Concerto finale degli studenti della masterclass di violino, pianoforte e musica da camera",
-        "logo": "LIVE",
-        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Concerto%20finale%20della%20masterclass&dates=20261222T203000%2F20261222T235900&details=live%20%E2%80%A2%20Matera%20%E2%80%A2%20Le%20Monacelle%2C%20Sala%20Siggillino%20%E2%80%A2%20Concerto%20finale%20degli%20studenti%20della%20masterclass%20di%20violino%2C%20pianoforte%20e%20musica%20da%20camera&location=Le%20Monacelle%2C%20Sala%20Siggillino%2C%20Via%20Riscatto%209%2C%20Matera&ctz=Europe%2FRome",
-        "linkDettagliEvento": "https://www.arteriamatera.it/vivaverdi-2026/"
-      },
-      {
         "title": "Dettagliâ€¦Senza fine",
         "subtitle": "MartedÃ¬ 22 dicembre, ore 21:00",
         "dateTime": "2026-12-22T21:00",
@@ -1224,6 +791,15 @@
         "linkDettagliEvento": "https://www.comune.monopoli.ba.it/Vivere-il-Comune/Eventi/La-47-stagione-concertistica-degli-Amici-della-Musica",
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Women+of+God+%E2%80%93+Natale+in+Gospel&dates=20261222T2100%2F20261222T2100&details=live+%E2%80%A2+Monopoli+%E2%80%A2+Teatro+Radar%2C+Via+Magenta+71+%E2%80%A2+Concerto+gospel+con+dieci+cantanti+e+band&location=Teatro+Radar%2C+Via+Magenta+71%2C+Monopoli&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Crudo Sound Vol. 11",
+        "subtitle": "martedì 22 dicembre • 21:30",
+        "dateTime": "2026-12-22T21:30",
+        "text": "live • Andria • Officina San Domenico • Reality Grey, The Oneiric Tide e Susta’s in concerto",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Crudo+Sound+Vol.+11&dates=20261222T2130%2F20261222T2130&details=live+%E2%80%A2+Andria+%E2%80%A2+Officina+San+Domenico+%E2%80%A2+Reality+Grey%2C+The+Oneiric+Tide+e+Susta%E2%80%99s+in+concerto&location=Officina+San+Domenico%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://puglia.piazzainfesta.it/andria/crudo-sound-vol-11-211294"
       },
       {
         "title": "Gimme Catchy",
@@ -1424,6 +1000,15 @@
         "linkDettagliEvento": "https://www.canosapresepi.it/segui-la-stella-nativita-dautore-a-molfetta/"
       },
       {
+        "title": "Compagnie dei Fornai",
+        "subtitle": "mercoledì 23 dicembre • 20:00",
+        "dateTime": "2026-12-23T20:00",
+        "text": "live • Toritto • Piazza Vittorio Emanuele II • Canti e musiche popolari per la Notte dei Fornai",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Compagnie+dei+Fornai&dates=20261223T2000%2F20261223T2000&details=live+%E2%80%A2+Toritto+%E2%80%A2+Piazza+Vittorio+Emanuele+II+%E2%80%A2+Canti+e+musiche+popolari+per+la+Notte+dei+Fornai&location=Piazza+Vittorio+Emanuele+II%2C+Toritto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340562.html"
+      },
+      {
         "title": "Karima â€“ Ultimo Tango a Buenos Aires",
         "subtitle": "MercoledÃ¬ 23 dicembre â€¢ ore 20:30",
         "dateTime": "2026-12-23T20:30",
@@ -1442,6 +1027,15 @@
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wanted+Chorus&dates=20261223T2030%2F20261223T2359&details=live+%E2%80%A2+Matera+%E2%80%A2+Auditorium+Raffaele+Gervasio+%E2%80%A2+Concerto+gospel+diretto+da+Vincenzo+Schettini&location=Auditorium+Raffaele+Gervasio%2C+Matera&ctz=Europe%2FRome"
       },
       {
+        "title": "Umarell e Hunter Fatima",
+        "subtitle": "mercoledì 23 dicembre • 20:30",
+        "dateTime": "2026-12-23T20:30",
+        "text": "live • Andria • Officina San Domenico • Concerto electro-pop con voce, batteria e violoncello e apertura di Hunter Fatima",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Umarell+e+Hunter+Fatima&dates=20261223T2030%2F20261223T2030&details=live+%E2%80%A2+Andria+%E2%80%A2+Officina+San+Domenico+%E2%80%A2+Concerto+electro-pop+con+voce%2C+batteria+e+violoncello+e+apertura+di+Hunter+Fatima&location=Officina+San+Domenico%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/341404.html"
+      },
+      {
         "title": "Christmas at Church",
         "subtitle": "MercoledÃ¬ 23 dicembre â€¢ ore 21:00",
         "dateTime": "2026-12-23T21:00",
@@ -1449,6 +1043,15 @@
         "linkDettagliEvento": "https://visitabari.com/eventi/christmas-at-church-concerto-di-natale-al-teatro-comunale-di-putignano/",
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas+at+Church&dates=20261223T2100%2F20261223T2300&details=live+%E2%80%A2+Putignano+%E2%80%A2+Teatro+comunale+G.+Laterza%2C+Corso+Garibaldi+%E2%80%A2+Concerto+natalizio+per+pianoforte+e+violino+con+Daniele+Chiappini+e+Alessia+Piccinni&location=Teatro+comunale+G.+Laterza%2C+Corso+Garibaldi%2C+Putignano&ctz=Europe%2FRome"
+      },
+      {
+        "title": "The Wonders",
+        "subtitle": "mercoledì 23 dicembre • 21:00",
+        "dateTime": "2026-12-23T21:00",
+        "text": "live • Bari • Joy’s Pub • Tributo ai Beatles",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Wonders&dates=20261223T2100%2F20261223T2100&details=live+%E2%80%A2+Bari+%E2%80%A2+Joy%E2%80%99s+Pub+%E2%80%A2+Tributo+ai+Beatles&location=Joy%E2%80%99s+Pub%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340386.html"
       },
       {
         "title": "Illuminandia â€“ Le Avventure di Pinocchio",
@@ -1485,6 +1088,15 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tradizione%20del%20capitone&dates=20261224T040000%2F20261224T040000&details=evento%20tradizionale%20%E2%80%A2%20Ruvo%20di%20Puglia%20%E2%80%A2%20Piazzetta%20delle%20Monache%20e%20Piazza%20Dante%20%E2%80%A2%20Tradizione%20ruvese%20del%20capitone%20con%20le%20pescherie%20cittadine%20e%20colazione%20offerta%3B%20dalle%2004%3A00&location=Piazzetta%20delle%20Monache%20e%20Piazza%20Dante%2C%20Ruvo%20di%20Puglia&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.ruvoviva.it/notizie/torna-la-nottata-dell-antivigilia-a-ruvo-musica-sapori-e-tradizioni-fino-all-alba/"
+      },
+      {
+        "title": "Compagnie dei Fornai",
+        "subtitle": "giovedì 24 dicembre • 05:30",
+        "dateTime": "2026-12-24T05:30",
+        "text": "live • Toritto • Chiesa Matrice • Concerto di canti e musiche popolari al termine della Notte dei Fornai",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Compagnie+dei+Fornai&dates=20261224T0530%2F20261224T0530&details=live+%E2%80%A2+Toritto+%E2%80%A2+Chiesa+Matrice+%E2%80%A2+Concerto+di+canti+e+musiche+popolari+al+termine+della+Notte+dei+Fornai&location=Chiesa+Matrice%2C+Toritto&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/340562.html"
       },
       {
         "title": "Botteghe delle Mani",
@@ -1901,6 +1513,15 @@
         "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261218d#page=21"
       },
       {
+        "title": "Concerto di Natale di ProgettÒrchestra",
+        "subtitle": "sabato 26 dicembre • 11:30",
+        "dateTime": "2026-12-26T11:30",
+        "text": "live • Andria • Chapiteau, Piazza Vittorio Emanuele II • Repertorio natalizio con Luciana Negroponte e Patty Lomuscio",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Concerto+di+Natale+di+Progett%C3%92rchestra&dates=20261226T1130%2F20261226T1130&details=live+%E2%80%A2+Andria+%E2%80%A2+Chapiteau%2C+Piazza+Vittorio+Emanuele+II+%E2%80%A2+Repertorio+natalizio+con+Luciana+Negroponte+e+Patty+Lomuscio&location=Chapiteau%2C+Piazza+Vittorio+Emanuele+II%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261216b#page=24"
+      },
+      {
         "title": "Presepe di Luce",
         "subtitle": "sabato 26 dicembre • 16:00",
         "dateTime": "2026-12-26T16:00",
@@ -2054,6 +1675,33 @@
         "linkDettagliEvento": "https://www.modugnoviva.it/notizie/modugno-torna-il-presepe-vivente-quattro-appuntamenti-tra-i-vicoli-del-centro-storico/"
       },
       {
+        "title": "Walter Celi Duo",
+        "subtitle": "sabato 26 dicembre • 19:00",
+        "dateTime": "2026-12-26T19:00",
+        "text": "live • Bari • Villaggio di Natale, Piazza Giuseppe Garibaldi • Concerto al Villaggio di Natale",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Walter+Celi+Duo&dates=20261226T1900%2F20261226T2000&details=live+%E2%80%A2+Bari+%E2%80%A2+Villaggio+di+Natale%2C+Piazza+Giuseppe+Garibaldi+%E2%80%A2+Concerto+al+Villaggio+di+Natale&location=Villaggio+di+Natale%2C+Piazza+Giuseppe+Garibaldi%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.nataleabari.it/eventi/walter-celi-duo-music-live/"
+      },
+      {
+        "title": "CandleNight – concerto 1",
+        "subtitle": "sabato 26 dicembre • 19:15",
+        "dateTime": "2026-12-26T19:15",
+        "text": "live • Corato • Chiesa di San Benedetto • Fabio Di Gennaro al pianoforte e Petr Kasianov al violino",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CandleNight+%E2%80%93+concerto+1&dates=20261226T1915%2F20261226T1915&details=live+%E2%80%A2+Corato+%E2%80%A2+Chiesa+di+San+Benedetto+%E2%80%A2+Fabio+Di+Gennaro+al+pianoforte+e+Petr+Kasianov+al+violino&location=Chiesa+di+San+Benedetto%2C+Corato&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.coratoviva.it/notizie/candlenight-la-magia-della-musica-a-lume-di-candela-nella-chiesa-di-san-benedetto/"
+      },
+      {
+        "title": "CandleNight – concerto 2",
+        "subtitle": "sabato 26 dicembre • 20:30",
+        "dateTime": "2026-12-26T20:30",
+        "text": "live • Corato • Chiesa di San Benedetto • Fabio Di Gennaro al pianoforte e Petr Kasianov al violino",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CandleNight+%E2%80%93+concerto+2&dates=20261226T2030%2F20261226T2030&details=live+%E2%80%A2+Corato+%E2%80%A2+Chiesa+di+San+Benedetto+%E2%80%A2+Fabio+Di+Gennaro+al+pianoforte+e+Petr+Kasianov+al+violino&location=Chiesa+di+San+Benedetto%2C+Corato&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.coratoviva.it/notizie/candlenight-la-magia-della-musica-a-lume-di-candela-nella-chiesa-di-san-benedetto/"
+      },
+      {
         "title": "Capocanale – Skiantos + Djones",
         "subtitle": "Sabato 26 dicembre, ore 21:00",
         "dateTime": "2026-12-26T21:00",
@@ -2061,6 +1709,32 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Capocanale+%E2%80%93+Skiantos+%2B+Djones&dates=20261226T2100%2F20261226T2300&details=live+%E2%80%A2+Conversano+%E2%80%A2+Casa+delle+Arti+%E2%80%A2+Skiantos+dal+vivo+con+Djones+in+apertura+e+chiusura&location=Casa+delle+Arti%2C+Vico+I+Donato+Jaia+14%2C+Conversano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.evients.com/events/capocanale-skiantos-djones/3d365065eea24563a9d186cd986e6a5a"
+      },
+      {
+        "title": "Aldolà Chivalà",
+        "subtitle": "sabato 26 dicembre • 21:00",
+        "dateTime": "2026-12-26T21:00",
+        "text": "live • Andria • Officina San Domenico • Concerto di elettro-slam poetry al Sando Natale",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aldol%C3%A0+Chival%C3%A0&dates=20261226T2100%2F20261226T2100&details=live+%E2%80%A2+Andria+%E2%80%A2+Officina+San+Domenico+%E2%80%A2+Concerto+di+elettro-slam+poetry+al+Sando+Natale&location=Officina+San+Domenico%2C+Andria&ctz=Europe%2FRome"
+      },
+      {
+        "title": "Parbleu, Clap! Clap! e Red Red Flamingo",
+        "subtitle": "sabato 26 dicembre • 21:00",
+        "dateTime": "2026-12-26T21:00",
+        "text": "live • Monopoli • Grande Teatrino di Mangiafuoco, Piazza Vittorio Emanuele II • Serata musicale del programma Illuminandia",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Parbleu%2C+Clap%21+Clap%21+e+Red+Red+Flamingo&dates=20261226T2100%2F20261226T2100&details=live+%E2%80%A2+Monopoli+%E2%80%A2+Grande+Teatrino+di+Mangiafuoco%2C+Piazza+Vittorio+Emanuele+II+%E2%80%A2+Serata+musicale+del+programma+Illuminandia&location=Grande+Teatrino+di+Mangiafuoco%2C+Piazza+Vittorio+Emanuele+II%2C+Monopoli&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://monopolix.it/illuminandia-2026-monopoli-pinocchio-luminarie-eventi"
+      },
+      {
+        "title": "CandleNight – concerto 3",
+        "subtitle": "sabato 26 dicembre • 21:45",
+        "dateTime": "2026-12-26T21:45",
+        "text": "live • Corato • Chiesa di San Benedetto • Fabio Di Gennaro al pianoforte e Petr Kasianov al violino",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CandleNight+%E2%80%93+concerto+3&dates=20261226T2145%2F20261226T2145&details=live+%E2%80%A2+Corato+%E2%80%A2+Chiesa+di+San+Benedetto+%E2%80%A2+Fabio+Di+Gennaro+al+pianoforte+e+Petr+Kasianov+al+violino&location=Chiesa+di+San+Benedetto%2C+Corato&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.coratoviva.it/notizie/candlenight-la-magia-della-musica-a-lume-di-candela-nella-chiesa-di-san-benedetto/"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
@@ -2351,6 +2025,33 @@
         "linkDettagliEvento": "https://www.modugnoviva.it/notizie/modugno-torna-il-presepe-vivente-quattro-appuntamenti-tra-i-vicoli-del-centro-storico/"
       },
       {
+        "title": "Orchestra di Chitarre De Falla",
+        "subtitle": "domenica 27 dicembre • 19:00",
+        "dateTime": "2026-12-27T19:00",
+        "text": "live • Bari • Nicolaus Hotel • I grandi temi del cinema internazionale",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Orchestra+di+Chitarre+De+Falla&dates=20261227T1900%2F20261227T1900&details=live+%E2%80%A2+Bari+%E2%80%A2+Nicolaus+Hotel+%E2%80%A2+I+grandi+temi+del+cinema+internazionale&location=Nicolaus+Hotel%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://iltaccodibacco.it/puglia/eventi/341011.html"
+      },
+      {
+        "title": "CandleNight – concerto 1",
+        "subtitle": "domenica 27 dicembre • 19:15",
+        "dateTime": "2026-12-27T19:15",
+        "text": "live • Corato • Chiesa di San Benedetto • Fabio Di Gennaro al pianoforte e Petr Kasianov al violino",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CandleNight+%E2%80%93+concerto+1&dates=20261227T1915%2F20261227T1915&details=live+%E2%80%A2+Corato+%E2%80%A2+Chiesa+di+San+Benedetto+%E2%80%A2+Fabio+Di+Gennaro+al+pianoforte+e+Petr+Kasianov+al+violino&location=Chiesa+di+San+Benedetto%2C+Corato&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.coratoviva.it/notizie/candlenight-la-magia-della-musica-a-lume-di-candela-nella-chiesa-di-san-benedetto/"
+      },
+      {
+        "title": "CandleNight – concerto 2",
+        "subtitle": "domenica 27 dicembre • 20:30",
+        "dateTime": "2026-12-27T20:30",
+        "text": "live • Corato • Chiesa di San Benedetto • Fabio Di Gennaro al pianoforte e Petr Kasianov al violino",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CandleNight+%E2%80%93+concerto+2&dates=20261227T2030%2F20261227T2030&details=live+%E2%80%A2+Corato+%E2%80%A2+Chiesa+di+San+Benedetto+%E2%80%A2+Fabio+Di+Gennaro+al+pianoforte+e+Petr+Kasianov+al+violino&location=Chiesa+di+San+Benedetto%2C+Corato&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.coratoviva.it/notizie/candlenight-la-magia-della-musica-a-lume-di-candela-nella-chiesa-di-san-benedetto/"
+      },
+      {
         "title": "Billie Hard",
         "subtitle": "Domenica 27 dicembre, ore 21:30",
         "dateTime": "2026-12-27T21:30",
@@ -2358,6 +2059,15 @@
         "logo": "LIVE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Billie%20Hard&dates=20261227T213000%2F20261227T213000&details=live%20%C3%A2%E2%82%AC%C2%A2%20Cassano%20delle%20Murge%20%C3%A2%E2%82%AC%C2%A2%20Pecora%20Nera%20Country%20Pub%20%C3%A2%E2%82%AC%C2%A2%20Boogie%20Woogie%20Christmas%20Show%20tra%20rock%20and%20roll%20e%20rockabilly&location=Pecora%20Nera%20Country%20Pub%2C%20Via%20Carmelo%20Colamonico%2074%2C%20Cassano%20delle%20Murge&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://bandtop.it/events/billie-hard-live-pecora-nera-country-pub-27-dicembre-2026/"
+      },
+      {
+        "title": "CandleNight – concerto 3",
+        "subtitle": "domenica 27 dicembre • 21:45",
+        "dateTime": "2026-12-27T21:45",
+        "text": "live • Corato • Chiesa di San Benedetto • Fabio Di Gennaro al pianoforte e Petr Kasianov al violino",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CandleNight+%E2%80%93+concerto+3&dates=20261227T2145%2F20261227T2145&details=live+%E2%80%A2+Corato+%E2%80%A2+Chiesa+di+San+Benedetto+%E2%80%A2+Fabio+Di+Gennaro+al+pianoforte+e+Petr+Kasianov+al+violino&location=Chiesa+di+San+Benedetto%2C+Corato&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://www.coratoviva.it/notizie/candlenight-la-magia-della-musica-a-lume-di-candela-nella-chiesa-di-san-benedetto/"
       },
       {
         "title": "Illuminandia – Le Avventure di Pinocchio",
@@ -2403,6 +2113,14 @@
         "logo": "TRADIZIONE",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente&dates=20261228%2F20261229&details=evento+tradizionale+%E2%80%A2+Triggiano+%E2%80%A2+Borgo+Antico+%E2%80%A2+Rievocazione+della+Nativit%C3%A0+tra+le+vie+del+borgo&location=Borgo+Antico%2C+Triggiano&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://puglia.piazzainfesta.it/triggiano/presepe-vivente-212622"
+      },
+      {
+        "title": "Lipso, Puni e Sip.for.nell",
+        "subtitle": "lunedì 28 dicembre",
+        "dateTime": "2026-12-28T00:00",
+        "text": "live • Andria • Officina San Domenico • Lipso dal vivo con la band al Sando Natale",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lipso%2C+Puni+e+Sip.for.nell&dates=20261228%2F20261229&details=live+%E2%80%A2+Andria+%E2%80%A2+Officina+San+Domenico+%E2%80%A2+Lipso+dal+vivo+con+la+band+al+Sando+Natale&location=Officina+San+Domenico%2C+Andria&ctz=Europe%2FRome"
       },
       {
         "title": "Villaggio del Gusto",
@@ -2639,6 +2357,15 @@
         "linkDettagliEvento": "https://www.manciolandia.com/2026/12/locorotondo-luci-di-natale-2026-2027-avventure-di-pinocchio-programma-mercatini-presepi-capodanno.html"
       },
       {
+        "title": "Emma, Sofia Ara e Mareàli",
+        "subtitle": "martedì 29 dicembre • 20:30",
+        "dateTime": "2026-12-29T20:30",
+        "text": "live • Andria • Officina San Domenico • Concerti del Sando Natale tra elettronica, alt-pop e fiati",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Emma%2C+Sofia+Ara+e+Mare%C3%A0li&dates=20261229T2030%2F20261229T2030&details=live+%E2%80%A2+Andria+%E2%80%A2+Officina+San+Domenico+%E2%80%A2+Concerti+del+Sando+Natale+tra+elettronica%2C+alt-pop+e+fiati&location=Officina+San+Domenico%2C+Andria&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://ticketoo.it/event/288723/emma-sofia-ara-mareali_-sando-natale/andria"
+      },
+      {
         "title": "Presepe in Piazza Porta la Barra",
         "subtitle": "mercoledì 30 dicembre",
         "dateTime": "2026-12-30T00:00",
@@ -2664,6 +2391,15 @@
         "logo": "MERCATINO",
         "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Villaggio+Enogastronomico&dates=20261230%2F20261231&details=mercatino+%E2%80%A2+Alberobello+%E2%80%A2+Piazza+del+Popolo+%E2%80%A2+Casette+enogastronomiche+e+bancarelle+di+artigianato&location=Piazza+del+Popolo%2C+Alberobello&ctz=Europe%2FRome",
         "linkDettagliEvento": "https://www.comune.alberobello.ba.it/novita/ad-alberobello-e-coreggia-il-natale-si-accende-di-magia-ecco-il-programma-completo-di-we-are-in-trulli-winter-christmas-edition/"
+      },
+      {
+        "title": "PerLaura Duo",
+        "subtitle": "mercoledì 30 dicembre",
+        "dateTime": "2026-12-30T00:00",
+        "text": "live • Bari • Largo Adua • Esibizione musicale in serata",
+        "logo": "LIVE",
+        "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=PerLaura+Duo&dates=20261230%2F20261231&details=live+%E2%80%A2+Bari+%E2%80%A2+Largo+Adua+%E2%80%A2+Esibizione+musicale+in+serata&location=Largo+Adua%2C+Bari&ctz=Europe%2FRome",
+        "linkDettagliEvento": "https://bari.gocity.it/library/allegati/natale_a_bari_il_calendario_degli_eventi.pdf#page=7"
       },
       {
         "title": "Villaggio del Gusto",
