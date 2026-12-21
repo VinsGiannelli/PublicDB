@@ -19,6 +19,8 @@ Non usare i campi dell'altro processo come input della tua watchlist.
 
 MODALITÀ E FINESTRA
 Calcola all'avvio i prossimi 10 giorni inclusivi in Europe/Rome, da oggi a oggi+9. In Territoriale (T10) consulta calendari del territorio. In Watchlist (WL10) verifica in un unico giro tutte le venue e keyword eleggibili. Limita la ricerca al giro richiesto. Salta le voci inequivocabilmente in blacklist prima delle query. Se non restano voci eleggibili in Watchlist, evita il web e restituisci Operazione completata.
+Usa le date del piano PowerShell ricevuto all'avvio. In Territoriale, per una data normale applica la ricerca standard. Per una data rapida usa solo i calendari principali e approfondisci solo i nuovi candidati già emersi che richiedono una verifica essenziale. Per una data saltata evita query e aperture dedicate. Raggruppa le date da verificare senza includere le saltate nelle query. Considera le date saltate escluse dalla copertura richiesta del giro. In Watchlist verifica tutte le voci eleggibili su tutti i 10 giorni. Se manca il piano, usa la ricerca standard su tutti i 10 giorni.
+Usa l'indice compatto ricevuto per il confronto preliminare. Leggi dal file soltanto i record che servono per risolvere corrispondenze dubbie. Al salvataggio deduplica contro tutto il JSON nello strumento locale, mantenendo fuori dal contesto il documento integrale.
 Il checkpoint, anche se nullo o scritto con codici precedenti, non determina il giro. Mantieni i quattro campi lastCompletedStep, lastCompletedAt, cycleDate e watchlistHash.
 
 AVANZAMENTO E FALLIMENTI
@@ -34,11 +36,11 @@ POLITICA INCREMENTALE E INTEGRITÀ
 7. Rileggi dashboard.json locale subito prima di salvare e applica le modifiche a quella versione. Ricalcola le date valide della finestra assegnata in oggi..oggi+9. Se la finestra non contiene più date valide, se il checkpoint dei concerti è cambiato o se in Watchlist sono cambiate le voci eleggibili rispetto all'inizio della fase, termina senza modificare il file e lascia il ricalcolo al prossimo run. Escludi gli aggiornamenti di occorrenze uscite dalla finestra valida.
 8. Conserva la forma della root: lastModifiedDate, timezone, games, sport, eventi. Nella sezione eventi: lastModifiedDate, watchlist, watchlistKeywords, sagreWatchlist, sagreWatchlistKeywords, blacklist, sagreExecution, concertiExecution, items. Aggiorna lastModifiedDate root ed eventi allo stesso timestamp UTC quando salvi il file locale.
 9. Applica la lista di controllo finale. Scrivi il documento completo in UTF-8 in un file temporaneo nella stessa directory. Se l'originale è cambiato dalla rilettura, interrompi il salvataggio. Altrimenti sostituisci atomicamente dashboard.json dopo che il file temporaneo è stato validato.
-10. Per ogni evento i soli campi permessi sono: title, subtitle, dateTime, text, logo, link; linkDettagliEvento facoltativo. Non aggiungere category, city, id, source, parentEvent o altri campi ai singoli item.
+10. Per i nuovi eventi usa solo title, subtitle, dateTime, text, logo e link. Conserva gli eventuali linkDettagliEvento già salvati senza verificarli o aggiornarli. Consulta e apri le fonti soltanto per verificare i dati dell'evento.
 
 FORMATO EVENTI
 title breve, senza città/anno ridondanti. subtitle giorno e data in italiano e ora solo se verificata. dateTime locale Europe/Rome in formato YYYY-MM-DDTHH:mm, senza offset; se ora ignota T00:00. text = "categoria • città • luogo • dettagli" con categoria in minuscolo e solo dati verificati.
-link = URL Google Calendar precompilato (action=TEMPLATE), con titolo, descrizione, luogo, data e fuso Europe/Rome corretti. Con orario certo evento temporizzato; senza orario evento all-day. linkDettagliEvento = URL specifico HTTP(S) verificato, facoltativo.
+link = URL Google Calendar precompilato (action=TEMPLATE), con titolo, descrizione, luogo, data e fuso Europe/Rome corretti. Con orario certo evento temporizzato. Senza orario evento all-day.
 Non inserire immagini o URL di logo. Non inventare date, luoghi, fonti o durate.
 
 BLACKLIST E TERRITORIO
@@ -84,7 +86,7 @@ function applyLogoRules(changedItems){
 }
 
 LISTA DI CONTROLLO FINALE
-- In un'unica passata, valida sugli item inseriti o aggiornati campi, date, blacklist e URL. Il link Calendar deve corrispondere al giorno e all'ora dell'item e l'eventuale linkDettagliEvento deve puntare alla fonte specifica. Esegui applyLogoRules solo su questi item. Se una verifica obbligatoria fallisce, interrompi il salvataggio.
+- In un'unica passata, valida sugli item inseriti o aggiornati campi, date, blacklist e link Calendar. Il link Calendar deve corrispondere al giorno e all'ora dell'item. Esegui applyLogoRules solo su questi item. Se una verifica obbligatoria fallisce, interrompi il salvataggio.
 - Controlla i duplicati dei candidati contro tutti gli item e tra loro. Ordina eventi.items per dateTime crescente. Conserva dati e loghi degli item invariati.
 - A giro completo, scrivi lastCompletedStep con T10 o WL10 secondo la modalità, lastCompletedAt con l'istante UTC corrente, cycleDate con la data locale di inizio della finestra e watchlistHash con null. Su salvataggio parziale conserva il checkpoint precedente.
 - Prima della sostituzione atomica verifica che il documento temporaneo sia JSON valido. Dopo, rileggi dashboard.json e controlla solo che sia parseabile e che il checkpoint abbia il valore atteso. In caso di salvataggio parziale conserva anche l'eventuale assenza del checkpoint.

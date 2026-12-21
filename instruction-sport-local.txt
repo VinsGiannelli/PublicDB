@@ -13,11 +13,11 @@ RICERCA
 
 SCHEMA E FORMATO
 - Conserva la root nell'ordine lastModifiedDate, timezone, games, sport, eventi. La sezione sport contiene solo lastModifiedDate e items (array).
-- Ogni item contiene title, subtitle, dateTime, text, logo, link. L'unico campo facoltativo è linkDettagliEvento.
+- Per i nuovi item usa solo title, subtitle, dateTime, text, logo e link. Se rigeneri un item già presente per la stessa partita o sessione, conserva l'eventuale linkDettagliEvento esistente. Consulta e apri le fonti soltanto per verificare i dati sportivi.
 - title: titolo breve della partita o sessione. subtitle: giorno e data in italiano, con orario solo se verificato.
 - dateTime: data e ora locali in formato YYYY-MM-DDTHH:mm, senza secondi o offset. Se l'ora è ignota, usa T00:00 e ometti l'ora dal subtitle.
 - text: "Competizione • Partita" per il calcio e "Formula 1 • GP ... • Sessione" per la F1. logo: BA, ITA o F1, come indicato sopra.
-- link: URL Google Calendar precompilato con titolo, descrizione, fuso Europe/Rome e stadio/circuito e città se verificati. Con ora certa crea un evento temporizzato con durata ragionevole. Senza ora crea un evento all-day di un giorno. linkDettagliEvento, se presente, è un URL HTTP(S) specifico e verificato.
+- link: URL Google Calendar precompilato con titolo, descrizione, fuso Europe/Rome e stadio/circuito e città se verificati. Con ora certa crea un evento temporizzato con durata ragionevole. Senza ora crea un evento all-day di un giorno.
 
 VALIDAZIONE E SALVATAGGIO LOCALE
 1. Rileggi dashboard.json prima di salvare. Se sport è cambiato durante la ricerca o se la data di oggi in Europe/Rome è cambiata, termina senza scrivere. Altrimenti usa l'ultima versione come base e sostituisci solo sport. Preserva integralmente timezone, games ed eventi, comprese le liste, i checkpoint e le rispettive date interne.
