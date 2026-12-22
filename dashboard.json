@@ -1,5 +1,5 @@
 {
-    "lastModifiedDate":  "2026-12-22T08:49:42.267Z",
+    "lastModifiedDate":  "2026-12-22T08:53:30.870Z",
     "timezone":  "Europe/Rome",
     "games":  {
                   "lastModifiedDate":  "2026-12-21T21:50:30.000Z",
@@ -309,7 +309,7 @@
                             ]
               },
     "eventi":  {
-                   "lastModifiedDate":  "2026-12-22T08:49:42.267Z",
+                   "lastModifiedDate":  "2026-12-22T08:53:30.870Z",
                    "watchlist":  [
                                      "Midnight Pub Live — Matera",
                                      "Chorìa - Note di Puglia — Bari",
@@ -1082,6 +1082,14 @@
                                      "linkDettagliEvento":  "https://puglia.piazzainfesta.it/mola-di-bari/una-vigilia-in-musica-196384"
                                  },
                                  {
+                                     "title":  "Black & Blues",
+                                     "subtitle":  "giovedì 24 dicembre • 14:30",
+                                     "dateTime":  "2026-12-24T14:30",
+                                     "text":  "live • Andria • Via Spaventa, tra Via Vespucci e Via Bandiere a Moro • Concerto natalizio a cura di Caffetteria Goodness",
+                                     "logo":  "LIVE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Black+%26+Blues&dates=20261224T143000%2F20261224T163000&details=live+%E2%80%A2+Andria+%E2%80%A2+Via+Spaventa%2C+tra+Via+Vespucci+e+Via+Bandiere+a+Moro+%E2%80%A2+Concerto+natalizio+a+cura+di+Caffetteria+Goodness&location=Via+Spaventa%2C+tra+Via+Vespucci+e+Via+Bandiere+a+Moro%2C+Andria&ctz=Europe%2FRome"
+                                 },
+                                 {
                                      "title":  "Luci di Natale – Mercatini",
                                      "subtitle":  "giovedì 24 dicembre • 16:00",
                                      "dateTime":  "2026-12-24T16:00",
@@ -1430,6 +1438,14 @@
                                      "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Natale+in+piazza%2C+tra+storia+e+tradizione&dates=20261226%2F20261227&details=mercatino+%E2%80%A2+Bisceglie+%E2%80%A2+Mercato+storico+di+Corso+Umberto+I+%E2%80%A2+Artigianato%2C+decorazioni+e+fiori+natalizi+nell%E2%80%99ex+piazza+del+pesce&location=Mercato+storico+di+Corso+Umberto+I%2C+Bisceglie&ctz=Europe%2FRome"
                                  },
                                  {
+                                     "title":  "¡Que Pasa! Live Christmas Show",
+                                     "subtitle":  "sabato 26 dicembre",
+                                     "dateTime":  "2026-12-26T00:00",
+                                     "text":  "live • Modugno • Demodè Club • Fiati dal vivo e Humberto Potaje alle congas",
+                                     "logo":  "LIVE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%C2%A1Que+Pasa%21+Live+Christmas+Show&dates=20261226%2F20261227&details=live+%E2%80%A2+Modugno+%E2%80%A2+Demod%C3%A8+Club+%E2%80%A2+Fiati+dal+vivo+e+Humberto+Potaje+alle+congas&location=Demod%C3%A8+Club%2C+Modugno&ctz=Europe%2FRome"
+                                 },
+                                 {
                                      "title":  "Presepe Vivente nei Sassi",
                                      "subtitle":  "sabato 26 dicembre • 09:00",
                                      "dateTime":  "2026-12-26T09:00",
@@ -1759,6 +1775,14 @@
                                      "logo":  "LIVE",
                                      "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE\u0026text=CandleNight+%E2%80%93+concerto+3\u0026dates=20261226T2145%2F20261226T2145\u0026details=live+%E2%80%A2+Corato+%E2%80%A2+Chiesa+di+San+Benedetto+%E2%80%A2+Fabio+Di+Gennaro+al+pianoforte+e+Petr+Kasianov+al+violino\u0026location=Chiesa+di+San+Benedetto%2C+Corato\u0026ctz=Europe%2FRome",
                                      "linkDettagliEvento":  "https://www.coratoviva.it/notizie/candlenight-la-magia-della-musica-a-lume-di-candela-nella-chiesa-di-san-benedetto/"
+                                 },
+                                 {
+                                     "title":  "Gianni Masci Live Set",
+                                     "subtitle":  "sabato 26 dicembre • 22:00",
+                                     "dateTime":  "2026-12-26T22:00",
+                                     "text":  "live • Bari • Morgana American Bar • Chitarra acustica e loop station dal vivo",
+                                     "logo":  "LIVE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gianni+Masci+Live+Set&dates=20261226T220000%2F20261226T220000&details=live+%E2%80%A2+Bari+%E2%80%A2+Morgana+American+Bar+%E2%80%A2+Chitarra+acustica+e+loop+station+dal+vivo&location=Morgana+American+Bar%2C+Bari&ctz=Europe%2FRome"
                                  },
                                  {
                                      "title":  "Illuminandia – Le Avventure di Pinocchio",
@@ -2382,6 +2406,14 @@
                                      "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+Vivente+%C2%ABC%E2%80%99%C3%A8+posto%3F%C2%BB&dates=20261228T193000%2F20261228T193000&details=evento+tradizionale+%E2%80%A2+Fasano+%E2%80%A2+Chiesa+San+Giovanni+Paolo+II+%E2%80%A2+Rappresentazione+teatrale+della+Nativit%C3%A0%2C+XII+edizione%2C+a+ingresso+libero&location=Chiesa+San+Giovanni+Paolo+II%2C+Fasano&ctz=Europe%2FRome"
                                  },
                                  {
+                                     "title":  "Squallor Forever",
+                                     "subtitle":  "lunedì 28 dicembre • 21:30",
+                                     "dateTime":  "2026-12-28T21:30",
+                                     "text":  "live • Modugno • Demodè Club • Tributo agli Squallor con undici musicisti e performer",
+                                     "logo":  "LIVE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Squallor+Forever&dates=20261228T213000%2F20261228T213000&details=live+%E2%80%A2+Modugno+%E2%80%A2+Demod%C3%A8+Club+%E2%80%A2+Tributo+agli+Squallor+con+undici+musicisti+e+performer&location=Demod%C3%A8+Club%2C+Modugno&ctz=Europe%2FRome"
+                                 },
+                                 {
                                      "title":  "Illuminandia – Le Avventure di Pinocchio",
                                      "subtitle":  "martedì 29 dicembre",
                                      "dateTime":  "2026-12-29T00:00",
@@ -2433,6 +2465,14 @@
                                      "text":  "mercatino • Bisceglie • Mercato storico di Corso Umberto I • Artigianato, decorazioni e fiori natalizi nell’ex piazza del pesce",
                                      "logo":  "MERCATINO",
                                      "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Natale+in+piazza%2C+tra+storia+e+tradizione&dates=20261229%2F20261230&details=mercatino+%E2%80%A2+Bisceglie+%E2%80%A2+Mercato+storico+di+Corso+Umberto+I+%E2%80%A2+Artigianato%2C+decorazioni+e+fiori+natalizi+nell%E2%80%99ex+piazza+del+pesce&location=Mercato+storico+di+Corso+Umberto+I%2C+Bisceglie&ctz=Europe%2FRome"
+                                 },
+                                 {
+                                     "title":  "Squallor Forever",
+                                     "subtitle":  "martedì 29 dicembre",
+                                     "dateTime":  "2026-12-29T00:00",
+                                     "text":  "live • Modugno • Demodè Club • Tributo agli Squallor con undici musicisti e performer",
+                                     "logo":  "LIVE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Squallor+Forever&dates=20261229%2F20261230&details=live+%E2%80%A2+Modugno+%E2%80%A2+Demod%C3%A8+Club+%E2%80%A2+Tributo+agli+Squallor+con+undici+musicisti+e+performer&location=Demod%C3%A8+Club%2C+Modugno&ctz=Europe%2FRome"
                                  },
                                  {
                                      "title":  "Villaggio del Gusto",
@@ -2727,6 +2767,14 @@
                                      "linkDettagliEvento":  "https://old.comune.andria.bt.it/Le_Radici_del_Natale_2026/Programma_Le_Radici_del_Natale_2026.pdf?v=20261216b#page=26"
                                  },
                                  {
+                                     "title":  "Apulia Notes",
+                                     "subtitle":  "mercoledì 30 dicembre • 20:00",
+                                     "dateTime":  "2026-12-30T20:00",
+                                     "text":  "live • Alberobello • Centro Culturale G. Galiani, Ex Conceria • Musica dal vivo e parole a cura del Consorzio I Make",
+                                     "logo":  "LIVE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Apulia+Notes&dates=20261230T200000%2F20261230T200000&details=live+%E2%80%A2+Alberobello+%E2%80%A2+Centro+Culturale+G.+Galiani%2C+Ex+Conceria+%E2%80%A2+Musica+dal+vivo+e+parole+a+cura+del+Consorzio+I+Make&location=Centro+Culturale+G.+Galiani%2C+Ex+Conceria%2C+Alberobello&ctz=Europe%2FRome"
+                                 },
+                                 {
                                      "title":  "Illuminandia – Le Avventure di Pinocchio",
                                      "subtitle":  "giovedì 31 dicembre",
                                      "dateTime":  "2026-12-31T00:00",
@@ -2853,6 +2901,30 @@
                                      "text":  "evento tradizionale • Molfetta • Seminario Vescovile, Piazza Garibaldi 65 • Mostra di presepi artistici",
                                      "logo":  "TRADIZIONE",
                                      "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Segui+la+Stella+%E2%80%93+Nativit%C3%A0+d%E2%80%99Autore&dates=20261231T183000%2F20261231T210000&details=evento+tradizionale+%E2%80%A2+Molfetta+%E2%80%A2+Seminario+Vescovile%2C+Piazza+Garibaldi+65+%E2%80%A2+Mostra+di+presepi+artistici&location=Seminario+Vescovile%2C+Piazza+Garibaldi+65%2C+Molfetta&ctz=Europe%2FRome"
+                                 },
+                                 {
+                                     "title":  "Capodanno con Francesca Michielin e Playlist Italia",
+                                     "subtitle":  "giovedì 31 dicembre • 21:30",
+                                     "dateTime":  "2026-12-31T21:30",
+                                     "text":  "live • Matera • Piazza Vittorio Veneto • Apertura della serata con Radio Radiosa, musica dal vivo con Playlist Italia e Francesca Michielin",
+                                     "logo":  "LIVE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Capodanno+con+Francesca+Michielin+e+Playlist+Italia&dates=20261231T213000%2F20261231T213000&details=live+%E2%80%A2+Matera+%E2%80%A2+Piazza+Vittorio+Veneto+%E2%80%A2+Apertura+della+serata+con+Radio+Radiosa%2C+musica+dal+vivo+con+Playlist+Italia+e+Francesca+Michielin&location=Piazza+Vittorio+Veneto%2C+Matera&ctz=Europe%2FRome"
+                                 },
+                                 {
+                                     "title":  "Winter Music Show con Sagi Rei",
+                                     "subtitle":  "giovedì 31 dicembre • 22:00",
+                                     "dateTime":  "2026-12-31T22:00",
+                                     "text":  "live • Monopoli • Piazza Vittorio Emanuele II • Apertura della festa di Capodanno con RDS. In programma il live di Sagi Rei",
+                                     "logo":  "LIVE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Winter+Music+Show+con+Sagi+Rei&dates=20261231T220000%2F20261231T220000&details=live+%E2%80%A2+Monopoli+%E2%80%A2+Piazza+Vittorio+Emanuele+II+%E2%80%A2+Apertura+della+festa+di+Capodanno+con+RDS.+In+programma+il+live+di+Sagi+Rei&location=Piazza+Vittorio+Emanuele+II%2C+Monopoli&ctz=Europe%2FRome"
+                                 },
+                                 {
+                                     "title":  "Fred De Palma",
+                                     "subtitle":  "giovedì 31 dicembre • 22:45",
+                                     "dateTime":  "2026-12-31T22:45",
+                                     "text":  "live • Bari • Piazza della Libertà • Concerto di San Silvestro a ingresso libero",
+                                     "logo":  "LIVE",
+                                     "link":  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fred+De+Palma&dates=20261231T224500%2F20261231T224500&details=live+%E2%80%A2+Bari+%E2%80%A2+Piazza+della+Libert%C3%A0+%E2%80%A2+Concerto+di+San+Silvestro+a+ingresso+libero&location=Piazza+della+Libert%C3%A0%2C+Bari&ctz=Europe%2FRome"
                                  }
                              ]
                }
