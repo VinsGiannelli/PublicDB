@@ -1,13 +1,13 @@
 {
-  "lastModifiedDate": "2026-12-23T12:14:20.184Z",
+  "lastModifiedDate": "2026-12-25T21:17:49.000Z",
   "timezone": "Europe/Rome",
   "games": {
-    "lastModifiedDate": "2026-12-21T21:50:30.000Z",
+    "lastModifiedDate": "2026-12-25T21:17:49.000Z",
     "items": [
       {
         "title": "ABRISS - Build to Destroy",
         "subtitle": "Epic Games Store",
-        "text": "Puzzle fisico di costruzione e distruzione in scenari futuristici brutalisti: combina componenti, propulsori e altri dispositivi per abbattere strutture bersaglio attraverso soluzioni creative. Riscattabile con Amazon Prime tramite Epic Games Store fino al 14 gennaio 2027.",
+        "text": "Puzzle fisico di costruzione e distruzione in scenari futuristici brutalisti: combina componenti, propulsori e altri dispositivi per abbattere strutture bersaglio attraverso soluzioni creative. Riscattabile con Amazon Prime tramite Epic Games Store fino al 13 gennaio 2027.",
         "createdDate": "2026-12-10",
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671480/header.jpg",
@@ -89,16 +89,16 @@
         "steamUrl": null
       },
       {
-        "title": "CLeM",
+        "title": "Courier of the Dead",
         "subtitle": "Epic Games Store",
-        "text": "Avventura narrativa enigmistica dalle atmosfere inquietanti: esplora una casa misteriosa, interpreta appunti alchemici e risolvi rompicapi per scoprire il significato di una voce. Riscattabile con Amazon Prime tramite Epic Games Store fino al 23 dicembre 2026.",
-        "createdDate": "2026-11-19",
+        "text": "Horror psicologico in prima persona ambientato nel villaggio maledetto di Evershade, dove consegni lettere agli spiriti, interpreti indizi e sfuggi alle creature che popolano le strade. Riscattabile gratuitamente fino al 4 gennaio 2027 alle 00:00.",
+        "createdDate": null,
         "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1861440/header.jpg",
-        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
-        "steamRating": "84%",
-        "steamPrice": "15,79€",
-        "steamUrl": "https://store.steampowered.com/app/1861440/"
+        "imageUrl": "https://placehold.co/460x215?text=Courier%20of%20the%20Dead",
+        "link": "https://store.epicgames.com/p/courier-of-the-dead-a4dcd9",
+        "steamRating": null,
+        "steamPrice": null,
+        "steamUrl": null
       },
       {
         "title": "Crisis Line: London",
@@ -113,16 +113,16 @@
         "steamUrl": null
       },
       {
-        "title": "Demonic Mahjong",
+        "title": "DEATHLOOP",
         "subtitle": "Epic Games Store",
-        "text": "Roguelike strategico ambientato negli inferi, in cui combini tessere del mahjong, recluti spiriti alleati e utilizzi reliquie per potenziare le combinazioni e sconfiggere boss. Riscattabile gratuitamente fino al 22 dicembre 2026 alle 17:00.",
-        "createdDate": "2026-12-21",
+        "text": "Sparatutto d'azione e infiltrazione ambientato sull'isola di Blackreef, dove due assassini rivali rivivono la stessa giornata e il giocatore sfrutta ogni ciclo per scoprire nuovi percorsi. Riscattabile gratuitamente fino al 26 dicembre 2026 alle 17:00.",
+        "createdDate": "2026-12-25",
         "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3444020/header.jpg",
-        "link": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
-        "steamRating": "93%",
-        "steamPrice": "12,36€",
-        "steamUrl": "https://store.steampowered.com/app/3444020/"
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1252330/header.jpg",
+        "link": "https://store.epicgames.com/p/deathloop",
+        "steamRating": "75%",
+        "steamPrice": "11,99€",
+        "steamUrl": "https://store.steampowered.com/app/1252330/"
       },
       {
         "title": "Dog Man: Bark in Action",
@@ -139,12 +139,12 @@
       {
         "title": "I Missed the Apocalypse",
         "subtitle": "Steam",
-        "text": "Survival strategico ambientato nel 2055 dopo un'invasione aliena: raccogli risorse, costruisci basi e robot, automatizza la produzione e difenditi dalle ondate notturne di nemici. Acquisibile gratuitamente su Steam prima del passaggio a pagamento; riscattare entro il 31 dicembre 2026 per prudenza.",
+        "text": "Survival strategico ambientato nel 2055 dopo un'invasione aliena: raccogli risorse, costruisci basi e robot, automatizza la produzione e difenditi dalle ondate notturne di nemici. Acquisibile gratuitamente su Steam prima del passaggio a pagamento; riscattabile prima del passaggio a pagamento del 12 gennaio 2027.",
         "createdDate": "2026-08-06",
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4901850/header.jpg",
         "link": "https://store.steampowered.com/app/4901850/",
-        "steamRating": "65%",
+        "steamRating": "67%",
         "steamPrice": "Gratis",
         "steamUrl": "https://store.steampowered.com/app/4901850/"
       },
@@ -199,7 +199,7 @@
       {
         "title": "The Coma 2B: Catacomb",
         "subtitle": "Epic Games Store",
-        "text": "Avventura survival horror coreana nei panni di Youngho, che esplora una dimensione speculare inquietante, evita minacce e scopre i retroscena della serie attraverso esplorazione e sopravvivenza. Riscattabile con Amazon Prime tramite Epic Games Store. Scadenza riportata: 21 gennaio 2027.",
+        "text": "Avventura survival horror coreana nei panni di Youngho, che esplora una dimensione speculare inquietante, evita minacce e scopre i retroscena della serie attraverso esplorazione e sopravvivenza. Riscattabile con Amazon Prime tramite Epic Games Store. Scadenza riportata: 20 gennaio 2027.",
         "createdDate": "2026-12-17",
         "giveaway": false,
         "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg",
@@ -219,6 +219,18 @@
         "steamRating": null,
         "steamPrice": null,
         "steamUrl": null
+      },
+      {
+        "title": "Unrailed!",
+        "subtitle": "Epic Games Store",
+        "text": "Gioco cooperativo in cui costruisci binari attraverso mondi generati proceduralmente, raccogli risorse, migliori il treno e coordini il lavoro della squadra per evitare deragliamenti. Riscattabile con Amazon Prime tramite Epic Games Store.",
+        "createdDate": "2026-12-22",
+        "giveaway": false,
+        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1016920/header.jpg",
+        "link": "https://luna.amazon.com/claims/home",
+        "steamRating": "91%",
+        "steamPrice": "2,99€",
+        "steamUrl": "https://store.steampowered.com/app/1016920/"
       },
       {
         "title": "WarBreeds",
@@ -255,18 +267,6 @@
         "steamRating": "86%",
         "steamPrice": "59,99€",
         "steamUrl": "https://store.steampowered.com/app/2183900/"
-      },
-      {
-        "title": "Werewolf: The Apocalypse - Earthblood",
-        "subtitle": "Epic Games Store",
-        "text": "Gioco d'azione in terza persona ambientato nel Mondo di Tenebra: controlla Cahal, alterna forma umana, lupo e Crinos e combatti una corporazione inquinante. Riscattabile con Amazon Prime tramite Epic Games Store fino al 23 dicembre 2026.",
-        "createdDate": "2026-11-19",
-        "giveaway": false,
-        "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/679110/header.jpg",
-        "link": "https://luna.amazon.com/claims/home?filter=Game&g=s",
-        "steamRating": "67%",
-        "steamPrice": "29,99€",
-        "steamUrl": "https://store.steampowered.com/app/679110/"
       },
       {
         "title": "What Do You Meme?® The Video Game",
