@@ -1,5 +1,5 @@
 {
-    "lastModifiedDate": "2026-12-27T11:29:47.318Z",
+    "lastModifiedDate": "2026-12-27T11:44:56.398Z",
     "timezone": "Europe/Rome",
     "games": {
         "lastModifiedDate": "2026-12-26T21:44:07.000Z",
@@ -329,7 +329,7 @@
         ]
     },
     "eventi": {
-        "lastModifiedDate": "2026-12-27T11:27:48.936Z",
+        "lastModifiedDate": "2026-12-27T11:44:56.398Z",
         "watchlist": [
             "Midnight Pub Live — Matera",
             "Chorìa - Note di Puglia — Bari",
@@ -2003,6 +2003,14 @@
                 "text": "evento tradizionale • Fasano • Viale Toledo, Selva di Fasano • Allestimento natalizio con sagome in ferro",
                 "logo": "TRADIZIONE",
                 "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Presepe+della+Selva&dates=20270102%2F20270103&details=evento+tradizionale+%E2%80%A2+Fasano+%E2%80%A2+Viale+Toledo%2C+Selva+di+Fasano+%E2%80%A2+Allestimento+natalizio+con+sagome+in+ferro&location=Viale+Toledo%2C+Selva+di+Fasano%2C+Fasano&ctz=Europe%2FRome"
+            },
+            {
+                "title": "Pericolo Zero",
+                "subtitle": "sabato 2 gennaio",
+                "dateTime": "2027-01-02T00:00",
+                "text": "live • Matera • Midnight Pub Live, Via dell’Agricoltura • Concerto di classici italiani, pop e dance. Ingresso libero",
+                "logo": "LIVE",
+                "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pericolo+Zero&dates=20270102%2F20270103&details=live+%E2%80%A2+Matera+%E2%80%A2+Midnight+Pub+Live%2C+Via+dell%E2%80%99Agricoltura+%E2%80%A2+Concerto+di+classici+italiani%2C+pop+e+dance.+Ingresso+libero&location=Midnight+Pub+Live%2C+Via+dell%E2%80%99Agricoltura%2C+Matera&ctz=Europe%2FRome"
             },
             {
                 "title": "Villaggio del Gusto",
