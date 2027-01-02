@@ -1,8 +1,8 @@
 {
-    "lastModifiedDate": "2027-01-02T09:21:31.842Z",
+    "lastModifiedDate": "2027-01-02T09:25:36.190Z",
     "timezone": "Europe/Rome",
     "games": {
-        "lastModifiedDate": "2026-12-28T21:23:25Z",
+        "lastModifiedDate": "2027-01-02T09:25:36.190Z",
         "items": [
             {
                 "title": "ABRISS - Build to Destroy",
@@ -29,18 +29,6 @@
                 "steamUrl": "https://store.steampowered.com/app/728240/"
             },
             {
-                "title": "Alien: Isolation",
-                "subtitle": "Epic Games Store",
-                "text": "Survival horror fantascientifico in cui Amanda Ripley esplora la stazione Sevastopol, raccoglie risorse e usa furtività e ingegno per sfuggire a uno xenomorfo. Riscattabile gratuitamente fino al 29 dicembre 2026 alle 17:00.",
-                "createdDate": "2026-12-28",
-                "giveaway": false,
-                "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214490/header.jpg",
-                "link": "https://store.epicgames.com/p/alien-isolation",
-                "steamRating": "92%",
-                "steamPrice": "11,99€",
-                "steamUrl": "https://store.steampowered.com/app/214490/"
-            },
-            {
                 "title": "Azul",
                 "subtitle": "Amazon Luna Standard",
                 "text": "Gioco strategico da tavolo digitale in cui selezioni tessere colorate, componi mosaici decorativi e ottimizzi il punteggio completando combinazioni senza accumulare materiali inutilizzati. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
@@ -65,18 +53,6 @@
                 "steamUrl": "https://store.steampowered.com/app/2747550/"
             },
             {
-                "title": "Bunnyhop",
-                "subtitle": "Epic Games Store",
-                "text": "Avventura platform rilassante nella valle di Cloverbell: raccogli verdure attraverso quattro stagioni, aiuta altri conigli, evita le volpi e sviluppa un accogliente villaggio sotterraneo. Riscattabile gratuitamente fino al 31 dicembre 2026 alle 23:00.",
-                "createdDate": null,
-                "giveaway": false,
-                "imageUrl": "https://placehold.co/460x215?text=Bunnyhop",
-                "link": "https://store.epicgames.com/p/bunnyhop-a179fb?lang=it",
-                "steamRating": null,
-                "steamPrice": null,
-                "steamUrl": null
-            },
-            {
                 "title": "CATAN",
                 "subtitle": "Amazon Luna Standard",
                 "text": "Adattamento digitale del gioco da tavolo strategico, in cui raccogli e scambi risorse, costruisci strade e insediamenti e competi con amici o avversari controllati dal computer. Disponibile in streaming su Amazon Luna Standard incluso con Prime.",
@@ -87,6 +63,18 @@
                 "steamRating": null,
                 "steamPrice": null,
                 "steamUrl": null
+            },
+            {
+                "title": "Construction Simulator 3 - Pocket Edition",
+                "subtitle": "GOG",
+                "text": "Gestisci un’impresa edile e usa oltre 50 mezzi per costruire strade ed edifici. Richiedi il codice GOG su Amazon Luna con Prime entro il 1° febbraio 2027.",
+                "createdDate": "2026-12-29",
+                "giveaway": false,
+                "imageUrl": "https://placehold.co/460x215?text=Construction%20Simulator%203%20-%20Pocket%20Edition",
+                "link": "https://luna.amazon.com/claims/construction-simulator-3-gog/dp/amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9",
+                "steamRating": "47%",
+                "steamPrice": "4,49€",
+                "steamUrl": "https://store.steampowered.com/app/1370120/"
             },
             {
                 "title": "Courier of the Dead",
@@ -127,7 +115,7 @@
             {
                 "title": "I Missed the Apocalypse",
                 "subtitle": "Steam",
-                "text": "Survival strategico ambientato nel 2055 dopo un'invasione aliena: raccogli risorse, costruisci basi e robot, automatizza la produzione e difenditi dalle ondate notturne di nemici. Acquisibile gratuitamente su Steam prima del passaggio a pagamento; riscattabile prima del passaggio a pagamento del 12 gennaio 2027.",
+                "text": "Survival strategico ambientato nel 2055 dopo un'invasione aliena: raccogli risorse, costruisci basi e robot, automatizza la produzione e difenditi dalle ondate notturne di nemici. Aggiungilo gratis alla libreria Steam prima del passaggio a pagamento del 12 gennaio 2027 per conservarlo.",
                 "createdDate": "2026-08-06",
                 "giveaway": false,
                 "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4901850/header.jpg",
@@ -159,6 +147,18 @@
                 "steamRating": "94%",
                 "steamPrice": "29,99€",
                 "steamUrl": "https://store.steampowered.com/app/2416450/"
+            },
+            {
+                "title": "PAYDAY 3",
+                "subtitle": "Epic Games Store",
+                "text": "Sparatutto cooperativo in cui pianifichi rapine a New York e scegli se agire di nascosto o a viso aperto. Riscattalo gratis su Epic Games Store entro le 17:00 del 7 gennaio 2027.",
+                "createdDate": "2026-12-31",
+                "giveaway": false,
+                "imageUrl": "https://placehold.co/460x215?text=PAYDAY%203",
+                "link": "https://store.epicgames.com/p/payday-3?lang=it",
+                "steamRating": "47%",
+                "steamPrice": null,
+                "steamUrl": "https://store.steampowered.com/app/1272080/"
             },
             {
                 "title": "Pink Panther: Diamond Heist",
@@ -209,30 +209,6 @@
                 "steamUrl": null
             },
             {
-                "title": "The Seven Enchantments",
-                "subtitle": "Epic Games Store",
-                "text": "Horror psicologico ambientato in un villaggio ottocentesco dell'Europa orientale: indaga sui peccati degli abitanti, esplora luoghi maledetti e sopravvivi alle creature del folklore durante la notte. Riscattabile gratuitamente fino al 29 dicembre 2026 alle 21:02.",
-                "createdDate": null,
-                "giveaway": false,
-                "imageUrl": "https://placehold.co/460x215?text=The%20Seven%20Enchantments",
-                "link": "https://store.epicgames.com/p/the-seven-enchantments-374db8/",
-                "steamRating": null,
-                "steamPrice": null,
-                "steamUrl": null
-            },
-            {
-                "title": "Together After Dark",
-                "subtitle": "Epic Games Store",
-                "text": "Horror psicologico per uno o quattro giocatori ambientato in una foresta infestata, dove un gruppo di ragazzi esplora sentieri oscuri e cerca una via di fuga. Riscattabile gratuitamente fino al 2 gennaio 2027 alle 04:03.",
-                "createdDate": null,
-                "giveaway": false,
-                "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708790/header.jpg",
-                "link": "https://store.epicgames.com/p/together-after-dark-fa0ce0",
-                "steamRating": "50%",
-                "steamPrice": "1,79€",
-                "steamUrl": "https://store.steampowered.com/app/2708790/"
-            },
-            {
                 "title": "Two Skateboards Driving Simulator",
                 "subtitle": "Epic Games Store",
                 "text": "Simulatore sportivo in cui coordini due skateboarder attraverso percorsi a ostacoli, controlli i movimenti simultanei e sblocchi tavole, ruote e accessori completando le missioni. Riscattabile gratuitamente fino all'11 gennaio 2027 alle 00:00.",
@@ -247,7 +223,7 @@
             {
                 "title": "Unrailed!",
                 "subtitle": "Epic Games Store",
-                "text": "Gioco cooperativo in cui costruisci binari attraverso mondi generati proceduralmente, raccogli risorse, migliori il treno e coordini il lavoro della squadra per evitare deragliamenti. Riscattabile con Amazon Prime tramite Epic Games Store.",
+                "text": "Gioco cooperativo in cui costruisci binari attraverso mondi generati proceduralmente, raccogli risorse, migliori il treno e coordini il lavoro della squadra per evitare deragliamenti. Riscattabile con Amazon Prime tramite Epic Games Store fino al 25 gennaio 2027.",
                 "createdDate": "2026-12-22",
                 "giveaway": false,
                 "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1016920/header.jpg",
