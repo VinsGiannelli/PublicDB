@@ -1,5 +1,5 @@
 {
-    "lastModifiedDate": "2027-01-02T09:14:10.573Z",
+    "lastModifiedDate": "2027-01-02T09:18:09.161Z",
     "timezone": "Europe/Rome",
     "games": {
         "lastModifiedDate": "2026-12-28T21:23:25Z",
@@ -341,7 +341,7 @@
         ]
     },
     "eventi": {
-        "lastModifiedDate": "2027-01-02T09:14:10.573Z",
+        "lastModifiedDate": "2027-01-02T09:18:09.161Z",
         "watchlist": [
             "Midnight Pub Live — Matera",
             "Chorìa - Note di Puglia — Bari",
@@ -445,8 +445,8 @@
         },
         "concertiExecution": {
             "lastCompletedStep": "T10",
-            "lastCompletedAt": "2026-12-27T11:27:48.936Z",
-            "cycleDate": "2026-12-27",
+            "lastCompletedAt": "2027-01-02T09:18:09.161Z",
+            "cycleDate": "2027-01-02",
             "watchlistHash": null
         },
         "items": [
@@ -721,6 +721,14 @@
                 "text": "live • Triggiano • Piazza Vittorio Veneto • Christmas Show del Natale Triggianese. Ingresso libero",
                 "logo": "LIVE",
                 "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gemelli+di+Guidonia+e+On+The+Radio+Trio&dates=20270102T193000%2F20270102T193000&details=live+%E2%80%A2+Triggiano+%E2%80%A2+Piazza+Vittorio+Veneto+%E2%80%A2+Christmas+Show+del+Natale+Triggianese.+Ingresso+libero&location=Piazza+Vittorio+Veneto%2C+Triggiano&ctz=Europe%2FRome"
+            },
+            {
+                "title": "Celebrando il nuovo anno",
+                "subtitle": "sabato 2 gennaio ore 19:45",
+                "dateTime": "2027-01-02T19:45",
+                "text": "live • Rutigliano • Chiesa SS. Maria del Carmine • Concerto per organo e baritono con musiche natalizie",
+                "logo": "LIVE",
+                "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Celebrando+il+nuovo+anno&details=live+%E2%80%A2+Rutigliano+%E2%80%A2+Chiesa+SS.+Maria+del+Carmine+%E2%80%A2+Concerto+per+organo+e+baritono+con+musiche+natalizie&location=Chiesa+SS.+Maria+del+Carmine%2C+Rutigliano&dates=20270102T194500%2F20270102T194500&ctz=Europe%2FRome"
             },
             {
                 "title": "Alma Trio — Dal classico allo swing",
@@ -1105,6 +1113,14 @@
                 "text": "evento tradizionale • Martina Franca • Chiostro di San Domenico • Sacra rappresentazione della Natività della Parrocchia di San Domenico",
                 "logo": "TRADIZIONE",
                 "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Maria%2C+la+storia+prima+della+luce&dates=20270103T200000%2F20270103T220000&details=evento+tradizionale+%E2%80%A2+Martina+Franca+%E2%80%A2+Chiostro+di+San+Domenico+%E2%80%A2+Sacra+rappresentazione+della+Nativit%C3%A0+della+Parrocchia+di+San+Domenico&location=Chiostro+di+San+Domenico%2C+Martina+Franca&ctz=Europe%2FRome"
+            },
+            {
+                "title": "Arterìa & Friends",
+                "subtitle": "domenica 3 gennaio ore 20:30",
+                "dateTime": "2027-01-03T20:30",
+                "text": "live • Matera • Auditorium Don Mimì Morelli, Via dei Dauni • Concerto di beneficenza a sostegno di IoStoConTe",
+                "logo": "LIVE",
+                "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Arter%C3%ACa+%26+Friends&details=live+%E2%80%A2+Matera+%E2%80%A2+Auditorium+Don+Mim%C3%AC+Morelli%2C+Via+dei+Dauni+%E2%80%A2+Concerto+di+beneficenza+a+sostegno+di+IoStoConTe&location=Auditorium+Don+Mim%C3%AC+Morelli%2C+Via+dei+Dauni%2C+Matera&dates=20270103T203000%2F20270103T203000&ctz=Europe%2FRome"
             },
             {
                 "title": "Pericolozero",
@@ -1899,6 +1915,14 @@
                 "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Calata+della+Befana&dates=20270106T173000%2F20270106T173000&details=evento+tradizionale+%E2%80%A2+Alberobello+%E2%80%A2+Largo+Martellotta+%E2%80%A2+Tradizionale+appuntamento+dell%E2%80%99Epifania&location=Largo+Martellotta%2C+Alberobello&ctz=Europe%2FRome"
             },
             {
+                "title": "Suoni nei vicinati",
+                "subtitle": "mercoledì 6 gennaio ore 17:30",
+                "dateTime": "2027-01-06T17:30",
+                "text": "live • Matera • Piazzette di Santa Maria de Armenis e San Pietro Barisano • Esibizioni degli studenti del Conservatorio Egidio Romualdo Duni fino alle 20:30",
+                "logo": "LIVE",
+                "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Suoni+nei+vicinati&details=live+%E2%80%A2+Matera+%E2%80%A2+Piazzette+di+Santa+Maria+de+Armenis+e+San+Pietro+Barisano+%E2%80%A2+Esibizioni+degli+studenti+del+Conservatorio+Egidio+Romualdo+Duni+fino+alle+20%3A30&location=Piazzette+di+Santa+Maria+de+Armenis+e+San+Pietro+Barisano%2C+Matera&dates=20270106T173000%2F20270106T203000&ctz=Europe%2FRome"
+            },
+            {
                 "title": "Natale al Chiostro",
                 "subtitle": "mercoledì 6 gennaio • 18:00",
                 "dateTime": "2027-01-06T18:00",
@@ -2107,6 +2131,14 @@
                 "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Quello%20che%20le%20donne%20non%20dicono&dates=20270108T210000%2F20270108T210000&details=live%20%E2%80%A2%20Mola%20di%20Bari%20%E2%80%A2%20Palazzo%20Pesce%2C%20Sala%20Etrusca%2C%20Via%20Van%20Westerhout%2024%20%E2%80%A2%20Omaggio%20a%20Elisa%2C%20Tosca%20e%20Giorgia%20con%20Luciana%20Negroponte%20alla%20voce%20e%20Alessandro%20Binetti%20al%20pianoforte&location=Palazzo%20Pesce%2C%20Sala%20Etrusca%2C%20Via%20Van%20Westerhout%2024%2C%20Mola%20di%20Bari&ctz=Europe%2FRome"
             },
             {
+                "title": "Le Vie Parallele – Omaggio a Lucio Battisti",
+                "subtitle": "venerdì 8 gennaio ore 21:00",
+                "dateTime": "2027-01-08T21:00",
+                "text": "live • Bari • Black Horses Pub • Tributo dal vivo a Lucio Battisti",
+                "logo": "LIVE",
+                "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Le+Vie+Parallele+%E2%80%93+Omaggio+a+Lucio+Battisti&details=live+%E2%80%A2+Bari+%E2%80%A2+Black+Horses+Pub+%E2%80%A2+Tributo+dal+vivo+a+Lucio+Battisti&location=Black+Horses+Pub%2C+Bari&dates=20270108T210000%2F20270108T210000&ctz=Europe%2FRome"
+            },
+            {
                 "title": "Illuminandia – Le Avventure di Pinocchio",
                 "subtitle": "sabato 9 gennaio 2027",
                 "dateTime": "2027-01-09T00:00",
@@ -2179,6 +2211,14 @@
                 "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Illuminandia+%E2%80%93+Le+Avventure+di+Pinocchio&details=evento+tradizionale+%E2%80%A2+Monopoli+%E2%80%A2+Piazza+Vittorio+Emanuele+II+e+centro+storico+%E2%80%A2+Luminarie+dall%E2%80%99imbrunire+a+mezzanotte%2C+ingresso+libero&location=Piazza+Vittorio+Emanuele+II+e+centro+storico%2C+Monopoli&dates=20270111%2F20270112&ctz=Europe%2FRome"
             },
             {
+                "title": "Le due anime di un genio",
+                "subtitle": "lunedì 11 gennaio",
+                "dateTime": "2027-01-11T00:00",
+                "text": "live • Mola di Bari • Teatro Van Westerhout • Manuel Arlia al violino e Giuseppe Maiorca al pianoforte nelle sonate Primavera e Kreutzer di Beethoven. Apertura porte alle 20:00",
+                "logo": "LIVE",
+                "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Le+due+anime+di+un+genio&details=live+%E2%80%A2+Mola+di+Bari+%E2%80%A2+Teatro+Van+Westerhout+%E2%80%A2+Manuel+Arlia+al+violino+e+Giuseppe+Maiorca+al+pianoforte+nelle+sonate+Primavera+e+Kreutzer+di+Beethoven.+Apertura+porte+alle+20%3A00&location=Teatro+Van+Westerhout%2C+Mola+di+Bari&dates=20270111%2F20270112&ctz=Europe%2FRome"
+            },
+            {
                 "title": "I Presepi del Chiostro",
                 "subtitle": "lunedì 11 gennaio 2027 ore 18:00",
                 "dateTime": "2027-01-11T18:00",
@@ -2193,6 +2233,14 @@
                 "text": "festa patronale • Castellana Grotte • Santuario Madonna della Vetrana e largo San Francesco • Celebrazione alle 18:00, poi benedizione della fiaccola e accensione dei falò in città",
                 "logo": "PATRONALE",
                 "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+Fan%C3%B3ve+%E2%80%93+Madonna+della+Vetrana&details=festa+patronale+%E2%80%A2+Castellana+Grotte+%E2%80%A2+Santuario+Madonna+della+Vetrana+e+largo+San+Francesco+%E2%80%A2+Celebrazione+alle+18%3A00%2C+poi+benedizione+della+fiaccola+e+accensione+dei+fal%C3%B2+in+citt%C3%A0&location=Santuario+Madonna+della+Vetrana+e+largo+San+Francesco%2C+Castellana+Grotte&dates=20270111T180000%2F20270111T180000&ctz=Europe%2FRome"
+            },
+            {
+                "title": "I Maltesi – Omaggio a Fabrizio De André",
+                "subtitle": "lunedì 11 gennaio ore 20:30",
+                "dateTime": "2027-01-11T20:30",
+                "text": "live • Bari • Auditorium Scuola Eleonora Duse, Strada San Girolamo 38 • Concerto per il 28° anniversario della scomparsa di Fabrizio De André",
+                "logo": "LIVE",
+                "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+Maltesi+%E2%80%93+Omaggio+a+Fabrizio+De+Andr%C3%A9&details=live+%E2%80%A2+Bari+%E2%80%A2+Auditorium+Scuola+Eleonora+Duse%2C+Strada+San+Girolamo+38+%E2%80%A2+Concerto+per+il+28%C2%B0+anniversario+della+scomparsa+di+Fabrizio+De+Andr%C3%A9&location=Auditorium+Scuola+Eleonora+Duse%2C+Strada+San+Girolamo+38%2C+Bari&dates=20270111T203000%2F20270111T233000&ctz=Europe%2FRome"
             }
         ]
     }
