@@ -1,5 +1,5 @@
 {
-    "lastModifiedDate": "2027-01-02T09:18:09.161Z",
+    "lastModifiedDate": "2027-01-02T09:21:31.842Z",
     "timezone": "Europe/Rome",
     "games": {
         "lastModifiedDate": "2026-12-28T21:23:25Z",
@@ -319,7 +319,7 @@
         ]
     },
     "sport": {
-        "lastModifiedDate": "2026-12-27T11:29:47.318Z",
+        "lastModifiedDate": "2027-01-02T09:21:31.842Z",
         "items": [
             {
                 "title": "Cavese–Bari",
@@ -337,6 +337,14 @@
                 "text": "Serie C Girone C • Partita",
                 "logo": "BA",
                 "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bari%E2%80%93Barletta&dates=20270110T160000Z%2F20270110T180000Z&details=Serie+C+Girone+C+%E2%80%A2+Partita&location=Stadio+Comunale+San+Nicola%2C+Bari&ctz=Europe%2FRome"
+            },
+            {
+                "title": "Casarano–Bari",
+                "subtitle": "Sabato 16 gennaio 2027, ore 14:30",
+                "dateTime": "2027-01-16T14:30",
+                "text": "Serie C Girone C • Partita",
+                "logo": "BA",
+                "link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Casarano%E2%80%93Bari&dates=20270116T133000Z%2F20270116T153000Z&details=Serie+C+Girone+C+%E2%80%A2+Partita&location=Stadio+Giuseppe+Capozza%2C+Casarano&ctz=Europe%2FRome"
             }
         ]
     },
